@@ -1,0 +1,19 @@
+// !$*UTF8*$!
+{archiveVersion = 1; objectVersion = 56; objects = {
+0000000000000000000000AA = {isa = PBXProject; buildConfigurationList = 0000000000000000000000BB; compatibilityVersion = "Xcode 14.0"; mainGroup = 0000000000000000000000CC; targets = (0000000000000000000000DD); };
+0000000000000000000000BB = {isa = XCConfigurationList; buildConfigurations = (0000000000000000000000EE,0000000000000000000000FF); defaultConfigurationName = Release; };
+0000000000000000000000EE = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone";};};
+0000000000000000000000FF = {isa = XCBuildConfiguration; name = Release; buildSettings = {SDKROOT = iphoneos;};};
+0000000000000000000000CC = {isa = PBXGroup; children = (0000000000000000000000AB,0000000000000000000000AC,0000000000000000000000AD); sourceTree = "<group>";};
+0000000000000000000000AB = {isa = PBXFileReference; path = CoastPaws.swift; lastKnownFileType = sourcecode.swift; sourceTree = "<group>";};
+0000000000000000000000AC = {isa = PBXFileReference; path = dist; lastKnownFileType = folder; sourceTree = "<group>";};
+0000000000000000000000AD = {isa = PBXFileReference; path = CoastPaws.app; explicitFileType = wrapper.application; sourceTree = BUILT_PRODUCTS_DIR;};
+0000000000000000000000DD = {isa = PBXNativeTarget; buildConfigurationList = 0000000000000000000000AE; buildPhases = (0000000000000000000000AF,0000000000000000000000BA); buildRules = (); dependencies = (); name = CoastPaws; productName = CoastPaws; productReference = 0000000000000000000000AD; productType = "com.apple.product-type.application"; };
+0000000000000000000000AF = {isa = PBXSourcesBuildPhase; files = (0000000000000000000000BC);};
+0000000000000000000000BA = {isa = PBXResourcesBuildPhase; files = (0000000000000000000000BD);};
+0000000000000000000000BC = {isa = PBXBuildFile; fileRef = 0000000000000000000000AB;};
+0000000000000000000000BD = {isa = PBXBuildFile; fileRef = 0000000000000000000000AC;};
+0000000000000000000000AE = {isa = XCConfigurationList; buildConfigurations = (0000000000000000000000BE,0000000000000000000000BF); defaultConfigurationName = Release;};
+0000000000000000000000BE = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = au.coastpaws.demo; PRODUCT_NAME = CoastPaws; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Show your position on the offline beach map."; TARGETED_DEVICE_FAMILY = 1;};};
+0000000000000000000000BF = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = au.coastpaws.demo; PRODUCT_NAME = CoastPaws; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Show your position on the offline beach map."; TARGETED_DEVICE_FAMILY = 1;};};
+}; rootObject = 0000000000000000000000AA; }
