@@ -5,6 +5,12 @@ import WebKit
 }
 struct Atlas: UIViewRepresentable {
     class Delegate: NSObject, WKNavigationDelegate {
+        private var didRecover = false
+        func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
+            guard !didRecover else { return }
+            didRecover = true
+            webView.reload()
+        }
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             if let url = action.request.url, url.scheme == "https" {
                 if action.navigationType == .linkActivated { UIApplication.shared.open(url) }
@@ -20,7 +26,7 @@ struct Atlas: UIViewRepresentable {
         web.scrollView.bounces = false
         let root = Bundle.main.resourceURL!.appendingPathComponent("dist")
         var url = URLComponents(url: root.appendingPathComponent("index.html"), resolvingAgainstBaseURL: false)!
-        if let region = CommandLine.arguments.first(where: { ["eurobodalla", "shoalhaven"].contains($0) }) {
+        if let region = CommandLine.arguments.first(where: { ["eurobodalla", "shoalhaven", "callala", "narrawallee", "callala-road", "narrawallee-road", "narrawallee-offline"].contains($0) }) {
             url.fragment = region
         }
         web.loadFileURL(url.url!, allowingReadAccessTo: root)

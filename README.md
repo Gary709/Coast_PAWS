@@ -1,31 +1,42 @@
-# Coast Paws for iPhone
+# Coast Paws · NSW South Coast
 
-English offline demo, 19 December 2026. South Coast combines Eurobodalla and Shoalhaven, including nearby Jervis Bay park and defence sites. It does not cover every South Coast council. For pet dogs only. Always check signs, current closures and access rights.
+English iPhone and browser demo. Snapshot reviewed 19 December 2026. South Coast combines Eurobodalla and Shoalhaven and nearby Jervis Bay sites. Pet dogs only. Local signs and current closures take priority.
 
-## Run
+## Explore
 
-Open CoastPaws.xcodeproj in Xcode, select CoastPaws and run on an iPhone simulator. For a physical phone choose your signing team and a unique bundle ID. SwiftUI hosts a local WKWebView. The app reads its bundled dist folder with no map API key or network bootstrap. Favourites use local storage. GPS depends on permission and device reception. External source links need a connection.
+Open `dist/index.html` or run `python3 -m http.server 8080 --directory dist`. Append `#callala`, `#narrawallee`, `#narrawallee-road`, `#narrawallee-offline`, `#eurobodalla` or `#shoalhaven` for a demo. Tap a section to inspect its rule and nearby sections. Zoom in to see street and beach names. Saved items use local storage.
 
-The public repository includes vector maps and rules. To add the optional 17 Shoalhaven guide images before building, install PyMuPDF in a Python virtual environment and run the following. The guide remains Council property. The script stops on a changed document for manual review. Check redistribution terms before publication.
+Satellite and Road request individual NSW map tiles when online. Local vectors remain under the tiles. Offline switches off the tile layer and uses bundled geography, road names, rules and Sydney time calculations. No API key or application server is needed. Online maps disclose the requested map area to the tile provider. GPS needs permission and reception. Guidance links need a connection. No live closure feed.
+
+Open CoastPaws.xcodeproj in Xcode, choose CoastPaws and an iPhone simulator, then Run. For a physical device choose a signing team and a unique bundle ID. SwiftUI hosts the local atlas in WKWebView. Simulator arguments accept the above view names without the hash.
+
+## Coverage
+
+[Individual review of all 55 prior unknowns](Review-55.md) includes links to council schedules, site descriptions and park guidance. 23 have restrictions on the relevant section or managed approach, 25 use the conditional public-area lead rule, and 7 remain unresolved. Of the 55, 54 have a drawn area or line. Kingston Place is shown near the mapped Tomaga River Beach zone without asserting a separate Kingston Beach boundary.
+
+There are 246 entries, including reserves and separate sections of the same beach. 238 have geometry. The remaining 8 are reference locations without verified extents. The 100 original Eurobodalla geometries are from Council. Additional geometry is indicative, based on beach outlines, shorelines, roads, park intersections and interpretation of council diagrams. Some shapes cover only a path, an approach or part of a reserve. Never use a phone position or the edge of a drawn polygon as a legal boundary. The southern Hyams shoreline is an additional unresolved entry split out during this review.
+
+Green indicates off-leash areas, yellow scheduled access, red restrictions, blue lead requirements. Dashed blue is conditional on public council management. Grey means unresolved or a reference location. Uncoloured areas do not imply access. Shorebird fencing, bathing exclusions, events, temporary closures, private property and park restrictions take priority.
+
+## Maintain the snapshot
+
+The public repository includes rules, vectors and street data. Optional council diagrams are excluded from public redistribution. For a personal build using the 17 guide pages, use a Python virtual environment and run the first two commands. A changed PDF fails the checksum so page references can be reviewed.
 
 ```sh
 python3 -m pip install pymupdf
 bash scripts/guide.sh
+python3 scripts/audit.py
 python3 scripts/pack.py CoastPaws.html
 node scripts/test.cjs
 ```
 
-Open dist/index.html locally or use the packed HTML. URL fragments #eurobodalla and #shoalhaven select Tomakin and Jervis Bay. For the simulator the corresponding launch arguments omit the hash.
+The last three commands work without PyMuPDF. Keep the existing land array in data.js. Edit dist/zones.json and repack. Fields n, a, d and p hold display name, search aliases, rule and representative latitude/longitude. Field g holds a polygon flag and one or more paths. Fields s, page, place, method and group identify sources, PDF index, extra evidence, drawing method and nearby sections. Source URLs are in dist/app.js. Tests verify coordinate ranges, counts, selected splits, street coverage, data consistency and nine schedule cases. They cannot establish on-site conditions.
 
-## Coverage and evidence
+## Sources and attribution
 
-234 records include beach sections, reserves, access routes, parks and directory entries. 55 are unverified. The counts do not represent unique beaches or a full survey of public access. No satellite tiles, live closures, routing or automatic updates. Map pins are approximate and some are manually placed. Never use them for boundary navigation. Dark pins group rules. Review the full text and signed limits.
-
-* Eurobodalla has 114 records. E denotes 100 geometries (81 lines and 19 polygons) from the [council map](https://www.esc.nsw.gov.au/residents/pets/dog-friendly-beaches-and-areas), [KML](https://www.google.com/maps/d/kml?mid=1lOmOYcDPhekX_YHtqbkn6WdGjPWHyEzi&forcekml=1). Point labels were excluded. The other 14 are supplementary place entries. EU means unverified.
-* The Shoalhaven view has 120 records. The [100 Beach Challenge](https://www.shoalhaven.com/100-beach-challenge/) supplies a visitor directory only. S indicates 37 council sections and related facilities based on the [November list](https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/8901006/preview_latest_final_version_pdf) and [guide](https://doc.shoalhaven.nsw.gov.au/Displaydoc.aspx?Record=D23/449915). C denotes 8 conditional applications of the [council default](https://www.shoalhaven.nsw.gov.au/Community-and-culture/Sports-and-leisure/Dog-off-leash-and-prohibited-areas), subject to management and signage. U means unverified. M is the [Monument Beach restriction](https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Hooded-Dotterel-protection-prompts-dog-restrictions-at-Monument-Beach), requiring review in March 2027.
-* N, T, ET, EA and F refer to [NSW national parks](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/jervis-bay-national-park/visitor-info), P to [Booderee](https://parksaustralia.gov.au/news/booderee-national-park-vertebrate-pest-1080-and-canid-pest-ejector-cpe-program/), D to [Beecroft](https://www.defence.gov.au/sites/default/files/2022-12/beecroft-brochure.pdf). Restrictions apply within managed areas only. Verify each site against current boundaries before release.
-* In dist/zones.json n is name, p is latitude and longitude, s is source code, a contains search aliases, d is the rule, page is a guide PDF page, g contains polygon flag and path. G/Y/B/R/U mean off-leash, timed, on-leash, prohibited and unknown. Run python3 scripts/pack.py after editing JSON. The tests check bundle consistency and Sydney time transitions, not field conditions.
-
-## Attribution
-
-Land adapted from [ABS ASGS LGA 2025](https://geo.abs.gov.au/arcgis/rest/services/ASGS2025/LGA/FeatureServer/0). Shoreline and named water polygons adapted from [NSW DCS Spatial Services Water Theme](https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Water_Theme/FeatureServer) layers 4 and 6. Selected place names and positions from [GeoNames](https://www.geonames.org/). Regional subsets converted to local coordinates in latitude/longitude order under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Leaflet 1.9.4 licence in dist. Council materials remain subject to their own terms.
+- [Eurobodalla Council](https://www.esc.nsw.gov.au/residents/pets/dog-friendly-beaches-and-areas) and its [KML](https://www.google.com/maps/d/kml?mid=1lOmOYcDPhekX_YHtqbkn6WdGjPWHyEzi&forcekml=1) supply 81 lines and 19 polygons.
+- [Shoalhaven policy §§3.5–3.7](https://doc.shoalhaven.nsw.gov.au/displaydoc.aspx?record=POL23/69#page=5), [November schedule](https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/8901006/preview_latest_final_version_pdf), [guide](https://doc.shoalhaven.nsw.gov.au/Displaydoc.aspx?Record=D23/449915), [Narrawallee Figure 2](https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/10520151/preview_latest_final_version_pdf#page=15), [Monument Beach closure](https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Hooded-Dotterel-protection-prompts-dog-restrictions-at-Monument-Beach). Review Monument in March 2027. [100 Beach Challenge](https://www.shoalhaven.com/100-beach-challenge/) provides place references only.
+- [NSW park estate](https://mapprod.environment.nsw.gov.au/arcgis/rest/services/EDP/Estate/MapServer/0), [NSW National Parks](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/jervis-bay-national-park/visitor-info), [Parks Australia](https://parksaustralia.gov.au/news/booderee-national-park-vertebrate-pest-1080-and-canid-pest-ejector-cpe-program/), [Defence](https://www.defence.gov.au/sites/default/files/2022-12/beecroft-brochure.pdf#page=4).
+- Roads and beach footprints adapted from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik NSW](https://download.geofabrik.de/australia-oceania/australia/new-south-wales/). OSM-derived geography in streets.js and zones.json is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Separate council guidance and third-party material retain their own terms.
+- Land adapted from [ABS ASGS 2025](https://geo.abs.gov.au/arcgis/rest/services/ASGS2025/LGA/FeatureServer/0), water and shoreline from [NSW DCS Spatial Services](https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Water_Theme/FeatureServer), selected place names from [GeoNames](https://www.geonames.org/), regional subsets under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Online [NSW Imagery Basemap](https://portal.spatial.nsw.gov.au/client/services?id=c04ce33be7a04a7884f786f5beb20b19) includes © Airbus DS 2025 via DCCEEW. [NSW Base Map](https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Base_Map/MapServer) © Department of Customer Service. No imagery tiles are bundled. See dist/Leaflet-LICENSE.txt for Leaflet 1.9.4.

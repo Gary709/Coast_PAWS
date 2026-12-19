@@ -5,12 +5,22 @@
 @media(max-width:740px){#map{inset:0 0 43%}aside{inset:auto 0 0;width:100%;height:46%;border-radius:23px 23px 0 0}aside.large{height:88%}header{padding:6px 15px 0}h1{font-size:24px}nav{margin:4px 0 8px}.hint{left:12px;top:14px}.chips{margin-top:2px}#expand{display:block;margin:auto;min-height:14px;width:84px;padding:0}#expand:before{content:'';display:block;background:#9da8ae;width:38px;height:5px;border-radius:5px;margin:auto}#count{padding:3px 0}main{padding-bottom:35px}.leaflet-control-attribution{display:none}}
 @media(max-height:600px) and (orientation:landscape){aside,aside.large{width:320px;inset:0 auto 0 0;height:100%}#map{inset:0 0 0 320px}.hint{display:none}#expand{display:none}}
 @media(prefers-color-scheme:dark){body{--paper:#19292f;--bg:#2a3d44;--sub:#bbced3;--accent:#72e5cc;--line:#34474f;color:#f4fcff}#map{filter:brightness(.81)}}
-</style>
-<div id=map></div><div class=hint id=hint></div>
+
+#bases{position:absolute;left:12px;bottom:34px;z-index:780;display:flex;padding:3px;border-radius:15px;background:var(--paper);box-shadow:0 1px 9px #10294140}
+#bases button{min-height:40px;padding:0 13px;border-radius:12px;font-size:14px}
+#bases [aria-pressed=true]{background:#00685e;color:white}
+#credit{position:absolute;bottom:0;left:0;background:#ffffffde;color:#142d35;font-size:10px;padding:2px 5px;z-index:760;line-height:1.2}
+#notice{position:absolute;bottom:86px;left:12px;background:var(--paper);color:var(--sub);font-size:12px;z-index:765}
+.roadName span{position:absolute;white-space:nowrap;color:#233244;font-size:11px;font-weight:600;text-shadow:-1px -1px 1px white,1px 1px 1px white,1px -1px 1px white,-1px 1px 1px white}
+#map{max-height:100%}.leaflet-container a{color:#00685e}
+@media(max-width:740px) and (orientation:portrait){#bases{bottom:calc(5.27% + 27px)}#credit{bottom:5.27%}#notice{bottom:calc(5.27% + 76px)}}
+@media(prefers-color-scheme:dark){#map{filter:none}}
+.jump{text-align:left;color:var(--accent);padding:0}.warning{margin-top:8px;color:var(--sub);font-size:14px}.hint{max-width:min(64vw,330px)}.label{font-size:13px}#credit{color:#19313b}</style>
+<div id=map><div id=bases role=group aria-label="Map style"><button>Satellite</button><button>Road</button><button>Offline</button></div><div id=notice></div><div id=credit></div></div><div class=hint id=hint></div>
 <div class=tools><button id=loc aria-label="My position">◎</button><button id=home aria-label="Show region">⌂</button><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button></div>
 <aside id=sheet><button id=expand aria-label="Change panel height"></button><header>
 <div class=bar><button id=back>‹ Beaches</button><h1>Coast Paws</h1><button id=saved>♡ Saved</button><button id=info aria-label="Map information">ⓘ</button></div>
 <nav id=regions></nav><div id=searchbar><input type=search placeholder="Search beaches or towns" aria-label="Search beaches or towns" id=q><div class=chips id=filters></div></div></header>
 <main id=list></main></aside>
 <dialog id=viewer><div class=bar><button id=closeMap>Done</button><strong>Council map</strong><button id=zoomMap>Zoom</button></div><img id=photo alt="Shoalhaven dog access map"></dialog>
-<script src=l.js></script><script src=data.js></script><script src=water.js></script><script src=rules.js></script><script src=app.js></script></html>
+<script src=l.js></script><script src=data.js></script><script src=water.js></script><script src=rules.js></script><script src=streets.js></script><script src=layers.js></script><script src=app.js></script></html>
