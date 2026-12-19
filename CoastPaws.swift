@@ -5,11 +5,14 @@ import WebKit
 }
 struct Atlas: UIViewRepresentable {
     class Delegate: NSObject, WKNavigationDelegate {
-        private var didRecover = false
+        var startURL: URL?
+        private var retries = 0
         func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
-            guard !didRecover else { return }
-            didRecover = true
-            webView.reload()
+            guard let url = startURL, retries < 2 else { return }
+            retries += 1
+            DispatchQueue.main.asyncAfter(deadline: .now() + Double(retries)) { [weak webView] in
+                webView?.loadFileURL(url, allowingReadAccessTo: Bundle.main.resourceURL!.appendingPathComponent("dist"))
+            }
         }
         func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
             if let url = action.request.url, url.scheme == "https" {
@@ -29,6 +32,7 @@ struct Atlas: UIViewRepresentable {
         if let region = CommandLine.arguments.first(where: { ["eurobodalla", "shoalhaven", "callala", "narrawallee", "callala-road", "narrawallee-road", "narrawallee-offline"].contains($0) }) {
             url.fragment = region
         }
+        context.coordinator.startURL = url.url
         web.loadFileURL(url.url!, allowingReadAccessTo: root)
         return web
     }

@@ -10,6 +10,6 @@ if len(sys.argv)>1:
   src=(root/(name+'.js')).read_text()
   if name=='app':
    images={i.stem:'data:image/jpeg;base64,'+base64.b64encode(i.read_bytes()).decode() for i in (root/'maps').glob('*.jpg')}
-   src='const embedded='+json.dumps(images)+';\n'+src.replace("'maps/'+i+'.jpg'",'embedded[i]')
+   src='const embedded='+json.dumps(images)+';\n'+src.replace("'maps/'+i+'.jpg'","(embedded[i]||'maps/'+i+'.jpg')")
   html=html.replace('<script src='+name+'.js></script>','<script>'+src+'</script>')
  Path(sys.argv[1]).write_text(html)

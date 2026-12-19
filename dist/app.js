@@ -9,12 +9,16 @@ sources.D='https://www.defence.gov.au/sites/default/files/2022-12/beecroft-broch
 for(const [code,park] of Object.entries({T:'murramarang',ET:'murramarang',EA:'eurobodalla',F:'meroo'}))sources[code]='https://www.nationalparks.nsw.gov.au/visit-a-park/parks/'+park+'-national-park/visitor-info'
 const effective=z=>z.s==='M'?statusAt(z):z.k
 const label=z=>z.conditional?'On-leash if public':labels[effective(z)]
+const [hash,style]=location.hash.slice(1).split('-')
 const m=L.map('map',{zoomControl:false,attributionControl:false,preferCanvas:true,minZoom:7,maxZoom:19,zoomSnap:.25}).setView([-35.832,150.19],14)
 m.createPane('baseLocal').style.zIndex=250
 const baseRenderer=L.canvas({pane:'baseLocal'})
-L.polygon(land,{renderer:baseRenderer,interactive:false,color:'#79b4aa',weight:1.4,fillColor:'#eff2dc',fillOpacity:1}).addTo(m)
-L.polygon(water,{renderer:baseRenderer,interactive:false,stroke:false,fillColor:'#acddeb',fillOpacity:1}).addTo(m)
-L.polyline(shore,{renderer:baseRenderer,interactive:false,color:'#679e97',weight:1.1}).addTo(m)
+function loadLocalMap(){
+ const local={renderer:baseRenderer,interactive:false}
+ L.polygon(land,{...local,color:'#79b4aa',weight:1.4,fillColor:'#eff2dc',fillOpacity:1}).addTo(m)
+ L.polygon(water,{...local,stroke:false,fillColor:'#acddeb',fillOpacity:1}).addTo(m)
+ L.polyline(shore,{...local,color:'#679e97',weight:1.1}).addTo(m)
+}
 
 L.DomEvent.disableClickPropagation($('bases'))
 const layer=L.layerGroup().addTo(m),names=L.layerGroup().addTo(m)
@@ -114,7 +118,7 @@ function show(z){
 }
 function clock(){document.querySelectorAll('[data-clock]').forEach(el=>el.textContent=labels[statusAt(zones[+el.dataset.clock])]+' now (Sydney)')}
 setInterval(clock,15000);document.addEventListener('visibilitychange',clock)
-function guide(i){$('photo').onerror=()=>{$('viewer').close();$('hint').textContent='Guide image missing. See the official link.'};$('photo').src='maps/'+i+'.jpg';$('photo').style.width='';$('viewer').showModal();$('viewer').scrollTo(0,0)}
+function guide(i){$('photo').onerror=()=>{$('viewer').close();$('hint').innerHTML='<a href="https://doc.shoalhaven.nsw.gov.au/Displaydoc.aspx?Record=D23/449915#page='+i+'">Open council map online ↗</a>'};$('photo').src='maps/'+i+'.jpg';$('photo').style.width='';$('viewer').showModal();$('viewer').scrollTo(0,0)}
 $('zoomMap').onclick=()=>$('photo').style.width=$('photo').style.width?'':'1150px'
 $('closeMap').onclick=()=>$('viewer').close()
 $('back').onclick=browse
@@ -133,10 +137,11 @@ $('info').onclick=()=>{
  $('list').innerHTML='<h2>About this map</h2><article>South Coast combines two council areas and nearby Jervis Bay park sites. Offline snapshot • 19 Dec 2026. Check signs before entering. Grey marks unresolved access or a location without a mapped extent. Dark pins group different rules. A pin never defines a legal boundary.</article><article>Eurobodalla lines and polygons come from Council. Other shapes follow approximate beach and street features. Dashed blue shows the public on-leash default only where council rules apply. Grey shows unknown access. Check council diagrams and signs. Satellite and Road request NSW tiles online. Offline uses local roads and water. No live closures or routing.</article><article>Beach outlines and roads adapted from © OpenStreetMap contributors (ODbL). NSW imagery © Airbus DS 2025 via DCCEEW and NSW DCS. Hydrography and shoreline adapted from NSW DCS Spatial Services, NSW Water Theme (CC BY 4.0). Land adapted from ABS ASGS 2025 LGA boundaries (CC BY 4.0). Some place names from GeoNames (CC BY 4.0). Leaflet 1.9.4. Links require internet.<a href="https://www.openstreetmap.org/copyright">OpenStreetMap licensing</a><a href="'+sources.E+'">Eurobodalla Council</a><a href="'+council+'">Shoalhaven City Council</a><a href="'+sources.P+'">Parks Australia</a><a href="'+sources.N+'">NSW National Parks</a></article>'
  $('list').scrollTop=0
 }
-const [hash,style]=location.hash.slice(1).split('-')
-switchTo(hash==='eurobodalla'?1:hash==='shoalhaven'?2:0)
+if(!['callala','narrawallee'].includes(hash))switchTo(hash==='eurobodalla'?1:hash==='shoalhaven'?2:0)
 
+if(hash==='callala'||hash==='narrawallee')region=2
 if(hash==='callala')show(zones.find(z=>z.n==='Callala Beach · central'))
 if(hash==='narrawallee')show(zones.find(z=>z.n.includes('BA8–BA3')))
 
 setupLayers(m,style)
+requestAnimationFrame(()=>requestAnimationFrame(loadLocalMap))
