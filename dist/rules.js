@@ -3,6 +3,24 @@ function statusAt(z,date=new Date()){
  const m=+parts.month,h=+parts.hour+parts.minute/60
  if(z.s==='M' && (+parts.year>2027||(+parts.year===2027&&m>=3)))return 'U'
  if(z.k!=='Y')return z.k
+ if(z.rule){
+  const dst=parts.timeZoneName.includes('11'),day=+parts.year*10000+m*100+(+parts.day)
+  switch(z.rule){
+   case 'birubi':return (m>=5&&m<=9)||h<9||h>=17?'G':'B'
+   case 'greenhills':return h<10||h>=(dst?16:15)?'G':'R'
+   case 'mona':return day<20251014||day>20271013?'U':
+    (h>=(dst?5.5:6)&&h<10)||(h>=(dst?17:16)&&h<(dst?21:19))?'G':'R'
+   case 'orange':
+    if(h<9||h>18)return 'B'
+    if(h<=16)return 'R'
+    if(m===9)return 'U' // school holiday start moves each year
+    return (m===4&&+parts.day>25)||(m>=5&&m<9)?'B':'R'
+   case 'horderns':
+    if(m>=5&&m<=8)return 'G'
+    return [6,0].includes(new Date(Date.UTC(+parts.year,m-1,+parts.day)).getUTCDay())?'R':'U'
+   default:return 'U' // sunrise, public holidays or special events require a local check
+  }
+ }
  if(z.s==='E')return m>=5&&m<=10||h<9||h>17?'G':'R'
  if(z.n.includes('Narrawallee'))return !parts.timeZoneName.includes('11')||h<8||h>=16?'G':'B'
  return (m>=5&&m<=9?h<10||h>=15:h<8||h>=16)?'G':'B'

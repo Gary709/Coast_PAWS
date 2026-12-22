@@ -29,7 +29,7 @@ struct Atlas: UIViewRepresentable {
         web.scrollView.bounces = false
         let root = Bundle.main.resourceURL!.appendingPathComponent("dist")
         var url = URLComponents(url: root.appendingPathComponent("index.html"), resolvingAgainstBaseURL: false)!
-        if let region = CommandLine.arguments.first(where: { ["eurobodalla", "shoalhaven", "callala", "narrawallee", "callala-road", "narrawallee-road", "narrawallee-offline"].contains($0) }) {
+        if let region = CommandLine.arguments.first(where: { ["anna", "anna-road", "anna-offline", "southcoast", "eurobodalla", "shoalhaven", "callala", "narrawallee", "callala-road", "narrawallee-road", "narrawallee-offline"].contains($0) }) {
             url.fragment = region
         }
         context.coordinator.startURL = url.url
