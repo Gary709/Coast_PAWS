@@ -36104,7 +36104,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Burning Palms Beach",
@@ -36283,7 +36284,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "South Era Beach",
@@ -36434,7 +36436,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "North Era Beach",
@@ -36533,7 +36536,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Little Garie Beach",
@@ -36600,7 +36604,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Garie Beach",
@@ -36855,7 +36860,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Little Marley Beach",
@@ -36954,7 +36960,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Marley Beach",
@@ -37225,7 +37232,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Jibbon Beach",
@@ -37424,7 +37432,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Shelley Beach",
@@ -37491,7 +37500,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Little Jibbon Beach",
@@ -37562,7 +37572,8 @@
   "region": "Sutherland",
   "url": "https://www.nationalparks.nsw.gov.au/conservation-and-heritage/care-for-parks/dogs-in-parks",
   "method": "Approximate beach footprint",
-  "a": "Royal National Park"
+  "a": "Royal National Park Sydney",
+  "sydney": true
  },
  {
   "n": "Horderns Beach",
@@ -37689,8 +37700,9 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/hordens-beach-dog-off-leash-area%2C-bundeena",
   "method": "Approximate beach footprint",
-  "a": "Bundeena",
-  "rule": "horderns"
+  "a": "Bundeena Sydney",
+  "rule": "horderns",
+  "sydney": true
  },
  {
   "n": "Cronulla Beach",
@@ -37785,7 +37797,8 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "Blackwoods Beach",
@@ -37860,7 +37873,8 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "North Cronulla Beach",
@@ -37927,7 +37941,8 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "Elouera Beach",
@@ -37988,13 +38003,14 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "Suth",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "k": "R",
+  "s": "shire",
+  "d": "No dogs on sand. Leashed dogs can use the walkway and grass behind the dunes.",
   "region": "Sutherland",
-  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla",
+  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/httpssutherland-shire-council.matrix.squiz.cloudplay-and-explorethe-outdoorsall-parks-reservesElouera20Beach2C20Cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "Boat Harbour Beach",
@@ -38181,7 +38197,8 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "Wanda Beach",
@@ -38316,7 +38333,8 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/greenhills-beach-dog-off-leash-area%2C-cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla"
+  "a": "Cronulla Sydney",
+  "sydney": true
  },
  {
   "n": "Greenhills Beach",
@@ -38423,634 +38441,9 @@
   "region": "Sutherland",
   "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/greenhills-beach-dog-off-leash-area%2C-cronulla",
   "method": "Approximate beach footprint",
-  "a": "Cronulla",
-  "rule": "greenhills"
- },
- {
-  "n": "Silver Beach",
-  "p": [
-   -34.007544,
-   151.193995
-  ],
-  "g": [
-   1,
-   [
-    [
-     -34.007187,
-     151.193275
-    ],
-    [
-     -34.007443,
-     151.193916
-    ],
-    [
-     -34.007493,
-     151.194129
-    ],
-    [
-     -34.007508,
-     151.194405
-    ],
-    [
-     -34.007449,
-     151.194794
-    ],
-    [
-     -34.007387,
-     151.19492
-    ],
-    [
-     -34.007195,
-     151.194996
-    ],
-    [
-     -34.007458,
-     151.19507
-    ],
-    [
-     -34.007531,
-     151.195127
-    ],
-    [
-     -34.007884,
-     151.196085
-    ],
-    [
-     -34.007953,
-     151.196437
-    ],
-    [
-     -34.00795,
-     151.196614
-    ],
-    [
-     -34.007872,
-     151.196903
-    ],
-    [
-     -34.007708,
-     151.197226
-    ],
-    [
-     -34.007703,
-     151.197317
-    ],
-    [
-     -34.007595,
-     151.19743
-    ],
-    [
-     -34.007814,
-     151.197958
-    ],
-    [
-     -34.007912,
-     151.198357
-    ],
-    [
-     -34.007806,
-     151.198886
-    ],
-    [
-     -34.007624,
-     151.199225
-    ],
-    [
-     -34.007606,
-     151.199311
-    ],
-    [
-     -34.00774,
-     151.199561
-    ],
-    [
-     -34.007897,
-     151.200198
-    ],
-    [
-     -34.007818,
-     151.20089
-    ],
-    [
-     -34.007841,
-     151.20156
-    ],
-    [
-     -34.008,
-     151.20199
-    ],
-    [
-     -34.008013,
-     151.202283
-    ],
-    [
-     -34.007976,
-     151.202602
-    ],
-    [
-     -34.007881,
-     151.202867
-    ],
-    [
-     -34.007885,
-     151.202998
-    ],
-    [
-     -34.007969,
-     151.203415
-    ],
-    [
-     -34.008149,
-     151.203828
-    ],
-    [
-     -34.008162,
-     151.203935
-    ],
-    [
-     -34.008103,
-     151.204194
-    ],
-    [
-     -34.008064,
-     151.20468
-    ],
-    [
-     -34.008023,
-     151.204867
-    ],
-    [
-     -34.008028,
-     151.20494
-    ],
-    [
-     -34.008168,
-     151.205214
-    ],
-    [
-     -34.008258,
-     151.20598
-    ],
-    [
-     -34.008259,
-     151.20631
-    ],
-    [
-     -34.008163,
-     151.206807
-    ],
-    [
-     -34.008159,
-     151.206956
-    ],
-    [
-     -34.008227,
-     151.207361
-    ],
-    [
-     -34.008243,
-     151.207816
-    ],
-    [
-     -34.008072,
-     151.208744
-    ],
-    [
-     -34.008146,
-     151.209257
-    ],
-    [
-     -34.008203,
-     151.209314
-    ],
-    [
-     -34.008199,
-     151.209572
-    ],
-    [
-     -34.008233,
-     151.209815
-    ],
-    [
-     -34.008033,
-     151.210562
-    ],
-    [
-     -34.007981,
-     151.211351
-    ],
-    [
-     -34.007915,
-     151.211661
-    ],
-    [
-     -34.00761,
-     151.212313
-    ],
-    [
-     -34.007413,
-     151.21349
-    ],
-    [
-     -34.006903,
-     151.214674
-    ],
-    [
-     -34.006789,
-     151.21471
-    ],
-    [
-     -34.006725,
-     151.214792
-    ],
-    [
-     -34.006647,
-     151.214984
-    ],
-    [
-     -34.006624,
-     151.215315
-    ],
-    [
-     -34.006821,
-     151.214927
-    ],
-    [
-     -34.00703,
-     151.214647
-    ],
-    [
-     -34.007359,
-     151.213927
-    ],
-    [
-     -34.00748,
-     151.213588
-    ],
-    [
-     -34.007678,
-     151.212358
-    ],
-    [
-     -34.00796,
-     151.211877
-    ],
-    [
-     -34.008059,
-     151.211412
-    ],
-    [
-     -34.008143,
-     151.210613
-    ],
-    [
-     -34.008282,
-     151.21
-    ],
-    [
-     -34.008323,
-     151.209502
-    ],
-    [
-     -34.008314,
-     151.208791
-    ],
-    [
-     -34.008459,
-     151.208076
-    ],
-    [
-     -34.008421,
-     151.207026
-    ],
-    [
-     -34.008472,
-     151.206952
-    ],
-    [
-     -34.00841,
-     151.205341
-    ],
-    [
-     -34.00836,
-     151.204958
-    ],
-    [
-     -34.008381,
-     151.204528
-    ],
-    [
-     -34.008342,
-     151.203547
-    ],
-    [
-     -34.008217,
-     151.203164
-    ],
-    [
-     -34.008189,
-     151.202893
-    ],
-    [
-     -34.008271,
-     151.20265
-    ],
-    [
-     -34.008273,
-     151.202344
-    ],
-    [
-     -34.00805,
-     151.201269
-    ],
-    [
-     -34.008056,
-     151.201056
-    ],
-    [
-     -34.008172,
-     151.200644
-    ],
-    [
-     -34.008147,
-     151.200287
-    ],
-    [
-     -34.008124,
-     151.200081
-    ],
-    [
-     -34.00806,
-     151.199856
-    ],
-    [
-     -34.00784,
-     151.199257
-    ],
-    [
-     -34.007853,
-     151.199125
-    ],
-    [
-     -34.007986,
-     151.198657
-    ],
-    [
-     -34.008027,
-     151.198339
-    ],
-    [
-     -34.007854,
-     151.197563
-    ],
-    [
-     -34.007858,
-     151.197043
-    ],
-    [
-     -34.008015,
-     151.196688
-    ],
-    [
-     -34.008012,
-     151.196526
-    ],
-    [
-     -34.007997,
-     151.196362
-    ],
-    [
-     -34.007666,
-     151.195093
-    ],
-    [
-     -34.007767,
-     151.194799
-    ],
-    [
-     -34.007986,
-     151.194621
-    ],
-    [
-     -34.007741,
-     151.193405
-    ],
-    [
-     -34.007481,
-     151.192629
-    ],
-    [
-     -34.007362,
-     151.19243
-    ],
-    [
-     -34.007278,
-     151.19237
-    ],
-    [
-     -34.006993,
-     151.192258
-    ],
-    [
-     -34.007001,
-     151.19217
-    ],
-    [
-     -34.006966,
-     151.19216
-    ],
-    [
-     -34.006949,
-     151.192216
-    ],
-    [
-     -34.006865,
-     151.192255
-    ],
-    [
-     -34.006799,
-     151.192345
-    ],
-    [
-     -34.006929,
-     151.192723
-    ],
-    [
-     -34.007187,
-     151.193275
-    ]
-   ]
-  ],
-  "k": "U",
-  "s": "Silver",
-  "d": "Off-leash only between the third and fourth western rock groynes near Bonna Point. Dogs prohibited everywhere else. Groyne positions unconfirmed.",
-  "region": "Sutherland",
-  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach",
-  "method": "Approximate beach footprint",
-  "a": "Kurnell"
- },
- {
-  "n": "Kyeemagh Beach",
-  "p": [
-   -33.95561,
-   151.195677
-  ],
-  "g": [
-   1,
-   [
-    [
-     -33.953584,
-     151.192645
-    ],
-    [
-     -33.954223,
-     151.193099
-    ],
-    [
-     -33.954351,
-     151.193584
-    ],
-    [
-     -33.954563,
-     151.193934
-    ],
-    [
-     -33.954658,
-     151.19402
-    ],
-    [
-     -33.954725,
-     151.194197
-    ],
-    [
-     -33.955148,
-     151.194985
-    ],
-    [
-     -33.955198,
-     151.194975
-    ],
-    [
-     -33.955385,
-     151.195199
-    ],
-    [
-     -33.955525,
-     151.195572
-    ],
-    [
-     -33.955589,
-     151.195893
-    ],
-    [
-     -33.955705,
-     151.196209
-    ],
-    [
-     -33.95585,
-     151.196496
-    ],
-    [
-     -33.955951,
-     151.196787
-    ],
-    [
-     -33.956286,
-     151.197545
-    ],
-    [
-     -33.956476,
-     151.197699
-    ],
-    [
-     -33.95707,
-     151.198497
-    ],
-    [
-     -33.956998,
-     151.198565
-    ],
-    [
-     -33.956791,
-     151.198623
-    ],
-    [
-     -33.956943,
-     151.198714
-    ],
-    [
-     -33.957094,
-     151.198685
-    ],
-    [
-     -33.957194,
-     151.198612
-    ],
-    [
-     -33.957638,
-     151.198679
-    ],
-    [
-     -33.957016,
-     151.19813
-    ],
-    [
-     -33.957138,
-     151.197654
-    ],
-    [
-     -33.956948,
-     151.197235
-    ],
-    [
-     -33.95665,
-     151.197214
-    ],
-    [
-     -33.956482,
-     151.197071
-    ],
-    [
-     -33.955436,
-     151.195057
-    ],
-    [
-     -33.955256,
-     151.194777
-    ],
-    [
-     -33.955086,
-     151.194131
-    ],
-    [
-     -33.955076,
-     151.19374
-    ],
-    [
-     -33.954806,
-     151.193722
-    ],
-    [
-     -33.954341,
-     151.192922
-    ],
-    [
-     -33.953966,
-     151.192695
-    ],
-    [
-     -33.953584,
-     151.192645
-    ]
-   ]
-  ],
-  "k": "U",
-  "s": "Bayside",
-  "d": "Kyeemagh has a designated off-leash area. Check the signed limits north of the baths. This outline does not establish permission.",
-  "region": "Bayside",
-  "url": "https://www.bayside.nsw.gov.au/recreation/places/beaches",
-  "method": "Approximate beach footprint",
-  "a": "Lady Robinsons Beach"
+  "a": "Cronulla Sydney",
+  "rule": "greenhills",
+  "sydney": true
  },
  {
   "n": "Malabar Beach",
@@ -39157,7 +38550,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Coogee Beach",
@@ -39332,7 +38726,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Clovelly Beach",
@@ -39395,7 +38790,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Maroubra Beach",
@@ -39470,7 +38866,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "South Maroubra Beach",
@@ -39501,7 +38898,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Gordons Bay Beach",
@@ -39532,7 +38930,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Little Bay Beach",
@@ -39607,114 +39006,8 @@
   "region": "Randwick",
   "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
   "method": "Approximate shoreline",
-  "a": ""
- },
- {
-  "n": "Yarra Bay Beach",
-  "p": [
-   -33.985324,
-   151.231317
-  ],
-  "g": [
-   0,
-   [
-    [
-     -33.987622,
-     151.230147
-    ],
-    [
-     -33.987635,
-     151.230309
-    ],
-    [
-     -33.987676,
-     151.23039
-    ],
-    [
-     -33.987825,
-     151.230424
-    ],
-    [
-     -33.987962,
-     151.230613
-    ],
-    [
-     -33.987778,
-     151.230979
-    ],
-    [
-     -33.98755,
-     151.231216
-    ],
-    [
-     -33.987224,
-     151.231398
-    ],
-    [
-     -33.986889,
-     151.231486
-    ],
-    [
-     -33.986335,
-     151.231536
-    ],
-    [
-     -33.985857,
-     151.23146
-    ],
-    [
-     -33.985057,
-     151.231237
-    ],
-    [
-     -33.984763,
-     151.231052
-    ],
-    [
-     -33.984587,
-     151.23089
-    ],
-    [
-     -33.984531,
-     151.230772
-    ],
-    [
-     -33.984696,
-     151.230666
-    ],
-    [
-     -33.984733,
-     151.230578
-    ],
-    [
-     -33.984712,
-     151.230558
-    ],
-    [
-     -33.984232,
-     151.230859
-    ],
-    [
-     -33.98357,
-     151.230297
-    ],
-    [
-     -33.983136,
-     151.229817
-    ],
-    [
-     -33.982964,
-     151.229587
-    ]
-   ]
-  ],
-  "k": "R",
-  "s": "Randwick",
-  "d": "No pet dogs on this beach. Check signs at the entrance.",
-  "region": "Randwick",
-  "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
-  "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Tamarama Beach",
@@ -39837,7 +39130,8 @@
   "region": "Waverley",
   "url": "https://www.waverley.nsw.gov.au/media/documents/residents/Pets/GD00819_Dogs_in_Public_Places_Brochure.pdf#page=1",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Bondi Beach",
@@ -40128,7 +39422,8 @@
   "region": "Waverley",
   "url": "https://www.waverley.nsw.gov.au/media/documents/residents/Pets/GD00819_Dogs_in_Public_Places_Brochure.pdf#page=1",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Bronte Beach",
@@ -40175,7 +39470,8 @@
   "region": "Waverley",
   "url": "https://www.waverley.nsw.gov.au/media/documents/residents/Pets/GD00819_Dogs_in_Public_Places_Brochure.pdf#page=1",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Camp Cove Beach",
@@ -40254,7 +39550,8 @@
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Double Bay Beach",
@@ -40369,7 +39666,8 @@
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Bellamy Beach",
@@ -40456,58 +39754,8 @@
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
- },
- {
-  "n": "Tingira Beach",
-  "p": [
-   -33.857526,
-   151.268292
-  ],
-  "g": [
-   1,
-   [
-    [
-     -33.857351,
-     151.267991
-    ],
-    [
-     -33.857231,
-     151.268084
-    ],
-    [
-     -33.857233,
-     151.268201
-    ],
-    [
-     -33.857366,
-     151.26824
-    ],
-    [
-     -33.857633,
-     151.268449
-    ],
-    [
-     -33.857691,
-     151.268382
-    ],
-    [
-     -33.857395,
-     151.268074
-    ],
-    [
-     -33.857351,
-     151.267991
-    ]
-   ]
-  ],
-  "k": "B",
-  "s": "Woollahra",
-  "d": "Keep dogs on lead on the beach adjoining Tingira Memorial Park.",
-  "region": "Woollahra",
-  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Watsons Bay · Robertson Park",
@@ -40574,143 +39822,9 @@
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": "",
-  "rule": "event"
- },
- {
-  "n": "Rose Bay Beach",
-  "p": [
-   -33.869308,
-   151.268491
-  ],
-  "g": [
-   1,
-   [
-    [
-     -33.867994,
-     151.269749
-    ],
-    [
-     -33.86844,
-     151.269377
-    ],
-    [
-     -33.868421,
-     151.269334
-    ],
-    [
-     -33.868534,
-     151.26925
-    ],
-    [
-     -33.868554,
-     151.269282
-    ],
-    [
-     -33.868663,
-     151.269194
-    ],
-    [
-     -33.869539,
-     151.268384
-    ],
-    [
-     -33.870241,
-     151.267566
-    ],
-    [
-     -33.870601,
-     151.267087
-    ],
-    [
-     -33.871107,
-     151.266215
-    ],
-    [
-     -33.870947,
-     151.266042
-    ],
-    [
-     -33.870898,
-     151.266062
-    ],
-    [
-     -33.870848,
-     151.26614
-    ],
-    [
-     -33.870889,
-     151.266176
-    ],
-    [
-     -33.870843,
-     151.266439
-    ],
-    [
-     -33.870571,
-     151.267024
-    ],
-    [
-     -33.870257,
-     151.267435
-    ],
-    [
-     -33.869679,
-     151.268093
-    ],
-    [
-     -33.869194,
-     151.268461
-    ],
-    [
-     -33.868803,
-     151.26857
-    ],
-    [
-     -33.868443,
-     151.268881
-    ],
-    [
-     -33.867961,
-     151.269486
-    ],
-    [
-     -33.867796,
-     151.269653
-    ],
-    [
-     -33.867594,
-     151.269795
-    ],
-    [
-     -33.867466,
-     151.26993
-    ],
-    [
-     -33.867751,
-     151.26981
-    ],
-    [
-     -33.867835,
-     151.269723
-    ],
-    [
-     -33.867894,
-     151.269706
-    ],
-    [
-     -33.867994,
-     151.269749
-    ]
-   ]
-  ],
-  "k": "U",
-  "s": "Woollahra",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Woollahra",
-  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "rule": "event",
+  "sydney": true
  },
  {
   "n": "Lady Martins Beach",
@@ -40779,13 +39893,14 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "Woollahra",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "k": "B",
+  "s": "lady",
+  "d": "Keep dogs on lead at all times.",
   "region": "Woollahra",
-  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "url": "https://www.woollahra.nsw.gov.au/Recreation/List-of-Parks-Reserves-and-Playgrounds/Lady-Martins-Beach",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Point Piper Sydney",
+  "sydney": true
  },
  {
   "n": "Queens Beach",
@@ -40840,7 +39955,8 @@
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Kutti Beach",
@@ -40901,13 +40017,14 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Woollahra",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "No dogs on the beach, even on lead.",
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Vaucluse Sydney",
+  "sydney": true
  },
  {
   "n": "Gibson's Beach",
@@ -40964,13 +40081,14 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Woollahra",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "Dogs prohibited in the reserve and on the sand. On lead on the footpath only.",
   "region": "Woollahra",
   "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Gibsons Watsons Bay Sydney",
+  "sydney": true
  },
  {
   "n": "Balmoral Beach",
@@ -41293,7 +40411,8 @@
   "region": "Mosman",
   "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Chinamans Beach",
@@ -41388,7 +40507,8 @@
   "region": "Mosman",
   "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Shelly Beach",
@@ -41463,7 +40583,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Fairlight Beach",
@@ -41534,7 +40655,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Delwood Beach",
@@ -41601,7 +40723,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Manly Beach",
@@ -41720,7 +40843,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Freshwater Beach",
@@ -41863,7 +40987,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Curl Curl Beach",
@@ -42154,7 +41279,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Dee Why Beach",
@@ -42345,7 +41471,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Long Reef Beach",
@@ -42632,7 +41759,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Collaroy Beach",
@@ -42815,7 +41943,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Narrabeen Beach",
@@ -42938,7 +42067,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "North Narrabeen Beach",
@@ -43269,7 +42399,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Turimetta Beach",
@@ -43440,7 +42571,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Warriewood Beach",
@@ -43563,7 +42695,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Basin Beach",
@@ -43694,7 +42827,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Bungan Beach",
@@ -43781,7 +42915,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Newport Beach",
@@ -43992,7 +43127,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Bilgola Beach",
@@ -44115,7 +43251,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Whale Beach",
@@ -44210,7 +43347,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Avalon Beach",
@@ -44273,7 +43411,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Palm Beach",
@@ -44332,7 +43471,8 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "Sydney",
+  "sydney": true
  },
  {
   "n": "Mona Vale Beach · cliff buffer",
@@ -44375,8 +43515,9 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial",
   "method": "Approximate beach footprint",
-  "a": "",
-  "group": "north-21"
+  "a": "Sydney",
+  "group": "north-21",
+  "sydney": true
  },
  {
   "n": "Mona Vale Beach · south trial",
@@ -44451,9 +43592,10 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial",
   "method": "Approximate beach footprint",
-  "a": "",
+  "a": "Sydney",
   "group": "north-21",
-  "rule": "mona"
+  "rule": "mona",
+  "sydney": true
  },
  {
   "n": "Mona Vale Beach · north",
@@ -44584,8 +43726,9 @@
   "region": "Northern Beaches",
   "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial",
   "method": "Approximate beach footprint",
-  "a": "",
-  "group": "north-21"
+  "a": "Sydney",
+  "group": "north-21",
+  "sydney": true
  },
  {
   "n": "Little Tallow Beach",
@@ -50866,5 +50009,7399 @@
   "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/seven-mile-beach-national-park/visitor-info",
   "method": "Approximate beach footprint",
   "a": "Gerroa Shoalhaven Heads"
+ },
+ {
+  "n": "Kyeemagh · north buffer",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.949809,
+   151.168024
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.949693,
+     151.167439
+    ],
+    [
+     -33.949634,
+     151.167798
+    ],
+    [
+     -33.94977,
+     151.167901
+    ],
+    [
+     -33.949849,
+     151.16815
+    ],
+    [
+     -33.949976,
+     151.168666
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-km",
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+ },
+ {
+  "n": "Kyeemagh Dog Beach · Gates 60–61",
+  "k": "G",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "Off-leash 24/7 inside the marked area only. Leash on both access paths. The current Council listing supersedes the hours printed on the older access diagram. Follow posted signs.",
+  "p": [
+   -33.949771,
+   151.16712
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.949868,
+     151.166806
+    ],
+    [
+     -33.949716,
+     151.167299
+    ],
+    [
+     -33.949693,
+     151.167439
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-km",
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+ },
+ {
+  "n": "Kyeemagh · Gate 60 path",
+  "k": "B",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "Keep dogs on lead until inside the signed exercise area. This line shows the approach only.",
+  "p": [
+   -33.94957,
+   151.166344
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.949403,
+     151.166047
+    ],
+    [
+     -33.949737,
+     151.166641
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-km",
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+ },
+ {
+  "n": "Kyeemagh · Gate 61 path",
+  "k": "B",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "Keep dogs on lead until inside the signed exercise area. This line shows the approach only.",
+  "p": [
+   -33.94909,
+   151.166996
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.948726,
+     151.166779
+    ],
+    [
+     -33.949455,
+     151.167214
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-km",
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+ },
+ {
+  "n": "Kyeemagh Beach · south of Gate 60",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.952183,
+   151.163281
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.949868,
+     151.166806
+    ],
+    [
+     -33.950029,
+     151.166286
+    ],
+    [
+     -33.950399,
+     151.165578
+    ],
+    [
+     -33.951279,
+     151.16415
+    ],
+    [
+     -33.952327,
+     151.163142
+    ],
+    [
+     -33.953304,
+     151.162099
+    ],
+    [
+     -33.953587,
+     151.161872
+    ],
+    [
+     -33.954097,
+     151.161562
+    ],
+    [
+     -33.955297,
+     151.16052
+    ],
+    [
+     -33.955377,
+     151.160466
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-km",
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+ },
+ {
+  "n": "Brighton-Le-Sands Beach",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.960929,
+   151.157362
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.955377,
+     151.160466
+    ],
+    [
+     -33.956104,
+     151.159978
+    ],
+    [
+     -33.956862,
+     151.159638
+    ],
+    [
+     -33.957262,
+     151.159337
+    ],
+    [
+     -33.957527,
+     151.159182
+    ],
+    [
+     -33.957825,
+     151.158838
+    ],
+    [
+     -33.958439,
+     151.158453
+    ],
+    [
+     -33.959116,
+     151.1581
+    ],
+    [
+     -33.959427,
+     151.15796
+    ],
+    [
+     -33.960669,
+     151.157473
+    ],
+    [
+     -33.961242,
+     151.157228
+    ],
+    [
+     -33.962247,
+     151.156762
+    ],
+    [
+     -33.962757,
+     151.156442
+    ],
+    [
+     -33.963527,
+     151.156122
+    ],
+    [
+     -33.964223,
+     151.155807
+    ],
+    [
+     -33.965165,
+     151.155414
+    ],
+    [
+     -33.966034,
+     151.155106
+    ],
+    [
+     -33.96679,
+     151.154776
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32"
+ },
+ {
+  "n": "Monterey Beach",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.973735,
+   151.151661
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.96679,
+     151.154776
+    ],
+    [
+     -33.967052,
+     151.154662
+    ],
+    [
+     -33.96825,
+     151.154039
+    ],
+    [
+     -33.968704,
+     151.153834
+    ],
+    [
+     -33.969841,
+     151.15348
+    ],
+    [
+     -33.970167,
+     151.153202
+    ],
+    [
+     -33.970542,
+     151.152995
+    ],
+    [
+     -33.97123,
+     151.152562
+    ],
+    [
+     -33.972263,
+     151.152063
+    ],
+    [
+     -33.972674,
+     151.152124
+    ],
+    [
+     -33.973176,
+     151.151861
+    ],
+    [
+     -33.975203,
+     151.151131
+    ],
+    [
+     -33.975701,
+     151.151093
+    ],
+    [
+     -33.976557,
+     151.150902
+    ],
+    [
+     -33.978832,
+     151.150358
+    ],
+    [
+     -33.979122,
+     151.150044
+    ],
+    [
+     -33.979557,
+     151.150006
+    ],
+    [
+     -33.979972,
+     151.149878
+    ],
+    [
+     -33.980439,
+     151.149648
+    ],
+    [
+     -33.980786,
+     151.149556
+    ],
+    [
+     -33.980977,
+     151.149376
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32"
+ },
+ {
+  "n": "Ramsgate Beach",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.985117,
+   151.14819
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.980977,
+     151.149376
+    ],
+    [
+     -33.981368,
+     151.149129
+    ],
+    [
+     -33.981917,
+     151.148932
+    ],
+    [
+     -33.982947,
+     151.148602
+    ],
+    [
+     -33.983747,
+     151.148416
+    ],
+    [
+     -33.984779,
+     151.14833
+    ],
+    [
+     -33.98493,
+     151.148213
+    ],
+    [
+     -33.984983,
+     151.148194
+    ],
+    [
+     -33.985806,
+     151.148174
+    ],
+    [
+     -33.986095,
+     151.148245
+    ],
+    [
+     -33.989286,
+     151.148332
+    ],
+    [
+     -33.989464,
+     151.148279
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32"
+ },
+ {
+  "n": "Dolls Point Beach",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.99332,
+   151.148839
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.989464,
+     151.148279
+    ],
+    [
+     -33.989776,
+     151.148187
+    ],
+    [
+     -33.991491,
+     151.148298
+    ],
+    [
+     -33.993147,
+     151.148667
+    ],
+    [
+     -33.993377,
+     151.148895
+    ],
+    [
+     -33.993848,
+     151.148906
+    ],
+    [
+     -33.99422,
+     151.148885
+    ],
+    [
+     -33.994322,
+     151.148857
+    ],
+    [
+     -33.994506,
+     151.148678
+    ],
+    [
+     -33.994907,
+     151.148436
+    ],
+    [
+     -33.995301,
+     151.148319
+    ],
+    [
+     -33.995985,
+     151.147858
+    ],
+    [
+     -33.996597,
+     151.147076
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32"
+ },
+ {
+  "n": "Sandringham Beach",
+  "k": "R",
+  "s": "km",
+  "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
+  "d": "No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh.",
+  "p": [
+   -33.997113,
+   151.142334
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.996597,
+     151.147076
+    ],
+    [
+     -33.996653,
+     151.147005
+    ],
+    [
+     -33.996975,
+     151.146735
+    ],
+    [
+     -33.997145,
+     151.146447
+    ],
+    [
+     -33.997322,
+     151.146105
+    ],
+    [
+     -33.997496,
+     151.145678
+    ],
+    [
+     -33.997375,
+     151.14504
+    ],
+    [
+     -33.997168,
+     151.144555
+    ],
+    [
+     -33.997402,
+     151.144014
+    ],
+    [
+     -33.997462,
+     151.143599
+    ],
+    [
+     -33.997127,
+     151.143202
+    ],
+    [
+     -33.997223,
+     151.143119
+    ],
+    [
+     -33.997188,
+     151.143054
+    ],
+    [
+     -33.997107,
+     151.142282
+    ],
+    [
+     -33.997373,
+     151.141727
+    ],
+    [
+     -33.997671,
+     151.141351
+    ],
+    [
+     -33.997934,
+     151.140951
+    ],
+    [
+     -33.999158,
+     151.140302
+    ],
+    [
+     -33.999947,
+     151.140068
+    ],
+    [
+     -33.999978,
+     151.14019
+    ],
+    [
+     -34.000151,
+     151.140161
+    ],
+    [
+     -34.000135,
+     151.140048
+    ],
+    [
+     -34.00071,
+     151.139934
+    ],
+    [
+     -34.001193,
+     151.139899
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32"
+ },
+ {
+  "n": "Foreshore Beach · Port Botany",
+  "k": "U",
+  "s": "bot6",
+  "url": "https://www.portauthoritynsw.com.au/sites/default/files/media/migrated/files/pehep_report_execsummary.pdf#page=31",
+  "d": "Check port access, wildlife restrictions and signs. This site is separate from the Kyeemagh dog beach.",
+  "p": [
+   -33.95561,
+   151.195677
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.953584,
+     151.192645
+    ],
+    [
+     -33.954223,
+     151.193099
+    ],
+    [
+     -33.954351,
+     151.193584
+    ],
+    [
+     -33.954563,
+     151.193934
+    ],
+    [
+     -33.954658,
+     151.19402
+    ],
+    [
+     -33.954725,
+     151.194197
+    ],
+    [
+     -33.955084,
+     151.194841
+    ],
+    [
+     -33.955148,
+     151.194985
+    ],
+    [
+     -33.955198,
+     151.194975
+    ],
+    [
+     -33.955385,
+     151.195199
+    ],
+    [
+     -33.955449,
+     151.195335
+    ],
+    [
+     -33.955525,
+     151.195572
+    ],
+    [
+     -33.955589,
+     151.195893
+    ],
+    [
+     -33.955705,
+     151.196209
+    ],
+    [
+     -33.955799,
+     151.196421
+    ],
+    [
+     -33.95585,
+     151.196496
+    ],
+    [
+     -33.955951,
+     151.196787
+    ],
+    [
+     -33.956081,
+     151.197089
+    ],
+    [
+     -33.956202,
+     151.197318
+    ],
+    [
+     -33.956286,
+     151.197545
+    ],
+    [
+     -33.956476,
+     151.197699
+    ],
+    [
+     -33.956832,
+     151.198204
+    ],
+    [
+     -33.95707,
+     151.198497
+    ],
+    [
+     -33.956998,
+     151.198565
+    ],
+    [
+     -33.956791,
+     151.198623
+    ],
+    [
+     -33.956845,
+     151.198672
+    ],
+    [
+     -33.956943,
+     151.198714
+    ],
+    [
+     -33.957094,
+     151.198685
+    ],
+    [
+     -33.957194,
+     151.198612
+    ],
+    [
+     -33.957638,
+     151.198679
+    ],
+    [
+     -33.957016,
+     151.19813
+    ],
+    [
+     -33.957138,
+     151.197654
+    ],
+    [
+     -33.956948,
+     151.197235
+    ],
+    [
+     -33.95665,
+     151.197214
+    ],
+    [
+     -33.956482,
+     151.197071
+    ],
+    [
+     -33.955938,
+     151.19601
+    ],
+    [
+     -33.955684,
+     151.195572
+    ],
+    [
+     -33.955436,
+     151.195057
+    ],
+    [
+     -33.955256,
+     151.194777
+    ],
+    [
+     -33.955086,
+     151.194131
+    ],
+    [
+     -33.955076,
+     151.19374
+    ],
+    [
+     -33.954806,
+     151.193722
+    ],
+    [
+     -33.954341,
+     151.192922
+    ],
+    [
+     -33.953966,
+     151.192695
+    ],
+    [
+     -33.953584,
+     151.192645
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Botany Airport Foreshore Road Banksmeadow Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Penrhyn Estuary · port frontage",
+  "k": "U",
+  "s": "bot6",
+  "url": "https://www.portauthoritynsw.com.au/sites/default/files/media/migrated/files/pehep_report_execsummary.pdf#page=31",
+  "d": "Sensitive habitat near port operations. Do not enter without confirmed permission.",
+  "p": [
+   -33.961337,
+   151.2069
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.960833,
+     151.206363
+    ],
+    [
+     -33.960954,
+     151.2066
+    ],
+    [
+     -33.96122,
+     151.206919
+    ],
+    [
+     -33.961416,
+     151.207028
+    ],
+    [
+     -33.961658,
+     151.207105
+    ],
+    [
+     -33.961711,
+     151.207104
+    ],
+    [
+     -33.961911,
+     151.206935
+    ],
+    [
+     -33.961928,
+     151.20687
+    ],
+    [
+     -33.961791,
+     151.206934
+    ],
+    [
+     -33.961723,
+     151.206926
+    ],
+    [
+     -33.961629,
+     151.206957
+    ],
+    [
+     -33.961534,
+     151.206944
+    ],
+    [
+     -33.961423,
+     151.206888
+    ],
+    [
+     -33.961153,
+     151.206643
+    ],
+    [
+     -33.961061,
+     151.206446
+    ],
+    [
+     -33.961001,
+     151.206246
+    ],
+    [
+     -33.960942,
+     151.206312
+    ],
+    [
+     -33.960833,
+     151.206363
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Bayside",
+  "sydney": true,
+  "a": "Port Botany Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Silver Beach · west of boat ramp",
+  "k": "R",
+  "s": "Silver",
+  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach",
+  "d": "No dogs on Silver Beach outside the signed exercise section.",
+  "p": [
+   -34.007145,
+   151.190666
+  ],
+  "g": [
+   0,
+   [
+    [
+     -34.007008,
+     151.188957
+    ],
+    [
+     -34.007071,
+     151.189145
+    ],
+    [
+     -34.007167,
+     151.189347
+    ],
+    [
+     -34.007221,
+     151.189609
+    ],
+    [
+     -34.007261,
+     151.190379
+    ],
+    [
+     -34.007244,
+     151.190439
+    ],
+    [
+     -34.007164,
+     151.190557
+    ],
+    [
+     -34.007145,
+     151.190724
+    ],
+    [
+     -34.007236,
+     151.190992
+    ],
+    [
+     -34.007295,
+     151.191595
+    ],
+    [
+     -34.007238,
+     151.19211
+    ],
+    [
+     -34.00715,
+     151.192221
+    ],
+    [
+     -34.007102,
+     151.192237
+    ],
+    [
+     -34.007032,
+     151.192223
+    ],
+    [
+     -34.006999,
+     151.192249
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Bonna Point Kurnell Dog Beach Prince Charles Parade Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-silver"
+ },
+ {
+  "n": "Silver Beach · groynes 3–4",
+  "k": "G",
+  "s": "bot4",
+  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/silver-beach-dog-off-leash-area%2C-kurnell",
+  "d": "Off-leash all day between the third and fourth western rock groynes only. Facing the bay, look to the right of Bonna Point boat ramp. Leash on approach.",
+  "p": [
+   -34.007538,
+   151.193636
+  ],
+  "g": [
+   0,
+   [
+    [
+     -34.006999,
+     151.192249
+    ],
+    [
+     -34.006958,
+     151.192362
+    ],
+    [
+     -34.006959,
+     151.192439
+    ],
+    [
+     -34.007084,
+     151.192489
+    ],
+    [
+     -34.007109,
+     151.192523
+    ],
+    [
+     -34.007174,
+     151.192723
+    ],
+    [
+     -34.007295,
+     151.192991
+    ],
+    [
+     -34.007413,
+     151.193347
+    ],
+    [
+     -34.007612,
+     151.193796
+    ],
+    [
+     -34.007696,
+     151.194091
+    ],
+    [
+     -34.007744,
+     151.194755
+    ],
+    [
+     -34.007706,
+     151.194885
+    ],
+    [
+     -34.007642,
+     151.195002
+    ],
+    [
+     -34.007534,
+     151.195107
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Bonna Point Kurnell Dog Beach Prince Charles Parade Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-silver"
+ },
+ {
+  "n": "Silver Beach · east of dog area",
+  "k": "R",
+  "s": "Silver",
+  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach",
+  "d": "No dogs on the beach beyond groyne 4.",
+  "p": [
+   -34.007853,
+   151.199956
+  ],
+  "g": [
+   0,
+   [
+    [
+     -34.007534,
+     151.195107
+    ],
+    [
+     -34.007562,
+     151.195228
+    ],
+    [
+     -34.007667,
+     151.195452
+    ],
+    [
+     -34.007884,
+     151.196085
+    ],
+    [
+     -34.007918,
+     151.1962
+    ],
+    [
+     -34.007957,
+     151.196512
+    ],
+    [
+     -34.00795,
+     151.196614
+    ],
+    [
+     -34.007872,
+     151.196903
+    ],
+    [
+     -34.007792,
+     151.19709
+    ],
+    [
+     -34.007708,
+     151.197226
+    ],
+    [
+     -34.007703,
+     151.197317
+    ],
+    [
+     -34.007621,
+     151.197387
+    ],
+    [
+     -34.007595,
+     151.19743
+    ],
+    [
+     -34.007643,
+     151.197592
+    ],
+    [
+     -34.007814,
+     151.197958
+    ],
+    [
+     -34.007871,
+     151.198148
+    ],
+    [
+     -34.007912,
+     151.198357
+    ],
+    [
+     -34.007889,
+     151.198551
+    ],
+    [
+     -34.007806,
+     151.198886
+    ],
+    [
+     -34.007757,
+     151.199011
+    ],
+    [
+     -34.007624,
+     151.199225
+    ],
+    [
+     -34.007606,
+     151.199311
+    ],
+    [
+     -34.00762,
+     151.19937
+    ],
+    [
+     -34.007706,
+     151.199484
+    ],
+    [
+     -34.00774,
+     151.199561
+    ],
+    [
+     -34.00786,
+     151.199984
+    ],
+    [
+     -34.007897,
+     151.200198
+    ],
+    [
+     -34.007896,
+     151.200356
+    ],
+    [
+     -34.007842,
+     151.200598
+    ],
+    [
+     -34.007818,
+     151.20089
+    ],
+    [
+     -34.007841,
+     151.20156
+    ],
+    [
+     -34.008,
+     151.20199
+    ],
+    [
+     -34.008013,
+     151.202283
+    ],
+    [
+     -34.007976,
+     151.202602
+    ],
+    [
+     -34.007881,
+     151.202867
+    ],
+    [
+     -34.007885,
+     151.202998
+    ],
+    [
+     -34.007969,
+     151.203415
+    ],
+    [
+     -34.008013,
+     151.203541
+    ],
+    [
+     -34.008149,
+     151.203828
+    ],
+    [
+     -34.008162,
+     151.203935
+    ],
+    [
+     -34.008103,
+     151.204194
+    ],
+    [
+     -34.008064,
+     151.20468
+    ],
+    [
+     -34.008023,
+     151.204867
+    ],
+    [
+     -34.008028,
+     151.20494
+    ],
+    [
+     -34.008072,
+     151.205019
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Bonna Point Kurnell Dog Beach Prince Charles Parade Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-silver"
+ },
+ {
+  "n": "Silver Beach · Kurnell east",
+  "k": "R",
+  "s": "Silver",
+  "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach",
+  "d": "Dogs prohibited on this stretch including the swimming area.",
+  "p": [
+   -34.008143,
+   151.210126
+  ],
+  "g": [
+   0,
+   [
+    [
+     -34.008072,
+     151.205019
+    ],
+    [
+     -34.008148,
+     151.20515
+    ],
+    [
+     -34.008195,
+     151.205349
+    ],
+    [
+     -34.008227,
+     151.205568
+    ],
+    [
+     -34.008258,
+     151.20598
+    ],
+    [
+     -34.008259,
+     151.20631
+    ],
+    [
+     -34.008163,
+     151.206807
+    ],
+    [
+     -34.008159,
+     151.206956
+    ],
+    [
+     -34.008227,
+     151.207361
+    ],
+    [
+     -34.008249,
+     151.207661
+    ],
+    [
+     -34.008243,
+     151.207816
+    ],
+    [
+     -34.008192,
+     151.208131
+    ],
+    [
+     -34.008103,
+     151.208489
+    ],
+    [
+     -34.008072,
+     151.208744
+    ],
+    [
+     -34.008146,
+     151.209257
+    ],
+    [
+     -34.008203,
+     151.209314
+    ],
+    [
+     -34.008199,
+     151.209572
+    ],
+    [
+     -34.008233,
+     151.209815
+    ],
+    [
+     -34.008092,
+     151.210301
+    ],
+    [
+     -34.008033,
+     151.210562
+    ],
+    [
+     -34.007992,
+     151.210925
+    ],
+    [
+     -34.008005,
+     151.211089
+    ],
+    [
+     -34.007976,
+     151.211186
+    ],
+    [
+     -34.007981,
+     151.211351
+    ],
+    [
+     -34.007915,
+     151.211661
+    ],
+    [
+     -34.00761,
+     151.212313
+    ],
+    [
+     -34.007554,
+     151.212649
+    ],
+    [
+     -34.007552,
+     151.212754
+    ],
+    [
+     -34.007515,
+     151.212852
+    ],
+    [
+     -34.00746,
+     151.213122
+    ],
+    [
+     -34.007413,
+     151.21349
+    ],
+    [
+     -34.007221,
+     151.213981
+    ],
+    [
+     -34.006903,
+     151.214674
+    ],
+    [
+     -34.006789,
+     151.21471
+    ],
+    [
+     -34.006725,
+     151.214792
+    ],
+    [
+     -34.006641,
+     151.214994
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Bonna Point Kurnell Dog Beach Prince Charles Parade Sydney Botany Bay Kamay",
+  "botany": true,
+  "group": "syd-silver"
+ },
+ {
+  "n": "Towra Spit Beach",
+  "k": "R",
+  "s": "bot3",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/towra-point-nature-reserve",
+  "d": "No pets in Towra Point Nature Reserve. Keep out of protected shorebird habitat.",
+  "p": [
+   -34.003445,
+   151.168039
+  ],
+  "g": [
+   1,
+   [
+    [
+     -34.00588,
+     151.156977
+    ],
+    [
+     -34.00599,
+     151.15689
+    ],
+    [
+     -34.006028,
+     151.156766
+    ],
+    [
+     -34.006099,
+     151.156396
+    ],
+    [
+     -34.006186,
+     151.156258
+    ],
+    [
+     -34.006434,
+     151.15619
+    ],
+    [
+     -34.00654,
+     151.156112
+    ],
+    [
+     -34.006835,
+     151.156082
+    ],
+    [
+     -34.006922,
+     151.156026
+    ],
+    [
+     -34.007037,
+     151.155806
+    ],
+    [
+     -34.007,
+     151.155639
+    ],
+    [
+     -34.00692,
+     151.155526
+    ],
+    [
+     -34.006738,
+     151.155471
+    ],
+    [
+     -34.006468,
+     151.155522
+    ],
+    [
+     -34.006282,
+     151.155661
+    ],
+    [
+     -34.006085,
+     151.155736
+    ],
+    [
+     -34.005849,
+     151.155995
+    ],
+    [
+     -34.005554,
+     151.156273
+    ],
+    [
+     -34.005387,
+     151.156477
+    ],
+    [
+     -34.004906,
+     151.156934
+    ],
+    [
+     -34.004681,
+     151.157207
+    ],
+    [
+     -34.00452,
+     151.157373
+    ],
+    [
+     -34.004238,
+     151.157778
+    ],
+    [
+     -34.003957,
+     151.158576
+    ],
+    [
+     -34.003832,
+     151.159007
+    ],
+    [
+     -34.003676,
+     151.159352
+    ],
+    [
+     -34.003211,
+     151.160077
+    ],
+    [
+     -34.002962,
+     151.160371
+    ],
+    [
+     -34.002803,
+     151.160512
+    ],
+    [
+     -34.001967,
+     151.161032
+    ],
+    [
+     -34.001426,
+     151.161295
+    ],
+    [
+     -34.001028,
+     151.161441
+    ],
+    [
+     -34.000595,
+     151.161505
+    ],
+    [
+     -34.000257,
+     151.161594
+    ],
+    [
+     -34.000067,
+     151.16181
+    ],
+    [
+     -33.999916,
+     151.162051
+    ],
+    [
+     -33.999862,
+     151.162285
+    ],
+    [
+     -33.999864,
+     151.162533
+    ],
+    [
+     -33.99998,
+     151.16288
+    ],
+    [
+     -34.000163,
+     151.163146
+    ],
+    [
+     -34.000441,
+     151.163799
+    ],
+    [
+     -34.000834,
+     151.164394
+    ],
+    [
+     -34.001408,
+     151.165216
+    ],
+    [
+     -34.001566,
+     151.165561
+    ],
+    [
+     -34.001678,
+     151.165852
+    ],
+    [
+     -34.001881,
+     151.16618
+    ],
+    [
+     -34.002331,
+     151.166736
+    ],
+    [
+     -34.002778,
+     151.16734
+    ],
+    [
+     -34.003145,
+     151.167799
+    ],
+    [
+     -34.003735,
+     151.168818
+    ],
+    [
+     -34.0043,
+     151.169692
+    ],
+    [
+     -34.005046,
+     151.170722
+    ],
+    [
+     -34.006566,
+     151.172643
+    ],
+    [
+     -34.006426,
+     151.172272
+    ],
+    [
+     -34.005994,
+     151.171611
+    ],
+    [
+     -34.005785,
+     151.171163
+    ],
+    [
+     -34.005504,
+     151.170795
+    ],
+    [
+     -34.004989,
+     151.170238
+    ],
+    [
+     -34.004618,
+     151.169867
+    ],
+    [
+     -34.004121,
+     151.16899
+    ],
+    [
+     -34.003601,
+     151.167973
+    ],
+    [
+     -34.003325,
+     151.167599
+    ],
+    [
+     -34.00302,
+     151.167098
+    ],
+    [
+     -34.002654,
+     151.166713
+    ],
+    [
+     -34.002153,
+     151.166139
+    ],
+    [
+     -34.00186,
+     151.165635
+    ],
+    [
+     -34.001656,
+     151.165342
+    ],
+    [
+     -34.001267,
+     151.164386
+    ],
+    [
+     -34.00087,
+     151.163875
+    ],
+    [
+     -34.000661,
+     151.163541
+    ],
+    [
+     -34.000526,
+     151.163237
+    ],
+    [
+     -34.000433,
+     151.16296
+    ],
+    [
+     -34.000329,
+     151.162748
+    ],
+    [
+     -34.000324,
+     151.162505
+    ],
+    [
+     -34.000386,
+     151.162351
+    ],
+    [
+     -34.001431,
+     151.161595
+    ],
+    [
+     -34.001741,
+     151.161347
+    ],
+    [
+     -34.002011,
+     151.161233
+    ],
+    [
+     -34.002479,
+     151.161111
+    ],
+    [
+     -34.002829,
+     151.160829
+    ],
+    [
+     -34.003083,
+     151.16053
+    ],
+    [
+     -34.003309,
+     151.160293
+    ],
+    [
+     -34.003473,
+     151.160042
+    ],
+    [
+     -34.003544,
+     151.159887
+    ],
+    [
+     -34.003756,
+     151.159597
+    ],
+    [
+     -34.003855,
+     151.159321
+    ],
+    [
+     -34.00399,
+     151.159029
+    ],
+    [
+     -34.004054,
+     151.158796
+    ],
+    [
+     -34.004246,
+     151.158256
+    ],
+    [
+     -34.00439,
+     151.157948
+    ],
+    [
+     -34.004551,
+     151.157641
+    ],
+    [
+     -34.004895,
+     151.15719
+    ],
+    [
+     -34.004949,
+     151.157177
+    ],
+    [
+     -34.004992,
+     151.157205
+    ],
+    [
+     -34.005156,
+     151.156941
+    ],
+    [
+     -34.005311,
+     151.156897
+    ],
+    [
+     -34.005579,
+     151.156917
+    ],
+    [
+     -34.005736,
+     151.157144
+    ],
+    [
+     -34.00588,
+     151.156977
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Towra Point Quibray Bay Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Kurnell · Kamay foreshore",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "No dogs in Kamay Botany Bay National Park.",
+  "p": [
+   -34.005407,
+   151.217055
+  ],
+  "g": [
+   1,
+   [
+    [
+     -34.005522,
+     151.217099
+    ],
+    [
+     -34.005643,
+     151.216981
+    ],
+    [
+     -34.00589,
+     151.216692
+    ],
+    [
+     -34.006446,
+     151.21582
+    ],
+    [
+     -34.006544,
+     151.21559
+    ],
+    [
+     -34.006605,
+     151.215603
+    ],
+    [
+     -34.006571,
+     151.21552
+    ],
+    [
+     -34.006624,
+     151.215315
+    ],
+    [
+     -34.006647,
+     151.214984
+    ],
+    [
+     -34.006564,
+     151.215119
+    ],
+    [
+     -34.006503,
+     151.215271
+    ],
+    [
+     -34.006477,
+     151.215423
+    ],
+    [
+     -34.00622,
+     151.215686
+    ],
+    [
+     -34.006068,
+     151.216077
+    ],
+    [
+     -34.005949,
+     151.216304
+    ],
+    [
+     -34.005567,
+     151.216798
+    ],
+    [
+     -34.005469,
+     151.216891
+    ],
+    [
+     -34.00531,
+     151.216983
+    ],
+    [
+     -34.005151,
+     151.217142
+    ],
+    [
+     -34.005041,
+     151.21721
+    ],
+    [
+     -34.004858,
+     151.217198
+    ],
+    [
+     -34.004569,
+     151.217301
+    ],
+    [
+     -34.004427,
+     151.21737
+    ],
+    [
+     -34.004436,
+     151.217177
+    ],
+    [
+     -34.004226,
+     151.217616
+    ],
+    [
+     -34.004145,
+     151.21774
+    ],
+    [
+     -34.004199,
+     151.217733
+    ],
+    [
+     -34.004277,
+     151.217695
+    ],
+    [
+     -34.004404,
+     151.217586
+    ],
+    [
+     -34.004486,
+     151.217474
+    ],
+    [
+     -34.004631,
+     151.21736
+    ],
+    [
+     -34.004822,
+     151.217302
+    ],
+    [
+     -34.005139,
+     151.21729
+    ],
+    [
+     -34.005308,
+     151.217253
+    ],
+    [
+     -34.005522,
+     151.217099
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Kamay Kurnell Captain Cook Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Kurnell · landing place shore",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "No dogs in Kamay Botany Bay National Park.",
+  "p": [
+   -34.002437,
+   151.220513
+  ],
+  "g": [
+   1,
+   [
+    [
+     -34.003296,
+     151.218844
+    ],
+    [
+     -34.003126,
+     151.218879
+    ],
+    [
+     -34.003013,
+     151.219133
+    ],
+    [
+     -34.003034,
+     151.219291
+    ],
+    [
+     -34.003098,
+     151.21932
+    ],
+    [
+     -34.003037,
+     151.219446
+    ],
+    [
+     -34.00293,
+     151.21952
+    ],
+    [
+     -34.002899,
+     151.219594
+    ],
+    [
+     -34.002794,
+     151.219748
+    ],
+    [
+     -34.00282,
+     151.219838
+    ],
+    [
+     -34.002681,
+     151.220081
+    ],
+    [
+     -34.002482,
+     151.220329
+    ],
+    [
+     -34.002392,
+     151.220491
+    ],
+    [
+     -34.002248,
+     151.220828
+    ],
+    [
+     -34.002291,
+     151.220808
+    ],
+    [
+     -34.002226,
+     151.221089
+    ],
+    [
+     -34.0022,
+     151.221007
+    ],
+    [
+     -34.002176,
+     151.221033
+    ],
+    [
+     -34.002206,
+     151.221147
+    ],
+    [
+     -34.002178,
+     151.221201
+    ],
+    [
+     -34.002093,
+     151.221245
+    ],
+    [
+     -34.002019,
+     151.221417
+    ],
+    [
+     -34.0019,
+     151.22162
+    ],
+    [
+     -34.001757,
+     151.221803
+    ],
+    [
+     -34.001578,
+     151.222304
+    ],
+    [
+     -34.001618,
+     151.222477
+    ],
+    [
+     -34.001803,
+     151.222542
+    ],
+    [
+     -34.001723,
+     151.222177
+    ],
+    [
+     -34.00183,
+     151.221823
+    ],
+    [
+     -34.002025,
+     151.221667
+    ],
+    [
+     -34.002235,
+     151.221207
+    ],
+    [
+     -34.002381,
+     151.220723
+    ],
+    [
+     -34.002542,
+     151.220413
+    ],
+    [
+     -34.002786,
+     151.220236
+    ],
+    [
+     -34.002977,
+     151.219833
+    ],
+    [
+     -34.003105,
+     151.219486
+    ],
+    [
+     -34.003126,
+     151.219332
+    ],
+    [
+     -34.00324,
+     151.218884
+    ],
+    [
+     -34.003296,
+     151.218844
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Sutherland",
+  "sydney": true,
+  "a": "Kamay Kurnell Captain Cook Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Yarra Bay Beach",
+  "k": "R",
+  "s": "Randwick",
+  "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
+  "d": "Pet dogs prohibited on this beach. Check entry signs.",
+  "p": [
+   -33.977037,
+   151.226815
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.976449,
+     151.224341
+    ],
+    [
+     -33.976422,
+     151.224436
+    ],
+    [
+     -33.976384,
+     151.224473
+    ],
+    [
+     -33.976497,
+     151.225506
+    ],
+    [
+     -33.976567,
+     151.225778
+    ],
+    [
+     -33.976725,
+     151.226242
+    ],
+    [
+     -33.976944,
+     151.226674
+    ],
+    [
+     -33.977247,
+     151.227135
+    ],
+    [
+     -33.977745,
+     151.227949
+    ],
+    [
+     -33.978083,
+     151.228322
+    ],
+    [
+     -33.978285,
+     151.228503
+    ],
+    [
+     -33.978367,
+     151.228667
+    ],
+    [
+     -33.978629,
+     151.228853
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "Phillip Bay La Perouse Yarra Bay Sydney Botany Bay Kamay",
+  "botany": true,
+  "more": "https://www.randwick.nsw.gov.au/facilities-and-recreation/beaches-and-coast/beaches/yarra-bay-beach"
+ },
+ {
+  "n": "Frenchmans Bay Beach",
+  "k": "R",
+  "s": "Randwick",
+  "url": "https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats",
+  "d": "Pet dogs prohibited. Check national park entry signs and beach notices.",
+  "p": [
+   -33.985153,
+   151.231266
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.983758,
+     151.230451
+    ],
+    [
+     -33.984067,
+     151.230703
+    ],
+    [
+     -33.984232,
+     151.230859
+    ],
+    [
+     -33.984681,
+     151.230561
+    ],
+    [
+     -33.984712,
+     151.230558
+    ],
+    [
+     -33.984733,
+     151.230578
+    ],
+    [
+     -33.984696,
+     151.230666
+    ],
+    [
+     -33.984531,
+     151.230772
+    ],
+    [
+     -33.984587,
+     151.23089
+    ],
+    [
+     -33.984763,
+     151.231052
+    ],
+    [
+     -33.985057,
+     151.231237
+    ],
+    [
+     -33.985857,
+     151.23146
+    ],
+    [
+     -33.986335,
+     151.231536
+    ],
+    [
+     -33.986889,
+     151.231486
+    ],
+    [
+     -33.987224,
+     151.231398
+    ],
+    [
+     -33.987422,
+     151.231305
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "La Perouse Frenchmans Beach Kamay Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Congwong Beach",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "Pet dogs prohibited. Check national park entry signs and beach notices.",
+  "p": [
+   -33.989269,
+   151.235437
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.989329,
+     151.233967
+    ],
+    [
+     -33.989137,
+     151.234176
+    ],
+    [
+     -33.989096,
+     151.234661
+    ],
+    [
+     -33.989146,
+     151.235006
+    ],
+    [
+     -33.989249,
+     151.235401
+    ],
+    [
+     -33.989448,
+     151.235766
+    ],
+    [
+     -33.989544,
+     151.235778
+    ],
+    [
+     -33.98978,
+     151.235913
+    ],
+    [
+     -33.989919,
+     151.236143
+    ],
+    [
+     -33.99017,
+     151.236454
+    ],
+    [
+     -33.99023,
+     151.236599
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "La Perouse Frenchmans Beach Kamay Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Little Congwong Beach",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "Pet dogs prohibited. Check national park entry signs and beach notices.",
+  "p": [
+   -33.991368,
+   151.238195
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.990953,
+     151.237934
+    ],
+    [
+     -33.990983,
+     151.237991
+    ],
+    [
+     -33.991208,
+     151.238088
+    ],
+    [
+     -33.991453,
+     151.238242
+    ],
+    [
+     -33.991703,
+     151.238345
+    ],
+    [
+     -33.991834,
+     151.238375
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "La Perouse Frenchmans Beach Kamay Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Browns Rock foreshore",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "Pet dogs prohibited. Check national park entry signs and beach notices.",
+  "p": [
+   -33.994014,
+   151.237341
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.993593,
+     151.23716
+    ],
+    [
+     -33.993752,
+     151.237127
+    ],
+    [
+     -33.993927,
+     151.237148
+    ],
+    [
+     -33.993942,
+     151.237265
+    ],
+    [
+     -33.994161,
+     151.237488
+    ],
+    [
+     -33.994292,
+     151.23747
+    ],
+    [
+     -33.994328,
+     151.237687
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "La Perouse Frenchmans Beach Kamay Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Cruwee Cove",
+  "k": "R",
+  "s": "bpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info",
+  "d": "No pets inside Kamay Botany Bay National Park.",
+  "p": [
+   -33.997444,
+   151.244445
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.997739,
+     151.24417
+    ],
+    [
+     -33.997689,
+     151.244154
+    ],
+    [
+     -33.997611,
+     151.244088
+    ],
+    [
+     -33.997297,
+     151.244555
+    ],
+    [
+     -33.997138,
+     151.244933
+    ],
+    [
+     -33.997148,
+     151.244982
+    ],
+    [
+     -33.997217,
+     151.245084
+    ],
+    [
+     -33.997271,
+     151.245044
+    ],
+    [
+     -33.997312,
+     151.244959
+    ],
+    [
+     -33.997339,
+     151.244776
+    ],
+    [
+     -33.997465,
+     151.244503
+    ],
+    [
+     -33.997739,
+     151.24417
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Randwick",
+  "sydney": true,
+  "a": "La Perouse Cape Banks Sydney Botany Bay Kamay",
+  "botany": true
+ },
+ {
+  "n": "Tingira Memorial Park · adjacent beach",
+  "k": "B",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Keep dogs on lead in the park and on the adjoining sand.",
+  "p": [
+   -33.870869,
+   151.266465
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.870676,
+     151.26696
+    ],
+    [
+     -33.871107,
+     151.266215
+    ],
+    [
+     -33.870947,
+     151.266042
+    ],
+    [
+     -33.870898,
+     151.266062
+    ],
+    [
+     -33.870848,
+     151.26614
+    ],
+    [
+     -33.870889,
+     151.266176
+    ],
+    [
+     -33.870843,
+     151.266439
+    ],
+    [
+     -33.870601,
+     151.26696
+    ],
+    [
+     -33.870676,
+     151.26696
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Rose Bay Sydney",
+  "group": "syd-rose"
+ },
+ {
+  "n": "Rose Bay Beach · west of Percival Park",
+  "k": "U",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Do not assume the off-leash zone continues west of Percival Park. Check signs.",
+  "p": [
+   -33.870067,
+   151.267711
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.869661,
+     151.26825
+    ],
+    [
+     -33.870241,
+     151.267566
+    ],
+    [
+     -33.870237,
+     151.267544
+    ],
+    [
+     -33.870601,
+     151.267087
+    ],
+    [
+     -33.870676,
+     151.26696
+    ],
+    [
+     -33.870601,
+     151.26696
+    ],
+    [
+     -33.870571,
+     151.267024
+    ],
+    [
+     -33.870257,
+     151.267435
+    ],
+    [
+     -33.869679,
+     151.268093
+    ],
+    [
+     -33.869492,
+     151.26825
+    ],
+    [
+     -33.869661,
+     151.26825
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Rose Bay Sydney",
+  "group": "syd-rose"
+ },
+ {
+  "n": "Rose Bay Foreshore · Percival to Dumaresq",
+  "k": "G",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Off-leash on the signed foreshore between the parks at all times. Dumaresq Reserve has different hours.",
+  "p": [
+   -33.868041,
+   151.269346
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.86943,
+     151.26838
+    ],
+    [
+     -33.8688,
+     151.26857
+    ],
+    [
+     -33.86747,
+     151.26993
+    ],
+    [
+     -33.86662,
+     151.2703
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Rose Bay Beach Sydney",
+  "group": "syd-rose"
+ },
+ {
+  "n": "Dumaresq Reserve · Rose Bay",
+  "k": "Y",
+  "s": "rose",
+  "url": "https://www.woollahra.nsw.gov.au/Recreation/List-of-Parks-Reserves-and-Playgrounds/Dumaresq-Reserve",
+  "d": "Reserve only. Off-leash from 3:30 pm to 10:30 am. On lead at other times.",
+  "p": [
+   -33.866505,
+   151.270475
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.86673,
+     151.27037
+    ],
+    [
+     -33.86628,
+     151.27058
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Rose Bay Beach Sydney",
+  "group": "syd-rose",
+  "rule": "rose"
+ },
+ {
+  "n": "Parsley Bay Beach",
+  "k": "R",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "No dogs on the beach or in the lower reserve. Upper reserve rules differ.",
+  "p": [
+   -33.85123,
+   151.279085
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.85112,
+     151.27893
+    ],
+    [
+     -33.85134,
+     151.27924
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Vaucluse Sydney"
+ },
+ {
+  "n": "Seven Shillings Beach",
+  "k": "U",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Beach access not confirmed. Check the land manager and signs before entry.",
+  "p": [
+   -33.871069,
+   151.248902
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.871746,
+     151.247992
+    ],
+    [
+     -33.871614,
+     151.247874
+    ],
+    [
+     -33.871228,
+     151.248611
+    ],
+    [
+     -33.87088,
+     151.248963
+    ],
+    [
+     -33.870522,
+     151.249381
+    ],
+    [
+     -33.870246,
+     151.249756
+    ],
+    [
+     -33.870333,
+     151.249697
+    ],
+    [
+     -33.87047,
+     151.249637
+    ],
+    [
+     -33.870911,
+     151.249244
+    ],
+    [
+     -33.871463,
+     151.248507
+    ],
+    [
+     -33.871746,
+     151.247992
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Point Piper Sydney"
+ },
+ {
+  "n": "Tingara Beach",
+  "k": "U",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Beach access not confirmed. Check the land manager and signs before entry.",
+  "p": [
+   -33.857526,
+   151.268292
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.857351,
+     151.267991
+    ],
+    [
+     -33.857231,
+     151.268084
+    ],
+    [
+     -33.857233,
+     151.268201
+    ],
+    [
+     -33.857366,
+     151.26824
+    ],
+    [
+     -33.85742,
+     151.268297
+    ],
+    [
+     -33.857633,
+     151.268449
+    ],
+    [
+     -33.857691,
+     151.268382
+    ],
+    [
+     -33.857395,
+     151.268074
+    ],
+    [
+     -33.857351,
+     151.267991
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Vaucluse Hermitage Foreshore Sydney"
+ },
+ {
+  "n": "Hermit Beach",
+  "k": "U",
+  "s": "Woollahra",
+  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "d": "Beach access not confirmed. Check the land manager and signs before entry.",
+  "p": [
+   -33.858818,
+   151.26915
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.858983,
+     151.268985
+    ],
+    [
+     -33.858717,
+     151.269096
+    ],
+    [
+     -33.858554,
+     151.269121
+    ],
+    [
+     -33.858661,
+     151.269248
+    ],
+    [
+     -33.858919,
+     151.269244
+    ],
+    [
+     -33.858983,
+     151.268985
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Vaucluse Hermitage Foreshore Sydney"
+ },
+ {
+  "n": "Milk Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.856545,
+   151.267319
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.85647,
+     151.267124
+    ],
+    [
+     -33.856435,
+     151.267213
+    ],
+    [
+     -33.856426,
+     151.267321
+    ],
+    [
+     -33.856444,
+     151.267347
+    ],
+    [
+     -33.85662,
+     151.26743
+    ],
+    [
+     -33.856653,
+     151.267416
+    ],
+    [
+     -33.85647,
+     151.267124
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Shark Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.850439,
+   151.267141
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.850869,
+     151.265283
+    ],
+    [
+     -33.850504,
+     151.266678
+    ],
+    [
+     -33.849874,
+     151.267763
+    ],
+    [
+     -33.850046,
+     151.267765
+    ],
+    [
+     -33.8502,
+     151.267702
+    ],
+    [
+     -33.850234,
+     151.267762
+    ],
+    [
+     -33.850261,
+     151.267761
+    ],
+    [
+     -33.850275,
+     151.267727
+    ],
+    [
+     -33.850308,
+     151.267742
+    ],
+    [
+     -33.850314,
+     151.267729
+    ],
+    [
+     -33.850357,
+     151.267754
+    ],
+    [
+     -33.850377,
+     151.267709
+    ],
+    [
+     -33.850363,
+     151.267698
+    ],
+    [
+     -33.850427,
+     151.267566
+    ],
+    [
+     -33.850405,
+     151.267534
+    ],
+    [
+     -33.8505,
+     151.267417
+    ],
+    [
+     -33.850453,
+     151.267358
+    ],
+    [
+     -33.850455,
+     151.2673
+    ],
+    [
+     -33.850577,
+     151.267068
+    ],
+    [
+     -33.850662,
+     151.267096
+    ],
+    [
+     -33.850672,
+     151.267066
+    ],
+    [
+     -33.850606,
+     151.267033
+    ],
+    [
+     -33.850598,
+     151.267006
+    ],
+    [
+     -33.850759,
+     151.266553
+    ],
+    [
+     -33.85094,
+     151.265839
+    ],
+    [
+     -33.850997,
+     151.265781
+    ],
+    [
+     -33.850986,
+     151.265509
+    ],
+    [
+     -33.850922,
+     151.26535
+    ],
+    [
+     -33.850869,
+     151.265283
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Lady Bay Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.835599,
+   151.279446
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.835777,
+     151.279019
+    ],
+    [
+     -33.835775,
+     151.279074
+    ],
+    [
+     -33.835726,
+     151.27922
+    ],
+    [
+     -33.835408,
+     151.279495
+    ],
+    [
+     -33.835214,
+     151.279605
+    ],
+    [
+     -33.835279,
+     151.279727
+    ],
+    [
+     -33.835377,
+     151.279716
+    ],
+    [
+     -33.835678,
+     151.279506
+    ],
+    [
+     -33.835817,
+     151.279311
+    ],
+    [
+     -33.835885,
+     151.279158
+    ],
+    [
+     -33.835868,
+     151.279051
+    ],
+    [
+     -33.835777,
+     151.279019
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Woollahra",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Sirius Cove · beach",
+  "k": "Y",
+  "s": "spit",
+  "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
+  "d": "Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times.",
+  "p": [
+   -33.839729,
+   151.23726
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.839598,
+     151.236548
+    ],
+    [
+     -33.839517,
+     151.236836
+    ],
+    [
+     -33.839517,
+     151.237123
+    ],
+    [
+     -33.839553,
+     151.237277
+    ],
+    [
+     -33.839693,
+     151.237471
+    ],
+    [
+     -33.83979,
+     151.23749
+    ],
+    [
+     -33.839888,
+     151.237474
+    ],
+    [
+     -33.839766,
+     151.23716
+    ],
+    [
+     -33.839645,
+     151.236768
+    ],
+    [
+     -33.839598,
+     151.236548
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Mosman Middle Harbour Sydney",
+  "rule": "mosman"
+ },
+ {
+  "n": "Spit East Reserve · beach",
+  "k": "Y",
+  "s": "spit",
+  "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
+  "d": "Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times.",
+  "p": [
+   -33.804743,
+   151.24662
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.804274,
+     151.246601
+    ],
+    [
+     -33.80425,
+     151.246763
+    ],
+    [
+     -33.804861,
+     151.246691
+    ],
+    [
+     -33.8052,
+     151.246728
+    ],
+    [
+     -33.8052,
+     151.24654
+    ],
+    [
+     -33.804964,
+     151.246474
+    ],
+    [
+     -33.80496,
+     151.246501
+    ],
+    [
+     -33.804625,
+     151.246552
+    ],
+    [
+     -33.80432,
+     151.246558
+    ],
+    [
+     -33.804274,
+     151.246601
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Mosman Middle Harbour Sydney",
+  "rule": "mosman"
+ },
+ {
+  "n": "Spit West Reserve · beach",
+  "k": "Y",
+  "s": "spit",
+  "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
+  "d": "Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times.",
+  "p": [
+   -33.80409,
+   151.24535
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.80387,
+     151.2454
+    ],
+    [
+     -33.80431,
+     151.2453
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Mosman Middle Harbour Sydney",
+  "rule": "mosman"
+ },
+ {
+  "n": "Clifton Gardens · east of jetty",
+  "k": "Y",
+  "s": "spit",
+  "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
+  "d": "Off-leash on sand and in water east of jetty only on weekdays before 9 am or after 4 pm in winter, after 6 pm in summer. Check seasonal signs.",
+  "p": [
+   -33.83895,
+   151.25355
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.83915,
+     151.253
+    ],
+    [
+     -33.83875,
+     151.2541
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Chowder Bay Sydney",
+  "group": "syd-cg",
+  "rule": "clifton"
+ },
+ {
+  "n": "Clifton Gardens · west of jetty",
+  "k": "R",
+  "s": "spit",
+  "url": "https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog",
+  "d": "No dogs on the beach west of the jetty or inside swimming enclosures.",
+  "p": [
+   -33.839465,
+   151.25273
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.83917,
+     151.25295
+    ],
+    [
+     -33.83976,
+     151.25251
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Chowder Bay Sydney",
+  "group": "syd-cg"
+ },
+ {
+  "n": "Obelisk Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.829781,
+   151.260872
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.830075,
+     151.260604
+    ],
+    [
+     -33.829998,
+     151.260585
+    ],
+    [
+     -33.829833,
+     151.26061
+    ],
+    [
+     -33.829721,
+     151.260731
+    ],
+    [
+     -33.829601,
+     151.260945
+    ],
+    [
+     -33.829546,
+     151.26107
+    ],
+    [
+     -33.829568,
+     151.261235
+    ],
+    [
+     -33.82962,
+     151.261396
+    ],
+    [
+     -33.829699,
+     151.261437
+    ],
+    [
+     -33.829728,
+     151.261197
+    ],
+    [
+     -33.829842,
+     151.260939
+    ],
+    [
+     -33.830075,
+     151.260604
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Cobblers Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.825886,
+   151.263269
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.825993,
+     151.262232
+    ],
+    [
+     -33.825958,
+     151.26263
+    ],
+    [
+     -33.825973,
+     151.262881
+    ],
+    [
+     -33.825803,
+     151.263267
+    ],
+    [
+     -33.82561,
+     151.263443
+    ],
+    [
+     -33.825721,
+     151.26349
+    ],
+    [
+     -33.825857,
+     151.263493
+    ],
+    [
+     -33.826007,
+     151.263364
+    ],
+    [
+     -33.826135,
+     151.263083
+    ],
+    [
+     -33.826147,
+     151.262855
+    ],
+    [
+     -33.825993,
+     151.262232
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Whiting Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.844419,
+   151.238471
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.844677,
+     151.238745
+    ],
+    [
+     -33.844655,
+     151.238669
+    ],
+    [
+     -33.844507,
+     151.238615
+    ],
+    [
+     -33.844455,
+     151.238543
+    ],
+    [
+     -33.844387,
+     151.237943
+    ],
+    [
+     -33.844386,
+     151.23775
+    ],
+    [
+     -33.844407,
+     151.237614
+    ],
+    [
+     -33.844143,
+     151.237867
+    ],
+    [
+     -33.844162,
+     151.238074
+    ],
+    [
+     -33.844246,
+     151.238406
+    ],
+    [
+     -33.84446,
+     151.238828
+    ],
+    [
+     -33.844677,
+     151.238745
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Mosman",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Hayes Street Beach",
+  "k": "U",
+  "s": "nsy",
+  "url": "https://www.northsydney.nsw.gov.au/dogs-public-places-2/dogs-public-places-1",
+  "d": "Beach access not confirmed. Check the land manager and signs before entry.",
+  "p": [
+   -33.841633,
+   151.219392
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.841637,
+     151.219739
+    ],
+    [
+     -33.841629,
+     151.219646
+    ],
+    [
+     -33.841646,
+     151.219477
+    ],
+    [
+     -33.841709,
+     151.219295
+    ],
+    [
+     -33.841799,
+     151.219121
+    ],
+    [
+     -33.841769,
+     151.219072
+    ],
+    [
+     -33.841701,
+     151.219152
+    ],
+    [
+     -33.841663,
+     151.21912
+    ],
+    [
+     -33.841523,
+     151.219403
+    ],
+    [
+     -33.841535,
+     151.219488
+    ],
+    [
+     -33.841462,
+     151.21949
+    ],
+    [
+     -33.841495,
+     151.219761
+    ],
+    [
+     -33.841637,
+     151.219739
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "North Sydney",
+  "sydney": true,
+  "a": "Neutral Bay Sydney"
+ },
+ {
+  "n": "Secret Cove",
+  "k": "U",
+  "s": "nsy",
+  "url": "https://www.northsydney.nsw.gov.au/dogs-public-places-2/dogs-public-places-1",
+  "d": "Beach access not confirmed. Check the land manager and signs before entry.",
+  "p": [
+   -33.841665,
+   151.218106
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.841731,
+     151.218259
+    ],
+    [
+     -33.84168,
+     151.218036
+    ],
+    [
+     -33.841638,
+     151.217972
+    ],
+    [
+     -33.841615,
+     151.217994
+    ],
+    [
+     -33.841627,
+     151.218013
+    ],
+    [
+     -33.841598,
+     151.218136
+    ],
+    [
+     -33.841682,
+     151.218228
+    ],
+    [
+     -33.841731,
+     151.218259
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "North Sydney",
+  "sydney": true,
+  "a": "Neutral Bay Sydney"
+ },
+ {
+  "n": "Sandy Bay · Clontarf",
+  "k": "G",
+  "s": "sandy",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/sandy-bay-dog-area",
+  "d": "Only within the signed area above mean high water. The line of the tide is not the legal boundary. Do not assume water access.",
+  "p": [
+   -33.803223,
+   151.252055
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.803053,
+     151.25285
+    ],
+    [
+     -33.803323,
+     151.25247
+    ],
+    [
+     -33.803385,
+     151.252425
+    ],
+    [
+     -33.803432,
+     151.252408
+    ],
+    [
+     -33.803463,
+     151.252413
+    ],
+    [
+     -33.803474,
+     151.252439
+    ],
+    [
+     -33.803543,
+     151.252404
+    ],
+    [
+     -33.803634,
+     151.252386
+    ],
+    [
+     -33.803757,
+     151.252411
+    ],
+    [
+     -33.803917,
+     151.252475
+    ],
+    [
+     -33.804099,
+     151.252641
+    ],
+    [
+     -33.802709,
+     151.250831
+    ],
+    [
+     -33.802554,
+     151.25125
+    ],
+    [
+     -33.802536,
+     151.251565
+    ],
+    [
+     -33.802474,
+     151.251835
+    ],
+    [
+     -33.802343,
+     151.252219
+    ],
+    [
+     -33.802393,
+     151.252287
+    ],
+    [
+     -33.802516,
+     151.252536
+    ],
+    [
+     -33.8025,
+     151.252548
+    ],
+    [
+     -33.802616,
+     151.252744
+    ],
+    [
+     -33.802647,
+     151.252727
+    ],
+    [
+     -33.802759,
+     151.252833
+    ],
+    [
+     -33.802993,
+     151.252892
+    ],
+    [
+     -33.803053,
+     151.25285
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Clontarf Beach Sydney",
+  "group": "syd-clontarf"
+ },
+ {
+  "n": "Clontarf Beach · tidal pool side",
+  "k": "R",
+  "s": "nbd",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/clontarf",
+  "d": "No dogs on Clontarf Beach or in the tidal pool. The reserve has separate rules.",
+  "p": [
+   -33.807519,
+   151.251426
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.804797,
+     151.252828
+    ],
+    [
+     -33.804826,
+     151.253013
+    ],
+    [
+     -33.805031,
+     151.252993
+    ],
+    [
+     -33.805213,
+     151.253029
+    ],
+    [
+     -33.805434,
+     151.253107
+    ],
+    [
+     -33.805535,
+     151.253163
+    ],
+    [
+     -33.805596,
+     151.25315
+    ],
+    [
+     -33.80563,
+     151.253104
+    ],
+    [
+     -33.805645,
+     151.253026
+    ],
+    [
+     -33.805694,
+     151.252593
+    ],
+    [
+     -33.805821,
+     151.252363
+    ],
+    [
+     -33.806112,
+     151.252136
+    ],
+    [
+     -33.806272,
+     151.251926
+    ],
+    [
+     -33.806271,
+     151.251884
+    ],
+    [
+     -33.80641,
+     151.251687
+    ],
+    [
+     -33.806736,
+     151.251452
+    ],
+    [
+     -33.806891,
+     151.251401
+    ],
+    [
+     -33.807123,
+     151.251491
+    ],
+    [
+     -33.807165,
+     151.251557
+    ],
+    [
+     -33.807217,
+     151.251555
+    ],
+    [
+     -33.807269,
+     151.251522
+    ],
+    [
+     -33.807375,
+     151.251583
+    ],
+    [
+     -33.807627,
+     151.251677
+    ],
+    [
+     -33.807621,
+     151.251735
+    ],
+    [
+     -33.80771,
+     151.251802
+    ],
+    [
+     -33.807775,
+     151.251775
+    ],
+    [
+     -33.807896,
+     151.251839
+    ],
+    [
+     -33.80791,
+     151.251881
+    ],
+    [
+     -33.808083,
+     151.252057
+    ],
+    [
+     -33.808125,
+     151.252134
+    ],
+    [
+     -33.808397,
+     151.252376
+    ],
+    [
+     -33.808778,
+     151.252754
+    ],
+    [
+     -33.809581,
+     151.253841
+    ],
+    [
+     -33.809832,
+     151.253913
+    ],
+    [
+     -33.809974,
+     151.253783
+    ],
+    [
+     -33.810041,
+     151.253503
+    ],
+    [
+     -33.809788,
+     151.253589
+    ],
+    [
+     -33.809562,
+     151.253467
+    ],
+    [
+     -33.807418,
+     151.251103
+    ],
+    [
+     -33.806875,
+     151.250874
+    ],
+    [
+     -33.806733,
+     151.250932
+    ],
+    [
+     -33.806616,
+     151.251055
+    ],
+    [
+     -33.806428,
+     151.251345
+    ],
+    [
+     -33.806233,
+     151.251408
+    ],
+    [
+     -33.806124,
+     151.251646
+    ],
+    [
+     -33.805747,
+     151.25215
+    ],
+    [
+     -33.80553,
+     151.252525
+    ],
+    [
+     -33.80548,
+     151.252505
+    ],
+    [
+     -33.805079,
+     151.252613
+    ],
+    [
+     -33.804954,
+     151.252839
+    ],
+    [
+     -33.804797,
+     151.252828
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Clontarf Sydney",
+  "group": "syd-clontarf"
+ },
+ {
+  "n": "Rowland Reserve · Bayview",
+  "k": "G",
+  "s": "bayv",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/rowland-reserve-dog-park",
+  "d": "Off-leash all day in the marked reserve. Check signs before entering the water or approaching boat ramps.",
+  "p": [
+   -33.650947,
+   151.289443
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.65073,
+     151.288934
+    ],
+    [
+     -33.650659,
+     151.288997
+    ],
+    [
+     -33.651014,
+     151.28954
+    ],
+    [
+     -33.65124,
+     151.28961
+    ],
+    [
+     -33.651511,
+     151.289639
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Bayview Dog Beach Sydney"
+ },
+ {
+  "n": "McCarrs Creek Reserve",
+  "k": "Y",
+  "s": "mc",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mccarrs-creek-reserve",
+  "d": "West of the main access road only. Weekdays off-leash, weekends and public holidays on lead. Check signs before water access.",
+  "p": [
+   -33.651646,
+   151.277222
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.651752,
+     151.276763
+    ],
+    [
+     -33.651722,
+     151.276777
+    ],
+    [
+     -33.651652,
+     151.276938
+    ],
+    [
+     -33.651642,
+     151.277182
+    ],
+    [
+     -33.651682,
+     151.277538
+    ],
+    [
+     -33.651753,
+     151.277698
+    ]
+   ]
+  ],
+  "method": "Indicative section",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Church Point Pittwater Sydney",
+  "rule": "mccarrs"
+ },
+ {
+  "n": "Manly Lagoon · Lagoon Park",
+  "k": "G",
+  "s": "dogwater",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/manly-lagoon-park",
+  "d": "Off-leash all day within the marked area. Water entry permitted in the signed zone. Check water quality notices.",
+  "p": [
+   -33.78512,
+   151.282337
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.785355,
+     151.281229
+    ],
+    [
+     -33.784769,
+     151.28127
+    ],
+    [
+     -33.784346,
+     151.281228
+    ],
+    [
+     -33.784386,
+     151.281279
+    ],
+    [
+     -33.78453,
+     151.281352
+    ],
+    [
+     -33.784577,
+     151.281415
+    ],
+    [
+     -33.78462,
+     151.281567
+    ],
+    [
+     -33.784736,
+     151.281668
+    ],
+    [
+     -33.784769,
+     151.281757
+    ],
+    [
+     -33.784829,
+     151.282071
+    ],
+    [
+     -33.784834,
+     151.28222
+    ],
+    [
+     -33.784773,
+     151.282391
+    ],
+    [
+     -33.784775,
+     151.282772
+    ],
+    [
+     -33.784808,
+     151.283147
+    ],
+    [
+     -33.784775,
+     151.283263
+    ],
+    [
+     -33.784688,
+     151.283422
+    ],
+    [
+     -33.784587,
+     151.283932
+    ],
+    [
+     -33.784957,
+     151.284828
+    ],
+    [
+     -33.785144,
+     151.28552
+    ],
+    [
+     -33.78522,
+     151.285987
+    ],
+    [
+     -33.785251,
+     151.286566
+    ],
+    [
+     -33.78526,
+     151.287103
+    ],
+    [
+     -33.785241,
+     151.287546
+    ],
+    [
+     -33.785702,
+     151.287414
+    ],
+    [
+     -33.785565,
+     151.287148
+    ],
+    [
+     -33.785867,
+     151.286599
+    ],
+    [
+     -33.785865,
+     151.286519
+    ],
+    [
+     -33.785629,
+     151.286011
+    ],
+    [
+     -33.78553,
+     151.285559
+    ],
+    [
+     -33.785618,
+     151.285485
+    ],
+    [
+     -33.785539,
+     151.285157
+    ],
+    [
+     -33.785247,
+     151.284662
+    ],
+    [
+     -33.785096,
+     151.283508
+    ],
+    [
+     -33.785403,
+     151.282475
+    ],
+    [
+     -33.785355,
+     151.281229
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Lagoon Sydney"
+ },
+ {
+  "n": "Hinkler Park · North Manly",
+  "k": "G",
+  "s": "hink",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/hinkler-dog-park",
+  "d": "Off-leash all day within the marked area. Signed park area only. Check water entry signs.",
+  "p": [
+   -33.783927,
+   151.281852
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.784111,
+     151.281186
+    ],
+    [
+     -33.783756,
+     151.281056
+    ],
+    [
+     -33.783321,
+     151.280811
+    ],
+    [
+     -33.78332,
+     151.281165
+    ],
+    [
+     -33.7833,
+     151.281387
+    ],
+    [
+     -33.783305,
+     151.281669
+    ],
+    [
+     -33.783438,
+     151.282114
+    ],
+    [
+     -33.783593,
+     151.282511
+    ],
+    [
+     -33.783874,
+     151.282596
+    ],
+    [
+     -33.784241,
+     151.282489
+    ],
+    [
+     -33.78434,
+     151.282425
+    ],
+    [
+     -33.784394,
+     151.282369
+    ],
+    [
+     -33.784465,
+     151.28213
+    ],
+    [
+     -33.784428,
+     151.281877
+    ],
+    [
+     -33.784361,
+     151.281632
+    ],
+    [
+     -33.784111,
+     151.281186
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Lagoon Sydney"
+ },
+ {
+  "n": "Curl Curl Lagoon · south bank",
+  "k": "G",
+  "s": "curl",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/flora-and-ritchie-roberts-reserve",
+  "d": "Off-leash all day within the marked area. Access to part of the south bank only. No dogs on the ocean beach.",
+  "p": [
+   -33.768978,
+   151.294773
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.772911,
+     151.29263
+    ],
+    [
+     -33.772613,
+     151.292803
+    ],
+    [
+     -33.772389,
+     151.292995
+    ],
+    [
+     -33.772146,
+     151.293089
+    ],
+    [
+     -33.772029,
+     151.293186
+    ],
+    [
+     -33.771866,
+     151.293164
+    ],
+    [
+     -33.770362,
+     151.293721
+    ],
+    [
+     -33.770137,
+     151.293832
+    ],
+    [
+     -33.769952,
+     151.293864
+    ],
+    [
+     -33.769054,
+     151.294198
+    ],
+    [
+     -33.768901,
+     151.294166
+    ],
+    [
+     -33.768771,
+     151.294286
+    ],
+    [
+     -33.768532,
+     151.294392
+    ],
+    [
+     -33.766416,
+     151.294846
+    ],
+    [
+     -33.76641,
+     151.294898
+    ],
+    [
+     -33.766441,
+     151.295083
+    ],
+    [
+     -33.76642,
+     151.295158
+    ],
+    [
+     -33.766354,
+     151.295247
+    ],
+    [
+     -33.766284,
+     151.29545
+    ],
+    [
+     -33.765914,
+     151.295874
+    ],
+    [
+     -33.765481,
+     151.296291
+    ],
+    [
+     -33.765267,
+     151.296639
+    ],
+    [
+     -33.765134,
+     151.2969
+    ],
+    [
+     -33.765039,
+     151.297211
+    ],
+    [
+     -33.76506,
+     151.297382
+    ],
+    [
+     -33.765552,
+     151.29772
+    ],
+    [
+     -33.765711,
+     151.29756
+    ],
+    [
+     -33.765854,
+     151.29762
+    ],
+    [
+     -33.76599,
+     151.297723
+    ],
+    [
+     -33.766054,
+     151.297869
+    ],
+    [
+     -33.766217,
+     151.29793
+    ],
+    [
+     -33.766196,
+     151.297776
+    ],
+    [
+     -33.766249,
+     151.297588
+    ],
+    [
+     -33.766779,
+     151.297196
+    ],
+    [
+     -33.766956,
+     151.297157
+    ],
+    [
+     -33.767209,
+     151.29692
+    ],
+    [
+     -33.767452,
+     151.296736
+    ],
+    [
+     -33.76763,
+     151.296547
+    ],
+    [
+     -33.767801,
+     151.296299
+    ],
+    [
+     -33.768236,
+     151.295919
+    ],
+    [
+     -33.768523,
+     151.295619
+    ],
+    [
+     -33.76883,
+     151.295503
+    ],
+    [
+     -33.769106,
+     151.295243
+    ],
+    [
+     -33.769327,
+     151.294833
+    ],
+    [
+     -33.769523,
+     151.294719
+    ],
+    [
+     -33.769937,
+     151.294574
+    ],
+    [
+     -33.770058,
+     151.294568
+    ],
+    [
+     -33.770188,
+     151.294486
+    ],
+    [
+     -33.770227,
+     151.294277
+    ],
+    [
+     -33.770347,
+     151.294179
+    ],
+    [
+     -33.770537,
+     151.294128
+    ],
+    [
+     -33.770697,
+     151.294166
+    ],
+    [
+     -33.771293,
+     151.293901
+    ],
+    [
+     -33.77293,
+     151.292689
+    ],
+    [
+     -33.772911,
+     151.29263
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Flora and Ritchie Roberts Reserve Sydney"
+ },
+ {
+  "n": "Progress Park · Mullet Creek",
+  "k": "G",
+  "s": "prg",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/progress-park",
+  "d": "Off-leash all day within the marked area. Dogs may enter Mullet Creek. Observe signs near the water.",
+  "p": [
+   -33.70019,
+   151.295209
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.697682,
+     151.292718
+    ],
+    [
+     -33.697639,
+     151.292699
+    ],
+    [
+     -33.69758,
+     151.292706
+    ],
+    [
+     -33.697538,
+     151.292734
+    ],
+    [
+     -33.697312,
+     151.293036
+    ],
+    [
+     -33.697093,
+     151.29329
+    ],
+    [
+     -33.696964,
+     151.293675
+    ],
+    [
+     -33.697241,
+     151.294017
+    ],
+    [
+     -33.697356,
+     151.294328
+    ],
+    [
+     -33.697486,
+     151.294599
+    ],
+    [
+     -33.698029,
+     151.295054
+    ],
+    [
+     -33.698203,
+     151.295269
+    ],
+    [
+     -33.698405,
+     151.295393
+    ],
+    [
+     -33.698615,
+     151.295413
+    ],
+    [
+     -33.699059,
+     151.295368
+    ],
+    [
+     -33.699582,
+     151.295241
+    ],
+    [
+     -33.69997,
+     151.295374
+    ],
+    [
+     -33.70041,
+     151.295583
+    ],
+    [
+     -33.700861,
+     151.295736
+    ],
+    [
+     -33.701148,
+     151.29601
+    ],
+    [
+     -33.701466,
+     151.296064
+    ],
+    [
+     -33.70171,
+     151.295962
+    ],
+    [
+     -33.702508,
+     151.296335
+    ],
+    [
+     -33.702663,
+     151.296454
+    ],
+    [
+     -33.702978,
+     151.296522
+    ],
+    [
+     -33.703413,
+     151.296776
+    ],
+    [
+     -33.70351,
+     151.296943
+    ],
+    [
+     -33.703674,
+     151.297401
+    ],
+    [
+     -33.703731,
+     151.297387
+    ],
+    [
+     -33.703592,
+     151.296341
+    ],
+    [
+     -33.702072,
+     151.295715
+    ],
+    [
+     -33.702043,
+     151.295812
+    ],
+    [
+     -33.701966,
+     151.295783
+    ],
+    [
+     -33.701991,
+     151.295682
+    ],
+    [
+     -33.699323,
+     151.294584
+    ],
+    [
+     -33.698099,
+     151.293169
+    ],
+    [
+     -33.69791,
+     151.293408
+    ],
+    [
+     -33.697713,
+     151.293172
+    ],
+    [
+     -33.697803,
+     151.293056
+    ],
+    [
+     -33.69784,
+     151.292894
+    ],
+    [
+     -33.697682,
+     151.292718
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "North Narrabeen Sydney"
+ },
+ {
+  "n": "Great Mackerel Beach · north of wharf",
+  "k": "Y",
+  "s": "pitt",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mackerel-beach-dog-area",
+  "d": "Off-leash from sunrise to 9:30 am and 5 pm to sunset. Otherwise only direct leashed transit between boats and grass. Stay outside the national park.",
+  "p": [
+   -33.588789,
+   151.301329
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.587862,
+     151.303357
+    ],
+    [
+     -33.588077,
+     151.303087
+    ],
+    [
+     -33.58835,
+     151.302413
+    ],
+    [
+     -33.588338,
+     151.30198
+    ],
+    [
+     -33.588402,
+     151.301805
+    ],
+    [
+     -33.588643,
+     151.301504
+    ],
+    [
+     -33.588934,
+     151.301395
+    ],
+    [
+     -33.59042,
+     151.300973
+    ],
+    [
+     -33.59042,
+     151.300755
+    ],
+    [
+     -33.590051,
+     151.300822
+    ],
+    [
+     -33.589543,
+     151.300981
+    ],
+    [
+     -33.588977,
+     151.301125
+    ],
+    [
+     -33.588436,
+     151.301363
+    ],
+    [
+     -33.588141,
+     151.301474
+    ],
+    [
+     -33.58806,
+     151.301467
+    ],
+    [
+     -33.587893,
+     151.301503
+    ],
+    [
+     -33.587556,
+     151.301804
+    ],
+    [
+     -33.587375,
+     151.301914
+    ],
+    [
+     -33.587415,
+     151.302185
+    ],
+    [
+     -33.587562,
+     151.302697
+    ],
+    [
+     -33.587862,
+     151.303357
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney",
+  "group": "syd-mack",
+  "rule": "sun"
+ },
+ {
+  "n": "Great Mackerel Beach · south of wharf",
+  "k": "R",
+  "s": "pitt",
+  "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mackerel-beach-dog-area",
+  "d": "Dogs prohibited south of the wharf.",
+  "p": [
+   -33.59172,
+   151.30111
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.590661,
+     151.300907
+    ],
+    [
+     -33.591499,
+     151.301129
+    ],
+    [
+     -33.591802,
+     151.301278
+    ],
+    [
+     -33.592878,
+     151.30197
+    ],
+    [
+     -33.592647,
+     151.30166
+    ],
+    [
+     -33.592024,
+     151.301126
+    ],
+    [
+     -33.591638,
+     151.300945
+    ],
+    [
+     -33.591218,
+     151.300782
+    ],
+    [
+     -33.590876,
+     151.300704
+    ],
+    [
+     -33.59042,
+     151.300755
+    ],
+    [
+     -33.59042,
+     151.300973
+    ],
+    [
+     -33.590661,
+     151.300907
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney",
+  "group": "syd-mack"
+ },
+ {
+  "n": "Washaway Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.815303,
+   151.263242
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.814585,
+     151.26372
+    ],
+    [
+     -33.814733,
+     151.263672
+    ],
+    [
+     -33.815457,
+     151.263286
+    ],
+    [
+     -33.815793,
+     151.263134
+    ],
+    [
+     -33.815667,
+     151.263029
+    ],
+    [
+     -33.815446,
+     151.263021
+    ],
+    [
+     -33.81516,
+     151.263209
+    ],
+    [
+     -33.814833,
+     151.263382
+    ],
+    [
+     -33.814585,
+     151.26372
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Collins Flat Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.80829,
+   151.291386
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.808628,
+     151.29112
+    ],
+    [
+     -33.808487,
+     151.291061
+    ],
+    [
+     -33.808341,
+     151.291031
+    ],
+    [
+     -33.80805,
+     151.291085
+    ],
+    [
+     -33.807969,
+     151.291023
+    ],
+    [
+     -33.807949,
+     151.29122
+    ],
+    [
+     -33.807895,
+     151.291429
+    ],
+    [
+     -33.807916,
+     151.291546
+    ],
+    [
+     -33.808308,
+     151.291745
+    ],
+    [
+     -33.808467,
+     151.292014
+    ],
+    [
+     -33.808549,
+     151.292059
+    ],
+    [
+     -33.808617,
+     151.291963
+    ],
+    [
+     -33.80867,
+     151.291917
+    ],
+    [
+     -33.808584,
+     151.291301
+    ],
+    [
+     -33.808628,
+     151.29112
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Reef Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.807683,
+   151.274056
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.807374,
+     151.273877
+    ],
+    [
+     -33.807318,
+     151.27393
+    ],
+    [
+     -33.807381,
+     151.273954
+    ],
+    [
+     -33.807592,
+     151.274154
+    ],
+    [
+     -33.807759,
+     151.274412
+    ],
+    [
+     -33.807767,
+     151.274548
+    ],
+    [
+     -33.807907,
+     151.27463
+    ],
+    [
+     -33.807938,
+     151.274314
+    ],
+    [
+     -33.807889,
+     151.274147
+    ],
+    [
+     -33.807753,
+     151.273892
+    ],
+    [
+     -33.807612,
+     151.273745
+    ],
+    [
+     -33.80743,
+     151.273678
+    ],
+    [
+     -33.807321,
+     151.273716
+    ],
+    [
+     -33.80732,
+     151.273777
+    ],
+    [
+     -33.807374,
+     151.273877
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Castle Rock Beach",
+  "k": "R",
+  "s": "npark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.811667,
+   151.258998
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.81154,
+     151.259109
+    ],
+    [
+     -33.811578,
+     151.259256
+    ],
+    [
+     -33.811792,
+     151.259407
+    ],
+    [
+     -33.811694,
+     151.258636
+    ],
+    [
+     -33.811641,
+     151.258725
+    ],
+    [
+     -33.811612,
+     151.25897
+    ],
+    [
+     -33.81154,
+     151.259109
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Sydney Harbour National Park Sydney"
+ },
+ {
+  "n": "Resolute Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.584903,
+   151.306993
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.584431,
+     151.307315
+    ],
+    [
+     -33.584948,
+     151.307214
+    ],
+    [
+     -33.585321,
+     151.307146
+    ],
+    [
+     -33.585091,
+     151.306935
+    ],
+    [
+     -33.584962,
+     151.306784
+    ],
+    [
+     -33.584673,
+     151.306686
+    ],
+    [
+     -33.584454,
+     151.307029
+    ],
+    [
+     -33.584431,
+     151.307315
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Hungry Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.582994,
+   151.275841
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.582915,
+     151.275202
+    ],
+    [
+     -33.582886,
+     151.275434
+    ],
+    [
+     -33.582916,
+     151.276149
+    ],
+    [
+     -33.582898,
+     151.276352
+    ],
+    [
+     -33.5828,
+     151.276656
+    ],
+    [
+     -33.582685,
+     151.276841
+    ],
+    [
+     -33.582761,
+     151.276814
+    ],
+    [
+     -33.582882,
+     151.276713
+    ],
+    [
+     -33.582948,
+     151.276591
+    ],
+    [
+     -33.582962,
+     151.276547
+    ],
+    [
+     -33.582957,
+     151.2765
+    ],
+    [
+     -33.58298,
+     151.276446
+    ],
+    [
+     -33.583009,
+     151.27642
+    ],
+    [
+     -33.583086,
+     151.276259
+    ],
+    [
+     -33.583127,
+     151.276198
+    ],
+    [
+     -33.583238,
+     151.276095
+    ],
+    [
+     -33.583253,
+     151.275976
+    ],
+    [
+     -33.58324,
+     151.275916
+    ],
+    [
+     -33.583149,
+     151.275945
+    ],
+    [
+     -33.583087,
+     151.275898
+    ],
+    [
+     -33.583105,
+     151.275849
+    ],
+    [
+     -33.583268,
+     151.275748
+    ],
+    [
+     -33.583286,
+     151.27566
+    ],
+    [
+     -33.583259,
+     151.275603
+    ],
+    [
+     -33.583113,
+     151.275419
+    ],
+    [
+     -33.583056,
+     151.275286
+    ],
+    [
+     -33.582915,
+     151.275202
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "West Head Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.581445,
+   151.309111
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.581664,
+     151.308869
+    ],
+    [
+     -33.581471,
+     151.308861
+    ],
+    [
+     -33.581297,
+     151.308933
+    ],
+    [
+     -33.581147,
+     151.30903
+    ],
+    [
+     -33.58102,
+     151.309322
+    ],
+    [
+     -33.581203,
+     151.309429
+    ],
+    [
+     -33.581561,
+     151.309308
+    ],
+    [
+     -33.581846,
+     151.309392
+    ],
+    [
+     -33.581891,
+     151.309093
+    ],
+    [
+     -33.581664,
+     151.308869
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Flannel Flower Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.576013,
+   151.305949
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.575882,
+     151.305727
+    ],
+    [
+     -33.575941,
+     151.305827
+    ],
+    [
+     -33.576064,
+     151.306253
+    ],
+    [
+     -33.576046,
+     151.306725
+    ],
+    [
+     -33.576152,
+     151.306736
+    ],
+    [
+     -33.57614,
+     151.306096
+    ],
+    [
+     -33.576108,
+     151.30595
+    ],
+    [
+     -33.575903,
+     151.305682
+    ],
+    [
+     -33.575882,
+     151.305727
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Flint and Steel Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.57334,
+   151.286107
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.573043,
+     151.285293
+    ],
+    [
+     -33.572952,
+     151.285495
+    ],
+    [
+     -33.573073,
+     151.285579
+    ],
+    [
+     -33.573139,
+     151.285727
+    ],
+    [
+     -33.573084,
+     151.285887
+    ],
+    [
+     -33.573205,
+     151.28617
+    ],
+    [
+     -33.573231,
+     151.286313
+    ],
+    [
+     -33.573223,
+     151.286469
+    ],
+    [
+     -33.573176,
+     151.286631
+    ],
+    [
+     -33.573204,
+     151.286697
+    ],
+    [
+     -33.573396,
+     151.286611
+    ],
+    [
+     -33.573496,
+     151.286638
+    ],
+    [
+     -33.573589,
+     151.286581
+    ],
+    [
+     -33.573608,
+     151.286361
+    ],
+    [
+     -33.573685,
+     151.286162
+    ],
+    [
+     -33.573742,
+     151.286109
+    ],
+    [
+     -33.573685,
+     151.286072
+    ],
+    [
+     -33.573506,
+     151.285827
+    ],
+    [
+     -33.573411,
+     151.285611
+    ],
+    [
+     -33.573284,
+     151.28555
+    ],
+    [
+     -33.573216,
+     151.285462
+    ],
+    [
+     -33.573043,
+     151.285293
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "White Horse Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.579862,
+   151.281175
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.579624,
+     151.281337
+    ],
+    [
+     -33.579741,
+     151.281447
+    ],
+    [
+     -33.579931,
+     151.281257
+    ],
+    [
+     -33.580175,
+     151.280899
+    ],
+    [
+     -33.58018,
+     151.280667
+    ],
+    [
+     -33.580138,
+     151.280531
+    ],
+    [
+     -33.580064,
+     151.280722
+    ],
+    [
+     -33.579932,
+     151.28093
+    ],
+    [
+     -33.579794,
+     151.281115
+    ],
+    [
+     -33.579684,
+     151.281224
+    ],
+    [
+     -33.579624,
+     151.281337
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Refuge Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.602743,
+   151.249417
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.602874,
+     151.249197
+    ],
+    [
+     -33.602807,
+     151.249104
+    ],
+    [
+     -33.602638,
+     151.24912
+    ],
+    [
+     -33.602503,
+     151.24907
+    ],
+    [
+     -33.602628,
+     151.249765
+    ],
+    [
+     -33.602694,
+     151.249705
+    ],
+    [
+     -33.602712,
+     151.249781
+    ],
+    [
+     -33.602854,
+     151.249533
+    ],
+    [
+     -33.60293,
+     151.249324
+    ],
+    [
+     -33.602974,
+     151.249357
+    ],
+    [
+     -33.602958,
+     151.249281
+    ],
+    [
+     -33.602984,
+     151.249208
+    ],
+    [
+     -33.602943,
+     151.249179
+    ],
+    [
+     -33.602874,
+     151.249197
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Hallets Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.600051,
+   151.242249
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.600426,
+     151.241372
+    ],
+    [
+     -33.600138,
+     151.241991
+    ],
+    [
+     -33.59992,
+     151.242252
+    ],
+    [
+     -33.599775,
+     151.242396
+    ],
+    [
+     -33.599458,
+     151.242599
+    ],
+    [
+     -33.599454,
+     151.242664
+    ],
+    [
+     -33.599518,
+     151.242683
+    ],
+    [
+     -33.599667,
+     151.242582
+    ],
+    [
+     -33.599897,
+     151.242465
+    ],
+    [
+     -33.599964,
+     151.242491
+    ],
+    [
+     -33.600273,
+     151.242183
+    ],
+    [
+     -33.600387,
+     151.24193
+    ],
+    [
+     -33.60049,
+     151.24185
+    ],
+    [
+     -33.600539,
+     151.241699
+    ],
+    [
+     -33.600521,
+     151.2416
+    ],
+    [
+     -33.600426,
+     151.241372
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Eleanor Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.57623,
+   151.243862
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.57557,
+     151.243781
+    ],
+    [
+     -33.575691,
+     151.243785
+    ],
+    [
+     -33.575999,
+     151.243868
+    ],
+    [
+     -33.57616,
+     151.24393
+    ],
+    [
+     -33.576375,
+     151.244048
+    ],
+    [
+     -33.576491,
+     151.244179
+    ],
+    [
+     -33.576567,
+     151.244297
+    ],
+    [
+     -33.576703,
+     151.244651
+    ],
+    [
+     -33.576752,
+     151.244528
+    ],
+    [
+     -33.576732,
+     151.244316
+    ],
+    [
+     -33.576643,
+     151.244158
+    ],
+    [
+     -33.576439,
+     151.243895
+    ],
+    [
+     -33.576301,
+     151.243793
+    ],
+    [
+     -33.576095,
+     151.24368
+    ],
+    [
+     -33.575999,
+     151.2436
+    ],
+    [
+     -33.575722,
+     151.243568
+    ],
+    [
+     -33.575635,
+     151.24362
+    ],
+    [
+     -33.575595,
+     151.24368
+    ],
+    [
+     -33.57557,
+     151.243781
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Gunyah Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.572392,
+   151.24012
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.573368,
+     151.240199
+    ],
+    [
+     -33.573249,
+     151.240261
+    ],
+    [
+     -33.573161,
+     151.24037
+    ],
+    [
+     -33.573081,
+     151.240386
+    ],
+    [
+     -33.572927,
+     151.240304
+    ],
+    [
+     -33.572838,
+     151.240227
+    ],
+    [
+     -33.572487,
+     151.240065
+    ],
+    [
+     -33.572049,
+     151.239967
+    ],
+    [
+     -33.571814,
+     151.239969
+    ],
+    [
+     -33.571621,
+     151.239895
+    ],
+    [
+     -33.571384,
+     151.239925
+    ],
+    [
+     -33.571334,
+     151.239993
+    ],
+    [
+     -33.571332,
+     151.240068
+    ],
+    [
+     -33.571548,
+     151.240057
+    ],
+    [
+     -33.571721,
+     151.240072
+    ],
+    [
+     -33.57247,
+     151.240209
+    ],
+    [
+     -33.572575,
+     151.240243
+    ],
+    [
+     -33.572798,
+     151.240375
+    ],
+    [
+     -33.572948,
+     151.240558
+    ],
+    [
+     -33.573191,
+     151.240756
+    ],
+    [
+     -33.573282,
+     151.240875
+    ],
+    [
+     -33.573357,
+     151.24113
+    ],
+    [
+     -33.573444,
+     151.240978
+    ],
+    [
+     -33.573409,
+     151.240263
+    ],
+    [
+     -33.573368,
+     151.240199
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Little Shark Rock Point Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.592425,
+   151.223462
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.592379,
+     151.222284
+    ],
+    [
+     -33.592259,
+     151.222501
+    ],
+    [
+     -33.592194,
+     151.222802
+    ],
+    [
+     -33.592188,
+     151.223023
+    ],
+    [
+     -33.592252,
+     151.223353
+    ],
+    [
+     -33.592328,
+     151.223486
+    ],
+    [
+     -33.592472,
+     151.223561
+    ],
+    [
+     -33.592721,
+     151.223602
+    ],
+    [
+     -33.592363,
+     151.223342
+    ],
+    [
+     -33.592312,
+     151.222948
+    ],
+    [
+     -33.592379,
+     151.222284
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Fishermans Beach",
+  "k": "R",
+  "s": "kpark",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info",
+  "d": "No pets within national park boundaries. Check signs at the track and shoreline.",
+  "p": [
+   -33.590055,
+   151.233153
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.590371,
+     151.232745
+    ],
+    [
+     -33.590285,
+     151.232665
+    ],
+    [
+     -33.590213,
+     151.232666
+    ],
+    [
+     -33.590176,
+     151.232796
+    ],
+    [
+     -33.590118,
+     151.232906
+    ],
+    [
+     -33.589881,
+     151.233219
+    ],
+    [
+     -33.58972,
+     151.233338
+    ],
+    [
+     -33.589667,
+     151.233417
+    ],
+    [
+     -33.589656,
+     151.23344
+    ],
+    [
+     -33.589695,
+     151.23356
+    ],
+    [
+     -33.58977,
+     151.233692
+    ],
+    [
+     -33.589878,
+     151.233509
+    ],
+    [
+     -33.589992,
+     151.23337
+    ],
+    [
+     -33.590133,
+     151.233249
+    ],
+    [
+     -33.590286,
+     151.233155
+    ],
+    [
+     -33.590516,
+     151.233105
+    ],
+    [
+     -33.590419,
+     151.233005
+    ],
+    [
+     -33.590422,
+     151.232957
+    ],
+    [
+     -33.59039,
+     151.232859
+    ],
+    [
+     -33.59041,
+     151.232821
+    ],
+    [
+     -33.590371,
+     151.232745
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Ku-ring-gai Chase Pittwater Sydney"
+ },
+ {
+  "n": "Quarantine Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.815089,
+   151.286685
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.815688,
+     151.286146
+    ],
+    [
+     -33.815591,
+     151.285996
+    ],
+    [
+     -33.815261,
+     151.286331
+    ],
+    [
+     -33.814677,
+     151.2868
+    ],
+    [
+     -33.814658,
+     151.286882
+    ],
+    [
+     -33.814871,
+     151.28699
+    ],
+    [
+     -33.814995,
+     151.287006
+    ],
+    [
+     -33.815183,
+     151.286795
+    ],
+    [
+     -33.815272,
+     151.286737
+    ],
+    [
+     -33.815329,
+     151.286707
+    ],
+    [
+     -33.815401,
+     151.286753
+    ],
+    [
+     -33.815644,
+     151.286394
+    ],
+    [
+     -33.815688,
+     151.286146
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Middle Harbour Sydney"
+ },
+ {
+  "n": "Little Manly Cove",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.806596,
+   151.286938
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.806449,
+     151.285853
+    ],
+    [
+     -33.806387,
+     151.285896
+    ],
+    [
+     -33.806328,
+     151.285985
+    ],
+    [
+     -33.806275,
+     151.286077
+    ],
+    [
+     -33.806255,
+     151.28615
+    ],
+    [
+     -33.806314,
+     151.286416
+    ],
+    [
+     -33.80649,
+     151.287002
+    ],
+    [
+     -33.806539,
+     151.287112
+    ],
+    [
+     -33.806612,
+     151.287219
+    ],
+    [
+     -33.806842,
+     151.287401
+    ],
+    [
+     -33.806896,
+     151.287379
+    ],
+    [
+     -33.806947,
+     151.287335
+    ],
+    [
+     -33.806823,
+     151.287214
+    ],
+    [
+     -33.806722,
+     151.287031
+    ],
+    [
+     -33.806643,
+     151.286834
+    ],
+    [
+     -33.806492,
+     151.286265
+    ],
+    [
+     -33.806454,
+     151.286018
+    ],
+    [
+     -33.806449,
+     151.285853
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Middle Harbour Sydney"
+ },
+ {
+  "n": "Forty Baskets Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.803436,
+   151.270101
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.802972,
+     151.270178
+    ],
+    [
+     -33.803347,
+     151.270211
+    ],
+    [
+     -33.803863,
+     151.270292
+    ],
+    [
+     -33.803976,
+     151.270336
+    ],
+    [
+     -33.804025,
+     151.270414
+    ],
+    [
+     -33.804037,
+     151.270337
+    ],
+    [
+     -33.804026,
+     151.270296
+    ],
+    [
+     -33.803974,
+     151.270282
+    ],
+    [
+     -33.803855,
+     151.270105
+    ],
+    [
+     -33.803715,
+     151.270013
+    ],
+    [
+     -33.803594,
+     151.269984
+    ],
+    [
+     -33.803128,
+     151.269974
+    ],
+    [
+     -33.803057,
+     151.270071
+    ],
+    [
+     -33.802989,
+     151.270096
+    ],
+    [
+     -33.802972,
+     151.270178
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Middle Harbour Sydney"
+ },
+ {
+  "n": "Dirty Haul Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.797805,
+   151.26827
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.79771,
+     151.268488
+    ],
+    [
+     -33.797796,
+     151.268458
+    ],
+    [
+     -33.797906,
+     151.268209
+    ],
+    [
+     -33.797928,
+     151.268128
+    ],
+    [
+     -33.797867,
+     151.268095
+    ],
+    [
+     -33.797859,
+     151.268071
+    ],
+    [
+     -33.797834,
+     151.268067
+    ],
+    [
+     -33.797763,
+     151.268145
+    ],
+    [
+     -33.797701,
+     151.268275
+    ],
+    [
+     -33.797684,
+     151.268409
+    ],
+    [
+     -33.79771,
+     151.268488
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Middle Harbour Sydney"
+ },
+ {
+  "n": "Clareville Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.634465,
+   151.311466
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.635244,
+     151.309498
+    ],
+    [
+     -33.63523,
+     151.309269
+    ],
+    [
+     -33.635133,
+     151.309194
+    ],
+    [
+     -33.635138,
+     151.30951
+    ],
+    [
+     -33.635098,
+     151.309815
+    ],
+    [
+     -33.634925,
+     151.310437
+    ],
+    [
+     -33.634667,
+     151.310813
+    ],
+    [
+     -33.634445,
+     151.311249
+    ],
+    [
+     -33.634019,
+     151.31187
+    ],
+    [
+     -33.633657,
+     151.312292
+    ],
+    [
+     -33.633677,
+     151.312362
+    ],
+    [
+     -33.633806,
+     151.312332
+    ],
+    [
+     -33.633885,
+     151.312343
+    ],
+    [
+     -33.633958,
+     151.312255
+    ],
+    [
+     -33.634076,
+     151.312028
+    ],
+    [
+     -33.634136,
+     151.311974
+    ],
+    [
+     -33.63424,
+     151.311977
+    ],
+    [
+     -33.634366,
+     151.311806
+    ],
+    [
+     -33.634428,
+     151.311774
+    ],
+    [
+     -33.634486,
+     151.311695
+    ],
+    [
+     -33.634536,
+     151.311598
+    ],
+    [
+     -33.634605,
+     151.311305
+    ],
+    [
+     -33.634788,
+     151.3111
+    ],
+    [
+     -33.634823,
+     151.310999
+    ],
+    [
+     -33.634796,
+     151.310901
+    ],
+    [
+     -33.634935,
+     151.310691
+    ],
+    [
+     -33.635118,
+     151.310321
+    ],
+    [
+     -33.635182,
+     151.310069
+    ],
+    [
+     -33.635232,
+     151.30977
+    ],
+    [
+     -33.635244,
+     151.309498
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Paradise Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.624334,
+   151.316848
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.623246,
+     151.31687
+    ],
+    [
+     -33.62347,
+     151.316972
+    ],
+    [
+     -33.623712,
+     151.317029
+    ],
+    [
+     -33.623752,
+     151.317069
+    ],
+    [
+     -33.623864,
+     151.317076
+    ],
+    [
+     -33.624007,
+     151.317054
+    ],
+    [
+     -33.624271,
+     151.316984
+    ],
+    [
+     -33.624407,
+     151.316881
+    ],
+    [
+     -33.624503,
+     151.316838
+    ],
+    [
+     -33.624629,
+     151.316815
+    ],
+    [
+     -33.624679,
+     151.31675
+    ],
+    [
+     -33.624722,
+     151.31676
+    ],
+    [
+     -33.624765,
+     151.316748
+    ],
+    [
+     -33.624859,
+     151.316773
+    ],
+    [
+     -33.624916,
+     151.316751
+    ],
+    [
+     -33.624982,
+     151.316677
+    ],
+    [
+     -33.625194,
+     151.31661
+    ],
+    [
+     -33.625349,
+     151.316394
+    ],
+    [
+     -33.625335,
+     151.31631
+    ],
+    [
+     -33.62527,
+     151.316319
+    ],
+    [
+     -33.62516,
+     151.31641
+    ],
+    [
+     -33.624731,
+     151.316606
+    ],
+    [
+     -33.624647,
+     151.316657
+    ],
+    [
+     -33.624611,
+     151.316718
+    ],
+    [
+     -33.624501,
+     151.316759
+    ],
+    [
+     -33.624444,
+     151.316706
+    ],
+    [
+     -33.624391,
+     151.31674
+    ],
+    [
+     -33.624277,
+     151.31678
+    ],
+    [
+     -33.623859,
+     151.316836
+    ],
+    [
+     -33.623746,
+     151.316832
+    ],
+    [
+     -33.623523,
+     151.316856
+    ],
+    [
+     -33.623345,
+     151.316824
+    ],
+    [
+     -33.623273,
+     151.316841
+    ],
+    [
+     -33.623246,
+     151.31687
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Biba Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.620785,
+   151.298947
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.620542,
+     151.298675
+    ],
+    [
+     -33.620488,
+     151.298989
+    ],
+    [
+     -33.620573,
+     151.299181
+    ],
+    [
+     -33.620997,
+     151.299595
+    ],
+    [
+     -33.621136,
+     151.298262
+    ],
+    [
+     -33.620542,
+     151.298675
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Portugese Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.610729,
+   151.30156
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.610385,
+     151.30161
+    ],
+    [
+     -33.610834,
+     151.30161
+    ],
+    [
+     -33.61095,
+     151.301749
+    ],
+    [
+     -33.611171,
+     151.301966
+    ],
+    [
+     -33.611186,
+     151.30191
+    ],
+    [
+     -33.6111,
+     151.301827
+    ],
+    [
+     -33.610912,
+     151.301542
+    ],
+    [
+     -33.610949,
+     151.301491
+    ],
+    [
+     -33.610887,
+     151.301453
+    ],
+    [
+     -33.610585,
+     151.301566
+    ],
+    [
+     -33.6104,
+     151.301569
+    ],
+    [
+     -33.610385,
+     151.30161
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Sandy Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.603945,
+   151.319047
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.602685,
+     151.31672
+    ],
+    [
+     -33.602571,
+     151.316856
+    ],
+    [
+     -33.603034,
+     151.317571
+    ],
+    [
+     -33.603377,
+     151.31823
+    ],
+    [
+     -33.603801,
+     151.31898
+    ],
+    [
+     -33.604413,
+     151.319883
+    ],
+    [
+     -33.605123,
+     151.320793
+    ],
+    [
+     -33.605358,
+     151.320737
+    ],
+    [
+     -33.605052,
+     151.320434
+    ],
+    [
+     -33.604668,
+     151.319935
+    ],
+    [
+     -33.604363,
+     151.319496
+    ],
+    [
+     -33.604089,
+     151.319149
+    ],
+    [
+     -33.603421,
+     151.318029
+    ],
+    [
+     -33.603106,
+     151.317425
+    ],
+    [
+     -33.602685,
+     151.31672
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Snapperman Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.598117,
+   151.318881
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.600741,
+     151.316531
+    ],
+    [
+     -33.600346,
+     151.316806
+    ],
+    [
+     -33.59968,
+     151.317322
+    ],
+    [
+     -33.599301,
+     151.317664
+    ],
+    [
+     -33.599002,
+     151.318061
+    ],
+    [
+     -33.598718,
+     151.318339
+    ],
+    [
+     -33.598254,
+     151.318745
+    ],
+    [
+     -33.597783,
+     151.319001
+    ],
+    [
+     -33.596235,
+     151.319727
+    ],
+    [
+     -33.595267,
+     151.319746
+    ],
+    [
+     -33.595449,
+     151.319945
+    ],
+    [
+     -33.595862,
+     151.319869
+    ],
+    [
+     -33.596271,
+     151.319855
+    ],
+    [
+     -33.597214,
+     151.319453
+    ],
+    [
+     -33.597979,
+     151.319035
+    ],
+    [
+     -33.598621,
+     151.318601
+    ],
+    [
+     -33.59912,
+     151.318118
+    ],
+    [
+     -33.599382,
+     151.317761
+    ],
+    [
+     -33.599468,
+     151.317672
+    ],
+    [
+     -33.600388,
+     151.316894
+    ],
+    [
+     -33.600741,
+     151.316531
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Currawong Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.595981,
+   151.299707
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.59718,
+     151.298854
+    ],
+    [
+     -33.596369,
+     151.299299
+    ],
+    [
+     -33.595273,
+     151.300035
+    ],
+    [
+     -33.594855,
+     151.299985
+    ],
+    [
+     -33.594702,
+     151.299913
+    ],
+    [
+     -33.594698,
+     151.300023
+    ],
+    [
+     -33.594747,
+     151.300271
+    ],
+    [
+     -33.59452,
+     151.300587
+    ],
+    [
+     -33.595228,
+     151.3003
+    ],
+    [
+     -33.595726,
+     151.300019
+    ],
+    [
+     -33.596069,
+     151.299787
+    ],
+    [
+     -33.597314,
+     151.299077
+    ],
+    [
+     -33.59737,
+     151.298867
+    ],
+    [
+     -33.59718,
+     151.298854
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Pittwater Sydney"
+ },
+ {
+  "n": "Flat Rock Beach",
+  "k": "U",
+  "s": "NB2",
+  "url": "https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog",
+  "d": "No beach permission confirmed. Check local restrictions before taking a dog onto sand.",
+  "p": [
+   -33.782815,
+   151.225164
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.782563,
+     151.225191
+    ],
+    [
+     -33.782514,
+     151.225564
+    ],
+    [
+     -33.782529,
+     151.225867
+    ],
+    [
+     -33.782592,
+     151.225977
+    ],
+    [
+     -33.782619,
+     151.225658
+    ],
+    [
+     -33.782781,
+     151.225345
+    ],
+    [
+     -33.782894,
+     151.225206
+    ],
+    [
+     -33.783055,
+     151.225158
+    ],
+    [
+     -33.783042,
+     151.225094
+    ],
+    [
+     -33.782953,
+     151.224955
+    ],
+    [
+     -33.782906,
+     151.224936
+    ],
+    [
+     -33.78272,
+     151.225101
+    ],
+    [
+     -33.782625,
+     151.225143
+    ],
+    [
+     -33.782563,
+     151.225191
+    ]
+   ]
+  ],
+  "method": "Indicative footprint",
+  "region": "Northern Beaches",
+  "sydney": true,
+  "a": "Manly Middle Harbour Sydney"
  }
 ]

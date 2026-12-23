@@ -64,12 +64,40 @@ for(const [n,t,k] of [
  ['Werri Beach','2026-12-19T17:00:00+11:00','U']
 ])assert.equal(now(n,t),k,n+' '+t)
 console.log('North extension:',north.length,'records and 12 additional schedule cases')
-assert.equal(north.length,178)
-assert.equal(north.filter(z=>z.k==='U').length,59)
-assert.equal(new Set(north.map(z=>z.region)).size,14)
+assert.equal(north.length,257)
+assert.equal(north.filter(z=>z.k==='U').length,72)
+assert.equal(new Set(north.map(z=>z.region)).size,15)
 assert.equal(north.filter(z=>z.group==='north-birubi').map(z=>z.k).join(''),'RUBUY')
 assert.equal(north.find(z=>z.n.includes('First to Second Creek')).k,'U')
 assert(north.filter(z=>z.k==='Y').every(z=>z.rule))
 assert(roads.length>=14078)
 const outline=vm.runInNewContext(fs.readFileSync('dist/water.js','utf8')+';northernLand')
 assert(outline.some(([lat,lon])=>Math.abs(lat+32.784)<0.002&&Math.abs(lon-152.075)<0.003))
+const sydney=zones.filter(z=>z.sydney),botany=zones.filter(z=>z.botany)
+assert.equal(sydney.length,146)
+assert.equal(botany.length,25)
+assert(botany.every(z=>z.sydney&&z.a.includes('Botany Bay')&&z.p[0]<-33.94&&z.p[0]>-34.02&&z.p[1]>151.13&&z.p[1]<151.25))
+assert.deepEqual(botany.filter(z=>z.k==='G').map(z=>z.n),['Kyeemagh Dog Beach · Gates 60–61','Silver Beach · groynes 3–4'])
+assert.equal(botany.filter(z=>z.k==='U').length,2)
+assert.equal(botany.filter(z=>z.k==='B').length,2)
+assert.equal(botany.filter(z=>z.k==='R').length,19)
+assert(botany.find(z=>z.n.startsWith('Kyeemagh Dog')).p[1]<151.17)
+assert(botany.find(z=>z.n.startsWith('Yarra')).p[0]>-33.98)
+assert.equal(sydney.find(z=>z.n.startsWith('Tingira')).p[0]<-33.87,true)
+for(const [n,t,k] of [
+ ['Sirius Cove','2026-12-23T12:00:00+11:00','G'],
+ ['Sirius Cove','2026-12-25T12:00:00+11:00','R'],
+ ['Sirius Cove','2027-04-26T12:00:00+10:00','R'],
+ ['McCarrs','2027-01-26T10:00:00+11:00','B'],
+ ['McCarrs','2027-01-27T10:00:00+11:00','G'],
+ ['Horderns','2026-12-23T09:00:00+11:00','B'],
+ ['Horderns','2026-12-25T07:30:00+11:00','R'],
+ ['Dumaresq','2026-12-23T15:30:00+11:00','G'],
+ ['Dumaresq','2026-12-23T10:30:00+11:00','B'],
+ ['Clifton Gardens · east','2026-12-23T16:30:00+11:00','R'],
+ ['McCarrs','2028-12-25T10:00:00+11:00','U']
+])assert.equal(now(n,t),k,n+' '+t)
+const app=fs.readFileSync('dist/app.js','utf8')
+const inRegion=vm.runInNewContext(app.slice(app.indexOf('function inRegion'),app.indexOf('function overview'))+';(r,z)=>{region=r;return inRegion(z)}')
+for(const [r,total] of [[0,503],[1,246],[4,146],[5,25]])assert.equal(zones.filter(z=>inRegion(r,z)).length,total)
+console.log('Sydney and Botany Bay: region filters, access classes and 11 additional time cases passed')

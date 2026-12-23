@@ -1,6 +1,6 @@
 # Coastal extension to Anna Bay
 
-23 December 2026 • 178 records • 59 unverified, 2 lead, 16 off-leash, 20 timed, 81 no dogs
+23 December 2026 • 257 records • 72 unverified, 5 lead, 25 off-leash, 27 timed, 128 no dogs
 
 This pilot covers selected sites. One beach may contain several records. Regions are navigation groups and include neighbouring park land. Lines and filled areas are approximate OSM features, clipped by hand using local landmarks. They are not surveyed boundaries. Patrol buffers and closures are not mapped live. Check posted signs before entering.
 
@@ -99,17 +99,17 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 | Cronulla Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla) |
 | Blackwoods Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla) |
 | North Cronulla Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla) |
-| Elouera Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla) |
+| Elouera Beach | No dogs | No dogs on sand. Leashed dogs can use the walkway and grass behind the dunes. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/httpssutherland-shire-council.matrix.squiz.cloudplay-and-explorethe-outdoorsall-parks-reservesElouera20Beach2C20Cronulla) |
 | Boat Harbour Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/cronulla) |
 | Wanda Beach | No dogs | No dogs south of Wanda Track 5. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/greenhills-beach-dog-off-leash-area%2C-cronulla) |
 | Greenhills Beach | Timed | Gates 5 to 1 only. Off-leash before 10 am and from 4 pm daylight saving or 3 pm standard time. No dogs otherwise or in dunes. Leash on entry. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/greenhills-beach-dog-off-leash-area%2C-cronulla) |
-| Silver Beach | Unverified | Off-leash only between the third and fourth western rock groynes near Bonna Point. Dogs prohibited everywhere else. Groyne positions unconfirmed. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach) |
-
-## Bayside
-
-| Section | Status | Guidance | Reference |
-|---|---|---|---|
-| Kyeemagh Beach | Unverified | Kyeemagh has a designated off-leash area. Check the signed limits north of the baths. This outline does not establish permission. | [Agency](https://www.bayside.nsw.gov.au/recreation/places/beaches) |
+| Silver Beach · west of boat ramp | No dogs | No dogs on Silver Beach outside the signed exercise section. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach) |
+| Silver Beach · groynes 3–4 | Off-leash | Off-leash all day between the third and fourth western rock groynes only. Facing the bay, look to the right of Bonna Point boat ramp. Leash on approach. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/the-outdoors/dog-parks/silver-beach-dog-off-leash-area%2C-kurnell) |
+| Silver Beach · east of dog area | No dogs | No dogs on the beach beyond groyne 4. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach) |
+| Silver Beach · Kurnell east | No dogs | Dogs prohibited on this stretch including the swimming area. | [Agency](https://www.sutherlandshire.nsw.gov.au/play-and-explore/beaches-and-waterways/beaches/beach-locations/silver-beach) |
+| Towra Spit Beach | No dogs | No pets in Towra Point Nature Reserve. Keep out of protected shorebird habitat. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/towra-point-nature-reserve) |
+| Kurnell · Kamay foreshore | No dogs | No dogs in Kamay Botany Bay National Park. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
+| Kurnell · landing place shore | No dogs | No dogs in Kamay Botany Bay National Park. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
 
 ## Randwick
 
@@ -122,7 +122,12 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 | South Maroubra Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) |
 | Gordons Bay Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) |
 | Little Bay Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) |
-| Yarra Bay Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) |
+| Yarra Bay Beach | No dogs | Pet dogs prohibited on this beach. Check entry signs. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) · [Additional source](https://www.randwick.nsw.gov.au/facilities-and-recreation/beaches-and-coast/beaches/yarra-bay-beach) |
+| Frenchmans Bay Beach | No dogs | Pet dogs prohibited. Check national park entry signs and beach notices. | [Agency](https://www.randwick.nsw.gov.au/services/animals-and-pets/dogs-and-cats) |
+| Congwong Beach | No dogs | Pet dogs prohibited. Check national park entry signs and beach notices. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
+| Little Congwong Beach | No dogs | Pet dogs prohibited. Check national park entry signs and beach notices. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
+| Browns Rock foreshore | No dogs | Pet dogs prohibited. Check national park entry signs and beach notices. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
+| Cruwee Cove | No dogs | No pets inside Kamay Botany Bay National Park. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kamay-botany-bay-national-park/visitor-info) |
 
 ## Waverley
 
@@ -139,13 +144,22 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 | Camp Cove Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
 | Double Bay Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
 | Bellamy Beach | Off-leash | Off-leash only within the signed area. Leash on approaches. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
-| Tingira Beach | Lead | Keep dogs on lead on the beach adjoining Tingira Memorial Park. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
 | Watsons Bay · Robertson Park | Timed | Only between the yacht club and ferry wharf. Off-leash 3:30 pm to 10:30 am except during organised public events. Check signs at other times. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
-| Rose Bay Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
-| Lady Martins Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Lady Martins Beach | Lead | Keep dogs on lead at all times. | [Agency](https://www.woollahra.nsw.gov.au/Recreation/List-of-Parks-Reserves-and-Playgrounds/Lady-Martins-Beach) |
 | Queens Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
-| Kutti Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
-| Gibson's Beach | Unverified | Access and boundaries need confirmation. Check signs before taking a dog onto the sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Kutti Beach | No dogs | No dogs on the beach, even on lead. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Gibson's Beach | No dogs | Dogs prohibited in the reserve and on the sand. On lead on the footpath only. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Tingira Memorial Park · adjacent beach | Lead | Keep dogs on lead in the park and on the adjoining sand. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Rose Bay Beach · west of Percival Park | Unverified | Do not assume the off-leash zone continues west of Percival Park. Check signs. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Rose Bay Foreshore · Percival to Dumaresq | Off-leash | Off-leash on the signed foreshore between the parks at all times. Dumaresq Reserve has different hours. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Dumaresq Reserve · Rose Bay | Timed | Reserve only. Off-leash from 3:30 pm to 10:30 am. On lead at other times. | [Agency](https://www.woollahra.nsw.gov.au/Recreation/List-of-Parks-Reserves-and-Playgrounds/Dumaresq-Reserve) |
+| Parsley Bay Beach | No dogs | No dogs on the beach or in the lower reserve. Upper reserve rules differ. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Seven Shillings Beach | Unverified | Beach access not confirmed. Check the land manager and signs before entry. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Tingara Beach | Unverified | Beach access not confirmed. Check the land manager and signs before entry. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Hermit Beach | Unverified | Beach access not confirmed. Check the land manager and signs before entry. | [Agency](https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog) |
+| Milk Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Shark Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Lady Bay Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
 
 ## Mosman
 
@@ -153,6 +167,14 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 |---|---|---|---|
 | Balmoral Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
 | Chinamans Beach | No dogs | No pet dogs on this beach. Check signs at the entrance. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Sirius Cove · beach | Timed | Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Spit East Reserve · beach | Timed | Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Spit West Reserve · beach | Timed | Off-leash on the signed beach and in water weekdays. Weekends and public holidays only before 9 am or after 4 pm. Keep out at other times. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Clifton Gardens · east of jetty | Timed | Off-leash on sand and in water east of jetty only on weekdays before 9 am or after 4 pm in winter, after 6 pm in summer. Check seasonal signs. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Clifton Gardens · west of jetty | No dogs | No dogs on the beach west of the jetty or inside swimming enclosures. | [Agency](https://mosman.nsw.gov.au/residents/Pets/where-to-walk-your-dog) |
+| Obelisk Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Cobblers Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Whiting Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
 
 ## Northern Beaches
 
@@ -181,6 +203,44 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 | Mona Vale Beach · cliff buffer | No dogs | Outside the trial area. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial) |
 | Mona Vale Beach · south trial | Timed | 14 Oct 2025 to 13 Oct 2027. Signed 300 m stretch starting 45 m from the escarpment. Leash on access paths. Off-leash 5:30–10 am and 5–9 pm daylight saving, 6–10 am and 4–7 pm standard time. No dogs otherwise. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial) |
 | Mona Vale Beach · north | No dogs | No dogs outside the trial. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/parks-and-trails/dogs-and-dog-leash-areas/mona-vale-beach-south-dog-off-leash-area-trial) |
+| Sandy Bay · Clontarf | Off-leash | Only within the signed area above mean high water. The line of the tide is not the legal boundary. Do not assume water access. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/sandy-bay-dog-area) |
+| Clontarf Beach · tidal pool side | No dogs | No dogs on Clontarf Beach or in the tidal pool. The reserve has separate rules. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/clontarf) |
+| Rowland Reserve · Bayview | Off-leash | Off-leash all day in the marked reserve. Check signs before entering the water or approaching boat ramps. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/rowland-reserve-dog-park) |
+| McCarrs Creek Reserve | Timed | West of the main access road only. Weekdays off-leash, weekends and public holidays on lead. Check signs before water access. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mccarrs-creek-reserve) |
+| Manly Lagoon · Lagoon Park | Off-leash | Off-leash all day within the marked area. Water entry permitted in the signed zone. Check water quality notices. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/manly-lagoon-park) |
+| Hinkler Park · North Manly | Off-leash | Off-leash all day within the marked area. Signed park area only. Check water entry signs. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/hinkler-dog-park) |
+| Curl Curl Lagoon · south bank | Off-leash | Off-leash all day within the marked area. Access to part of the south bank only. No dogs on the ocean beach. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/flora-and-ritchie-roberts-reserve) |
+| Progress Park · Mullet Creek | Off-leash | Off-leash all day within the marked area. Dogs may enter Mullet Creek. Observe signs near the water. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/progress-park) |
+| Great Mackerel Beach · north of wharf | Timed | Off-leash from sunrise to 9:30 am and 5 pm to sunset. Otherwise only direct leashed transit between boats and grass. Stay outside the national park. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mackerel-beach-dog-area) |
+| Great Mackerel Beach · south of wharf | No dogs | Dogs prohibited south of the wharf. | [Agency](https://www.northernbeaches.nsw.gov.au/things-to-do/recreation-area/mackerel-beach-dog-area) |
+| Washaway Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Collins Flat Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Reef Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Castle Rock Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/sydney-harbour-national-park/visitor-info) |
+| Resolute Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Hungry Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| West Head Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Flannel Flower Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Flint and Steel Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| White Horse Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Refuge Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Hallets Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Eleanor Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Gunyah Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Little Shark Rock Point Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Fishermans Beach | No dogs | No pets within national park boundaries. Check signs at the track and shoreline. | [Agency](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kuringgai-chase-national-park/visitor-info) |
+| Quarantine Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Little Manly Cove | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Forty Baskets Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Dirty Haul Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Clareville Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Paradise Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Biba Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Portugese Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Sandy Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Snapperman Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Currawong Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
+| Flat Rock Beach | Unverified | No beach permission confirmed. Check local restrictions before taking a dog onto sand. | [Agency](https://www.northernbeaches.nsw.gov.au/council/news/best-leash-areas-your-dog) |
 
 ## Central Coast
 
@@ -254,4 +314,28 @@ Times use Australia/Sydney. Check sunrise, holidays and special events manually.
 | Worimi · boundary check | Unverified | Check the 3 km marker before proceeding. No dogs beyond the signed limit. | [Agency](https://worimiconservationlands.com/top-10-things-to-know/) |
 | Worimi · northern beachfront | Lead | Lead required within the signed 3 km beachfront south of Birubi Headland. Beach only. No dogs beyond the markers. | [Agency](https://worimiconservationlands.com/top-10-things-to-know/) |
 | Anna Bay · park transition | Unverified | Confirm the Council and Worimi boundary before releasing a dog. Avoid dunes and patrol areas. | [Agency](https://worimiconservationlands.com/top-10-things-to-know/) |
-| Birubi Beach · Anna Bay | Timed | Council exercise section only. Stay at least 100 m from patrol areas. May–Sep off-leash all day. Oct–Apr off-leash 5 pm to 9 am and on lead otherwise. Check signs toward Worimi. | [Agency](https://www.portstephens.nsw.gov.au/council/news/2024/birubi-boat-harbour-beach-dogs-off-leash-reminder) · [Seasonal rules](https://www.portstephens.nsw.gov.au/trim/other?RecordNumber=26%2F486071#page=139) |
+| Birubi Beach · Anna Bay | Timed | Council exercise section only. Stay at least 100 m from patrol areas. May–Sep off-leash all day. Oct–Apr off-leash 5 pm to 9 am and on lead otherwise. Check signs toward Worimi. | [Agency](https://www.portstephens.nsw.gov.au/council/news/2024/birubi-boat-harbour-beach-dogs-off-leash-reminder) · [Additional source](https://www.portstephens.nsw.gov.au/trim/other?RecordNumber=26%2F486071#page=139) |
+
+## Bayside
+
+| Section | Status | Guidance | Reference |
+|---|---|---|---|
+| Kyeemagh · north buffer | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) |
+| Kyeemagh Dog Beach · Gates 60–61 | Off-leash | Off-leash 24/7 inside the marked area only. Leash on both access paths. The current Council listing supersedes the hours printed on the older access diagram. Follow posted signs. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) |
+| Kyeemagh · Gate 60 path | Lead | Keep dogs on lead until inside the signed exercise area. This line shows the approach only. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) |
+| Kyeemagh · Gate 61 path | Lead | Keep dogs on lead until inside the signed exercise area. This line shows the approach only. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) |
+| Kyeemagh Beach · south of Gate 60 | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) |
+| Brighton-Le-Sands Beach | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32) |
+| Monterey Beach | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32) |
+| Ramsgate Beach | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32) |
+| Dolls Point Beach | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32) |
+| Sandringham Beach | No dogs | No dogs on the sand or in bathing areas. The exception is the signed dog beach between Gates 60 and 61 at Kyeemagh. | [Agency](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) · [Additional source](https://infoweb.bayside.nsw.gov.au/Open/2026/07/CS_08072026_AGN_5158_AT.PDF#page=32) |
+| Foreshore Beach · Port Botany | Unverified | Check port access, wildlife restrictions and signs. This site is separate from the Kyeemagh dog beach. | [Agency](https://www.portauthoritynsw.com.au/sites/default/files/media/migrated/files/pehep_report_execsummary.pdf#page=31) |
+| Penrhyn Estuary · port frontage | Unverified | Sensitive habitat near port operations. Do not enter without confirmed permission. | [Agency](https://www.portauthoritynsw.com.au/sites/default/files/media/migrated/files/pehep_report_execsummary.pdf#page=31) |
+
+## North Sydney
+
+| Section | Status | Guidance | Reference |
+|---|---|---|---|
+| Hayes Street Beach | Unverified | Beach access not confirmed. Check the land manager and signs before entry. | [Agency](https://www.northsydney.nsw.gov.au/dogs-public-places-2/dogs-public-places-1) |
+| Secret Cove | Unverified | Beach access not confirmed. Check the land manager and signs before entry. | [Agency](https://www.northsydney.nsw.gov.au/dogs-public-places-2/dogs-public-places-1) |

@@ -4,7 +4,7 @@ English iPhone and browser demo. South Coast snapshot reviewed 19 December 2026.
 
 ## Explore
 
-Open `dist/index.html` or run `python3 -m http.server 8080 --directory dist`. Append `#anna`, `#anna-road`, `#anna-offline`, `#southcoast`, `#callala`, `#narrawallee`, `#narrawallee-road`, `#narrawallee-offline`, `#eurobodalla` or `#shoalhaven` for a demo. Tap a section to inspect its rule and nearby sections. Zoom in to see street and beach names. Saved items use local storage.
+Open `dist/index.html` or run `python3 -m http.server 8080 --directory dist`. Append `#botany`, `#botany-offline`, `#silver-road`, `#kyeemagh`, `#sydney`, `#anna`, `#anna-road`, `#anna-offline`, `#southcoast`, `#callala`, `#narrawallee`, `#narrawallee-road`, `#narrawallee-offline`, `#eurobodalla` or `#shoalhaven` for a demo. Tap a section to inspect its rule and nearby sections. Zoom in to see street and beach names. Saved items use local storage.
 
 Satellite and Road request individual NSW map tiles when online. Local vectors remain under the tiles. Offline switches off the tile layer and uses bundled geography, road names, rules and Sydney time calculations. No API key or application server is needed. Online maps disclose the requested map area to the tile provider. GPS needs permission and reception. Guidance links need a connection. No live closure feed.
 
@@ -12,7 +12,13 @@ Open CoastPaws.xcodeproj in Xcode, choose CoastPaws and an iPhone simulator, the
 
 ## Coverage
 
-The combined pilot has 424 records including 416 mapped sections and 14,078 road segments. Use the region selector or the Anna Bay shortcut. [Northern checklist](North.md) covers 178 records across 14 regional groups, including 59 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline without detailed inland water or island coverage. Roads are a coastal subset.
+The combined pilot has 503 records including 495 mapped sections and 20,612 road segments. Use the region selector or the Sydney and Botany Bay shortcuts. [Northern checklist](North.md) covers 257 records across 15 regional groups, including 72 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
+
+## Sydney and Botany Bay
+
+Sydney groups 146 records, 25 unverified. Botany Bay is a subset of 25 including 2 unverified port sites. No double counting. Primary beach access is shown separately from lead-only approaches. See [Sydney and Botany Bay checklist](Sydney.md). Names and regional groups support discovery rather than statutory jurisdiction. Zoom in to view adjacent restrictions. Overview symbols can cover short neighbouring sections.
+
+Rebuild the checklists with `python3 scripts/north.py`. The app uses statewide [NSW public holidays](https://www.nsw.gov.au/about-nsw/public-holidays) through 2027 excluding the bank-only holiday. Recheck annual dates, schedule exceptions, trial decisions and closures before publication. Unresolved times return an unknown status.
 
 ## South Coast
 
@@ -35,13 +41,13 @@ python3 scripts/pack.py CoastPaws.html
 node scripts/test.cjs
 ```
 
-The last four commands work without PyMuPDF. Keep the existing land array in data.js. Edit dist/zones.json and repack. Fields n, a, d and p hold display name, search aliases, rule and representative latitude/longitude. Field g holds a polygon flag and one or more paths. Fields s, page, place, method and group identify sources, PDF index, extra evidence, drawing method and nearby sections. Southern source URLs are in dist/app.js. Northern records include url, region and optional rule and more fields. Tests verify coordinate ranges, counts, selected splits, street coverage, data consistency and nine schedule cases. They cannot establish on-site conditions.
+The last four commands work without PyMuPDF. Keep the existing land array in data.js. Edit dist/zones.json and repack. Fields n, a, d and p hold display name, search aliases, rule and representative latitude/longitude. Field g holds a polygon flag and one or more paths. Fields s, page, place, method and group identify sources, PDF index, extra evidence, drawing method and nearby sections. Southern source URLs are in dist/app.js. Northern records include url, region and optional rule and more fields. Tests verify coordinate ranges, counts, selected splits, street coverage, data consistency and 32 schedule cases. They cannot establish on-site conditions.
 
 ## Sources and attribution
 
 - [Eurobodalla Council](https://www.esc.nsw.gov.au/residents/pets/dog-friendly-beaches-and-areas) and its [KML](https://www.google.com/maps/d/kml?mid=1lOmOYcDPhekX_YHtqbkn6WdGjPWHyEzi&forcekml=1) supply 81 lines and 19 polygons.
 - [Shoalhaven policy §§3.5–3.7](https://doc.shoalhaven.nsw.gov.au/displaydoc.aspx?record=POL23/69#page=5), [November schedule](https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/8901006/preview_latest_final_version_pdf), [guide](https://doc.shoalhaven.nsw.gov.au/Displaydoc.aspx?Record=D23/449915), [Narrawallee Figure 2](https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/10520151/preview_latest_final_version_pdf#page=15), [Monument Beach closure](https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Hooded-Dotterel-protection-prompts-dog-restrictions-at-Monument-Beach). Review Monument in March 2027. [100 Beach Challenge](https://www.shoalhaven.com/100-beach-challenge/) provides place references only.
 - [NSW park estate](https://mapprod.environment.nsw.gov.au/arcgis/rest/services/EDP/Estate/MapServer/0), [NSW National Parks](https://www.nationalparks.nsw.gov.au/visit-a-park/parks/jervis-bay-national-park/visitor-info), [Parks Australia](https://parksaustralia.gov.au/news/booderee-national-park-vertebrate-pest-1080-and-canid-pest-ejector-cpe-program/), [Defence](https://www.defence.gov.au/sites/default/files/2022-12/beecroft-brochure.pdf#page=4).
-- Roads, northern coastline in water.js and beach footprints adapted from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik NSW](https://download.geofabrik.de/australia-oceania/australia/new-south-wales/). OSM-derived geography in streets.js, water.js (northernLand only) and zones.json is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Separate council guidance and third-party material retain their own terms.
+- Roads, northern coastline in water.js and beach footprints adapted from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik NSW](https://download.geofabrik.de/australia-oceania/australia/new-south-wales/). OSM-derived geography in streets.js, water.js (northernLand and harbourWater) and zones.json is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Separate council guidance and third-party material retain their own terms.
 - Land adapted from [ABS ASGS 2025](https://geo.abs.gov.au/arcgis/rest/services/ASGS2025/LGA/FeatureServer/0), water and shoreline from [NSW DCS Spatial Services](https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Water_Theme/FeatureServer), selected place names from [GeoNames](https://www.geonames.org/), regional subsets under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Online [NSW Imagery Basemap](https://portal.spatial.nsw.gov.au/client/services?id=c04ce33be7a04a7884f786f5beb20b19) includes © Airbus DS 2025 via DCCEEW. [NSW Base Map](https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Base_Map/MapServer) © Department of Customer Service. No imagery tiles are bundled. See dist/Leaflet-LICENSE.txt for Leaflet 1.9.4.

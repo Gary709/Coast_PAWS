@@ -22,6 +22,24 @@ for region in dict.fromkeys(z['region'] for z in entries):
     for z in entries:
         if z['region']!=region:continue
         ref='[Agency]('+z['url']+')'
-        if z.get('more'):ref+=' · [Seasonal rules]('+z['more']+')'
+        if z.get('more'):ref+=' · [Additional source]('+z['more']+')'
         lines.append('| '+' | '.join([z['n'],status[z['k']],z['d'],ref])+' |')
 (root/'North.md').write_text('\n'.join(lines)+'\n')
+
+sydney = [z for z in entries if z.get('sydney')]
+report = [
+    '# Sydney and Botany Bay',
+    '',
+    '23 December 2026 • Selected sites. A record can represent a beach section, approach or adjoining reserve. The geometry is indicative. No colour, grey or missing information never grants access. Always check signs and temporary exclusions.',
+    '',
+    'The [current Bayside listing](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) gives 24-hour access inside Gates 60–61. The historical map is used only to identify the entry paths. At Silver Beach, count groynes from the western end and check the sign beside Bonna Point boat ramp. Port sites remain unverified. Reserve permissions do not imply permission to enter nearby water.',
+    '',
+    'Beach and path outlines are adapted from [OpenStreetMap](https://www.openstreetmap.org/copyright). Reference positions include GeoNames. Public holiday handling uses the [NSW calendar](https://www.nsw.gov.au/about-nsw/public-holidays) through 2027.',
+]
+for heading, items in [('Botany Bay', [z for z in sydney if z.get('botany')]), ('Other Sydney sites', [z for z in sydney if not z.get('botany')])]:
+    report.extend(['','## '+heading,'',f"{len(items)} records including {sum(z['k']=='U' for z in items)} awaiting confirmation.",'', '| Group | Section | Rule | Details | Source |','|---|---|---|---|---|'])
+    for z in sorted(items,key=lambda v:(v['region'],v['n'])):
+        ref='[Agency]('+z['url']+')'
+        if z.get('more'):ref+=' · [Reference]('+z['more']+')'
+        report.append('| '+' | '.join([z['region'],z['n'],status[z['k']],z['d'],ref])+' |')
+(root/'Sydney.md').write_text('\n'.join(report)+'\n')
