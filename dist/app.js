@@ -138,9 +138,9 @@ function openAnna(){
 function choose(i){filter=['',...Object.keys(labels)][i];browse();$('filters').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
 function switchTo(i){changedOnly=false;region=i;filter='';saved=false;$('q').value='';$('sheet').classList.remove('large');overview();browse()}
 function show(z){
+ revealPanel()
  selected=z
  $('sheet').classList.add('detail')
- $('sheet').classList.remove('large')
  $('hint').innerHTML='<b>'+esc(z.n)+'</b><small>'+(z.s==='E'?'Council geometry':z.g?'Indicative section · check signs':'No verified extent')+'</small>'
  if(z.n.includes('Gates 60'))m.setView([-33.94949,151.16695],17.75)
  else if(z.rule==='birubi')m.setView([-32.7842,152.075],15)
@@ -171,7 +171,54 @@ $('back').onclick=browse
 $('saved').onclick=()=>{saved=!saved;browse()}
 $('q').oninput=()=>{changedOnly=false;browse();if(!$('q').value)overview();else if(visible.length)m.fitBounds(visible.map(v=>v.g?v.g[1]:v.p),{padding:[45,55],maxZoom:14,animate:false})}
 $('q').onfocus=()=>$('sheet').classList.add('large')
-$('expand').onclick=()=>$('sheet').classList.toggle('large')
+const panel=$('sheet'),handle=$('expand'),restore=$('restore')
+function syncMap(){
+ if($('map').clientHeight)m.invalidateSize({animate:false})
+}
+new ResizeObserver(syncMap).observe($('map'))
+function hidePanel(){
+ restore.lastElementChild.textContent=panel.classList.contains('detail')?'Details':'Beaches'
+ panel.hidden=true
+ document.body.classList.add('mapOnly')
+ restore.hidden=false
+ syncMap()
+ restore.focus({preventScroll:true})
+}
+function revealPanel(){
+ restore.hidden=true
+ document.body.classList.remove('mapOnly')
+ panel.hidden=false
+ panel.classList.remove('large')
+ syncMap()
+}
+restore.onclick=()=>{revealPanel();$('hideSheet').focus({preventScroll:true})}
+$('hideSheet').onclick=hidePanel
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!panel.hidden&&!$('viewer').open&&e.target!==$('q'))hidePanel()
+})
+new MutationObserver(()=>handle.setAttribute('aria-label',panel.classList.contains('large')?'Reduce panel height':'Expand panel')).observe(panel,{attributes:true,attributeFilter:['class']})
+let drag=null,skipTap=false
+handle.onclick=e=>{
+ if(!skipTap||e.detail===0)panel.classList.toggle('large')
+ skipTap=false
+}
+panel.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0)return
+ skipTap=false
+ if(e.target!==handle&&!e.target.matches('header .bar,header h1,#list h2'))return
+ drag={y:e.clientY,id:e.pointerId}
+ e.target.setPointerCapture(e.pointerId)
+})
+panel.addEventListener('pointercancel',()=>drag=null)
+panel.addEventListener('pointerup',e=>{
+ if(!drag||drag.id!==e.pointerId)return
+ const distance=e.clientY-drag.y
+ drag=null
+ if(Math.abs(distance)<24)return
+ skipTap=true
+ if(distance>0)hidePanel()
+ else panel.classList.add('large')
+})
 $('plus').onclick=()=>m.zoomIn()
 $('minus').onclick=()=>m.zoomOut()
 $('home').onclick=()=>switchTo(region)
