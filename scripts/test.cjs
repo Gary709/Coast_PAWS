@@ -146,3 +146,23 @@ vm.runInNewContext(noticeScript,denied)
 denied.markRead(kutti)
 assert.equal(denied.unread(kutti),0)
 console.log('Rule history, offline read state, new notice detection and Sydney expiry passed')
+
+// Kyeemagh: Council publishes one locator. Its point must fall inside
+// the estimated beach, and each neighbouring section must meet the ring.
+const km=botany.filter(z=>z.group==='syd-km')
+const [kind,ring]=km.find(z=>z.k==='G').g
+assert.equal(kind,1)
+assert.deepEqual(ring[0],ring.at(-1))
+const inSand=([y,x])=>ring.slice(1).reduce((inside,[b,v],i)=>{
+ const [a,u]=ring[i]
+ return (a>y)!==(b>y)&&x<u+(v-u)*(y-a)/(b-a)?!inside:inside
+},false)
+assert(inSand([-33.9495982,151.1672116]))
+for(const z of km.filter(z=>z.k!=='G')){
+ const pts=z.g[1]
+ const end=z.k==='B'?pts.at(-1):pts[0]
+ assert(ring.some(([y,x])=>end[0]===y&&end[1]===x))
+ assert(!inSand(z.k==='B'?pts[0]:pts[1]))
+}
+assert(km.find(z=>z.n.includes('south of Gate 60')).g[1].every((p,i,a)=>!i||p[1]<a[i-1][1]))
+console.log('Kyeemagh locator, both gate paths and adjoining restrictions passed')

@@ -50125,20 +50125,32 @@
    0,
    [
     [
-     -33.949693,
-     151.167439
+     -33.9498348,
+     151.1676157
     ],
     [
-     -33.949634,
-     151.167798
+     -33.9498259,
+     151.1677337
     ],
     [
-     -33.94977,
-     151.167901
+     -33.9497903,
+     151.1679107
     ],
     [
-     -33.949849,
-     151.16815
+     -33.9497681,
+     151.1680073
+    ],
+    [
+     -33.9498304,
+     151.1681736
+    ],
+    [
+     -33.9498838,
+     151.168415
+    ],
+    [
+     -33.9499372,
+     151.1686671
     ],
     [
      -33.949976,
@@ -50159,29 +50171,65 @@
   "k": "G",
   "s": "km",
   "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
-  "d": "Off-leash 24/7 inside the marked area only. Leash on both access paths. The current Council listing supersedes the hours printed on the older access diagram. Follow posted signs.",
+  "d": "Off-leash 24/7 on the signed sand between Gates 60 and 61 only. Keep dogs on lead on both paths. The green outline estimates the beach area, not a swimming limit. Follow signs at the beach. The older diagram shows superseded hours.",
   "p": [
    -33.949771,
    151.16712
   ],
   "g": [
-   0,
+   1,
    [
     [
-     -33.949868,
-     151.166806
+     -33.9497366,
+     151.1666411
     ],
     [
-     -33.949716,
-     151.167299
+     -33.9496657,
+     151.1668164
     ],
     [
-     -33.949693,
-     151.167439
+     -33.9495634,
+     151.1670202
+    ],
+    [
+     -33.9494555,
+     151.1672137
+    ],
+    [
+     -33.9495233,
+     151.1673528
+    ],
+    [
+     -33.9496123,
+     151.1674708
+    ],
+    [
+     -33.9497147,
+     151.1675566
+    ],
+    [
+     -33.9498348,
+     151.1676157
+    ],
+    [
+     -33.949866,
+     151.1674279
+    ],
+    [
+     -33.9499149,
+     151.1672133
+    ],
+    [
+     -33.9500084,
+     151.166929
+    ],
+    [
+     -33.9497366,
+     151.1666411
     ]
    ]
   ],
-  "method": "Indicative section",
+  "method": "Estimated sand boundary · follow signs",
   "region": "Greater Sydney",
   "sydney": true,
   "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay Bayside Greater Sydney",
@@ -50205,7 +50253,7 @@
   "k": "B",
   "s": "km",
   "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
-  "d": "Keep dogs on lead until inside the signed exercise area. This line shows the approach only.",
+  "d": "Keep dogs on lead through Gate 60 until you reach the signed dog beach. Leash up before leaving the sand.",
   "p": [
    -33.94957,
    151.166344
@@ -50218,12 +50266,36 @@
      151.166047
     ],
     [
-     -33.949737,
-     151.166641
+     -33.9494325,
+     151.166051
+    ],
+    [
+     -33.9494042,
+     151.1662408
+    ],
+    [
+     -33.9494048,
+     151.1663218
+    ],
+    [
+     -33.9494233,
+     151.166363
+    ],
+    [
+     -33.9494832,
+     151.1664433
+    ],
+    [
+     -33.949553,
+     151.1665123
+    ],
+    [
+     -33.9497366,
+     151.1666411
     ]
    ]
   ],
-  "method": "Indicative section",
+  "method": "Mapped access path",
   "region": "Greater Sydney",
   "sydney": true,
   "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay Bayside Greater Sydney",
@@ -50236,7 +50308,7 @@
   "k": "B",
   "s": "km",
   "url": "https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas",
-  "d": "Keep dogs on lead until inside the signed exercise area. This line shows the approach only.",
+  "d": "Keep dogs on lead through Gate 61 until you reach the signed dog beach. Leash up before leaving the sand.",
   "p": [
    -33.94909,
    151.166996
@@ -50249,12 +50321,36 @@
      151.166779
     ],
     [
-     -33.949455,
-     151.167214
+     -33.9487891,
+     151.1670075
+    ],
+    [
+     -33.9489065,
+     151.1670886
+    ],
+    [
+     -33.9490261,
+     151.1670839
+    ],
+    [
+     -33.9490742,
+     151.1670969
+    ],
+    [
+     -33.9491228,
+     151.1671101
+    ],
+    [
+     -33.949233,
+     151.1671637
+    ],
+    [
+     -33.9494555,
+     151.1672137
     ]
    ]
   ],
-  "method": "Indicative section",
+  "method": "Mapped access path",
   "region": "Greater Sydney",
   "sydney": true,
   "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay Bayside Greater Sydney",
@@ -50276,16 +50372,36 @@
    0,
    [
     [
-     -33.949868,
-     151.166806
+     -33.9500084,
+     151.166929
     ],
     [
-     -33.950029,
-     151.166286
+     -33.950044,
+     151.1667305
     ],
     [
-     -33.950399,
-     151.165578
+     -33.9500885,
+     151.1665481
+    ],
+    [
+     -33.9501107,
+     151.1663872
+    ],
+    [
+     -33.9501285,
+     151.1662477
+    ],
+    [
+     -33.950211,
+     151.16605
+    ],
+    [
+     -33.95036,
+     151.16578
+    ],
+    [
+     -33.95053,
+     151.16546
     ],
     [
      -33.951279,
