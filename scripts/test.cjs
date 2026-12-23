@@ -115,3 +115,34 @@ assert.equal(menu.filter(x=>x==='Greater Sydney').length,1)
 assert(!menu.some(x=>['Botany Bay','Sydney','Mosman','Randwick','Sutherland','Woollahra','Northern Beaches','Bayside','North Sydney','Waverley'].includes(x)))
 assert.deepEqual(sydney.filter(z=>[z.n,z.a,z.d].join(' ').toLowerCase().includes('botany bay')),botany)
 console.log('Greater Sydney menu, Botany Bay search and all 25 review records passed')
+
+const notices=zones.flatMap(z=>z.changes||[])
+assert.equal(notices.length,7)
+assert.equal(new Set(notices.map(c=>c.id)).size,notices.length)
+for(const c of notices){
+ assert(c.date&&c.before&&c.after&&c.before!==c.after)
+ for(const url of [c.source,c.archive].filter(Boolean))assert.equal(new URL(url).protocol,'https:')
+}
+const kutti=zones.find(z=>z.n==='Kutti Beach')
+const noticeScript=fs.readFileSync('dist/changes.js','utf8')
+const storage=new Map()
+function restart(){
+ const context={esc:t=>t,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)}}
+ vm.runInNewContext(noticeScript,context)
+ return context
+}
+const launched=restart()
+assert.equal(launched.unread(kutti),1)
+assert.match(launched.changeHistory(kutti),/Late November 2025.*allowed on lead.*No dogs at any time/)
+launched.markRead(kutti)
+assert.equal(restart().unread(kutti),0)
+assert.equal(restart().unread({changes:[...kutti.changes,{id:'later'}]}),1)
+assert.match(restart().changeHistory(kutti),/Late November 2025/)
+const trial=zones.find(z=>z.rule==='mona')
+assert.match(launched.changeHistory(trial,new Date('2027-10-13T12:59:00Z')),/>Now</)
+assert.match(launched.changeHistory(trial,new Date('2027-10-13T13:00:00Z')),/Review date passed/)
+const denied={esc:t=>t}
+vm.runInNewContext(noticeScript,denied)
+denied.markRead(kutti)
+assert.equal(denied.unread(kutti),0)
+console.log('Rule history, offline read state, new notice detection and Sydney expiry passed')

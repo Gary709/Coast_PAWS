@@ -15,7 +15,17 @@
 #map{max-height:100%}.leaflet-container a{color:#00685e}
 @media(max-width:740px) and (orientation:portrait){#bases{bottom:calc(5.27% + 27px)}#credit{bottom:5.27%}#notice{bottom:calc(5.27% + 76px)}}
 @media(prefers-color-scheme:dark){#map{filter:none}}
-.jump{text-align:left;color:var(--accent);padding:0}.warning{margin-top:8px;color:var(--sub);font-size:14px}.hint{max-width:min(64vw,330px)}.label{font-size:13px}#credit{color:#19313b}nav select{min-width:0;width:100%;flex:1;font:inherit;font-weight:600;color:inherit;background:var(--paper);border:none;border-radius:9px;padding:0 8px;height:40px}</style>
+.jump{text-align:left;color:var(--accent);padding:0}.warning{margin-top:8px;color:var(--sub);font-size:14px}.hint{max-width:min(64vw,330px)}.label{font-size:13px}#credit{color:#19313b}nav select{min-width:0;width:100%;flex:1;font:inherit;font-weight:600;color:inherit;background:var(--paper);border:none;border-radius:9px;padding:0 8px;height:40px}
+.history{background:var(--bg);padding:13px 14px 4px;border-radius:16px;line-height:1.34;margin:9px 0}
+.history .changeTitle,.badge{font-size:12px;letter-spacing:.5px;color:var(--accent);font-weight:750;text-transform:uppercase}
+.comparison{display:grid;grid-template-columns:54px 1fr;gap:8px 6px;font-size:15px;margin:10px 0}
+.comparison span{font-size:13px;color:var(--sub);font-weight:650;padding-top:2px}
+.history a{display:inline-block;padding:12px 12px 13px 0;font-size:14px;font-weight:600}
+.badge{display:block;margin-top:3px}
+#changes{display:flex;align-items:center;justify-content:space-between;width:100%;background:var(--bg);border-radius:12px;padding:0 12px;font-size:14px;color:var(--accent);margin-top:6px}
+#changes[aria-pressed=true]{background:var(--accent);color:var(--paper)}
+#changes span{font-size:13px}
+</style>
 <div id=map><div id=bases role=group aria-label="Map style"><button>Satellite</button><button>Road</button><button>Offline</button></div><div id=notice></div><div id=credit></div></div><div class=hint id=hint></div>
 <div class=tools><button id=loc aria-label="My position">◎</button><button id=home aria-label="Show region">⌂</button><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button></div>
 <aside id=sheet><button id=expand aria-label="Change panel height"></button><header>
@@ -23,4 +33,4 @@
 <nav id=regions></nav><div id=searchbar><input type=search placeholder="Search beaches or towns" aria-label="Search beaches or towns" id=q><div class=chips id=filters></div></div></header>
 <main id=list></main></aside>
 <dialog id=viewer><div class=bar><button id=closeMap>Done</button><strong>Council map</strong><button id=zoomMap>Zoom</button></div><img id=photo alt="Shoalhaven dog access map"></dialog>
-<script src=l.js></script><script src=data.js></script><script src=water.js></script><script src=rules.js></script><script src=streets.js></script><script src=layers.js></script><script src=app.js></script></html>
+<script src=l.js></script><script src=data.js></script><script src=water.js></script><script src=rules.js></script><script src=streets.js></script><script src=layers.js></script><script src=changes.js></script><script src=app.js></script></html>

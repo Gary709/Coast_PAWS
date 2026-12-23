@@ -10212,7 +10212,18 @@
   ],
   "a": "Monument Beach Bendalong",
   "group": "130",
-  "method": "Indicative managed shoreline"
+  "method": "Indicative managed shoreline",
+  "changes": [
+   {
+    "id": "monument-202609",
+    "date": "Announced 11 September 2026",
+    "before": "No seasonal nesting closure on this stretch.",
+    "after": "Southern section closed to dogs until March 2027 to protect nesting shorebirds.",
+    "source": "https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Hooded-Dotterel-protection-prompts-dog-restrictions-at-Monument-Beach",
+    "note": "The notice does not specify an exact start day. National park restrictions remain separate.",
+    "until": 20270228
+   }
+  ]
  },
  {
   "n": "Flat Rock Beach",
@@ -39828,7 +39839,16 @@
   "method": "Approximate beach footprint",
   "a": "Sydney Woollahra Greater Sydney",
   "rule": "event",
-  "sydney": true
+  "sydney": true,
+  "changes": [
+   {
+    "id": "robertson-20260512",
+    "date": "12 May 2026",
+    "before": "No designated off-leash hours.",
+    "after": "Off-leash 3:30 pm–10:30 am between the yacht club and ferry wharf, except during organised public events. On lead otherwise.",
+    "source": "https://yoursay.woollahra.nsw.gov.au/dogs"
+   }
+  ]
  },
  {
   "n": "Lady Martins Beach",
@@ -40080,10 +40100,20 @@
   "s": "Woollahra",
   "d": "No dogs on the beach, even on lead.",
   "region": "Greater Sydney",
-  "url": "https://www.woollahra.nsw.gov.au/Services/Animals-and-Pets/Walking-Your-Dog",
+  "url": "https://www.woollahra.nsw.gov.au/Recreation/List-of-Parks-Reserves-and-Playgrounds/Kutti-Beach",
   "method": "Approximate beach footprint",
   "a": "Vaucluse Sydney Woollahra Greater Sydney",
-  "sydney": true
+  "sydney": true,
+  "changes": [
+   {
+    "id": "kutti-202511",
+    "date": "Late November 2025",
+    "before": "Dogs allowed on lead.",
+    "after": "No dogs at any time, even on lead.",
+    "source": "https://yoursay.woollahra.nsw.gov.au/dogs",
+    "note": "Approved 27 October 2025. Council gives no exact start day."
+   }
+  ]
  },
  {
   "n": "Gibson's Beach",
@@ -43655,7 +43685,18 @@
   "a": "Sydney Northern Beaches Greater Sydney",
   "group": "north-21",
   "rule": "mona",
-  "sydney": true
+  "sydney": true,
+  "changes": [
+   {
+    "id": "monavale-20261014",
+    "date": "14 October 2026",
+    "before": "Off-leash trial due to end 13 October 2026.",
+    "after": "Trial extended through 13 October 2027. Same signed zone and hours.",
+    "source": "https://www.northernbeaches.nsw.gov.au/council/news/media-releases/mona-vale-beach-south-dog-leash-trial-extended-to-october-2027",
+    "note": "Extension announced 23 September 2026.",
+    "until": 20271013
+   }
+  ]
  },
  {
   "n": "Mona Vale Beach · north",
@@ -50146,7 +50187,18 @@
   "a": "Lady Robinsons Beach Lady Robinson’s Beach The Grand Parade Cook Park Sydney Botany Bay Kamay Bayside Greater Sydney",
   "botany": true,
   "group": "syd-km",
-  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+  "more": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2",
+  "changes": [
+   {
+    "id": "kyeemagh-20210813",
+    "date": "13 August 2021",
+    "before": "Off-leash 4 pm–10 am.",
+    "after": "Off-leash 24 hours between Gates 60 and 61. On lead on the paths.",
+    "source": "https://www.bayside.nsw.gov.au/sites/default/files/2021-08/COVID-19%20News%20August%2021.pdf#page=15",
+    "note": "Start of the temporary expansion. The current listing confirms 24-hour access.",
+    "archive": "https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2"
+   }
+  ]
  },
  {
   "n": "Kyeemagh · Gate 60 path",
@@ -52757,7 +52809,16 @@
   "region": "Greater Sydney",
   "sydney": true,
   "a": "Rose Bay Sydney Woollahra Greater Sydney",
-  "group": "syd-rose"
+  "group": "syd-rose",
+  "changes": [
+   {
+    "id": "tingira-20260512",
+    "date": "12 May 2026",
+    "before": "No dogs in the park or on adjacent sand.",
+    "after": "Dogs allowed on lead at all times.",
+    "source": "https://yoursay.woollahra.nsw.gov.au/dogs"
+   }
+  ]
  },
  {
   "n": "Rose Bay Beach · west of Percival Park",
@@ -52892,7 +52953,17 @@
   "sydney": true,
   "a": "Rose Bay Beach Sydney Woollahra Greater Sydney",
   "group": "syd-rose",
-  "rule": "rose"
+  "rule": "rose",
+  "changes": [
+   {
+    "id": "dumaresq-20260512",
+    "date": "12 May 2026",
+    "before": "Off-leash 4:30 pm–8:30 am.",
+    "after": "Off-leash 3:30 pm–10:30 am. On lead at other times.",
+    "source": "https://yoursay.woollahra.nsw.gov.au/dogs",
+    "archive": "https://www.sydney.com/articles/best-dog-beaches-in-sydney"
+   }
+  ]
  },
  {
   "n": "Parsley Bay Beach",

@@ -10,6 +10,12 @@ Satellite and Road request individual NSW map tiles when online. Local vectors r
 
 Open CoastPaws.xcodeproj in Xcode, choose CoastPaws and an iPhone simulator, then Run. For a physical device choose a signing team and a unique bundle ID. SwiftUI hosts the local atlas in WKWebView. Simulator arguments accept the above view names without the hash.
 
+## Rule changes
+
+Use Rule changes in the beach list to filter the current area and saved sites. Open a section to read its dated comparison, then follow the linked notice for details. Try `#kutti-offline` or `#changes`. Seven locations have history in this edition. The rest have no recorded changes in this dataset. This is an offline inbox, with no background fetching or push notifications. Changes arrive in a new app or data build.
+
+In dist/zones.json, prepend a changes entry for each verified update. Supply a unique stable id, date including precision or announcement qualifier, before, after, source URL and optional archive, note and until (last valid Sydney day as YYYYMMDD). Update the current rule and schedule separately. Read IDs are local to the device and fall back to memory when storage is unavailable. The historical notice remains readable when marked read.
+
 ## Coverage
 
 The combined pilot has 503 records including 495 mapped sections and 20,612 road segments. Choose Greater Sydney in the region selector. Search for Botany Bay to narrow the map to the bay. [Northern checklist](North.md) covers 257 records across 8 regional groups, including 50 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
