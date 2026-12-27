@@ -87,8 +87,12 @@ nav select{height:44px}
  #expand{display:none}
  #sheet:not(.detail) header{padding-top:4px}
 }
+#positionStatus{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:810;max-width:calc(100vw - 130px);background:var(--paper);color:var(--accent);font-weight:600;font-size:14px;border-radius:16px;padding:10px 14px;box-shadow:0 2px 12px #10294133;pointer-events:none}
+body:has(#positionStatus:not([hidden])) .hint{visibility:hidden}
+#loc[aria-busy=true]{color:#007aff;background:var(--bg);border-radius:16px}
+.userDot{background:#007aff;border:3px solid white;border-radius:50%;box-shadow:0 1px 5px #10344b88}
 </style>
-<div id=map><div id=bases role=group aria-label="Map style"><button>Satellite</button><button>Road</button><button>Offline</button></div><div id=notice></div><div id=credit></div></div><div class=hint id=hint></div>
+<div id=map><div id=bases role=group aria-label="Map style"><button>Satellite</button><button>Road</button><button>Offline</button></div><div id=notice></div><div id=credit></div></div><div class=hint id=hint></div><div id=positionStatus role=status hidden></div>
 <div class=tools><button id=loc aria-label="My position">◎</button><button id=home aria-label="Show region">⌂</button><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button></div>
 <button hidden id=restore aria-controls=sheet aria-expanded=false><svg viewBox="0 0 20 20" aria-hidden=true><path d="M3 5h1m4 0h9M3 10h1m4 0h9M3 15h1m4 0h9"/></svg><span>Beaches</span></button>
 <aside id=sheet aria-label="Beach panel"><button id=expand aria-label="Expand panel" aria-controls=list></button><header>
@@ -96,4 +100,16 @@ nav select{height:44px}
 <nav id=regions></nav><div id=searchbar><input type=search placeholder="Search beaches or towns" aria-label="Search beaches or towns" id=q><div class=chips id=filters></div></div></header>
 <main id=list></main></aside>
 <dialog id=viewer><div class=bar><button id=closeMap>Done</button><strong>Council map</strong><button id=zoomMap>Zoom</button></div><img id=photo alt="Shoalhaven dog access map"></dialog>
+<script>
+function locateOnce(){
+ const native=window.webkit?.messageHandlers?.locate
+ if(native)return native.postMessage({}).catch(()=>({error:'unavailable'}))
+ if(!navigator.geolocation)return Promise.resolve({error:'unavailable'})
+ return new Promise(resolve=>navigator.geolocation.getCurrentPosition(
+  ({coords:c})=>resolve({lat:c.latitude,lng:c.longitude,accuracy:c.accuracy}),
+  e=>resolve({error:e.code===1?'denied':'unavailable'}),
+  {enableHighAccuracy:true,maximumAge:15000,timeout:12000}))
+}
+const initialFix=location.hash?null:locateOnce()
+</script>
 <script src=l.js></script><script src=data.js></script><script src=water.js></script><script src=rules.js></script><script src=streets.js></script><script src=layers.js></script><script src=changes.js></script><script src=app.js></script></html>

@@ -1,10 +1,70 @@
 import SwiftUI
 import WebKit
+import CoreLocation
 @main struct CoastPaws: App {
     var body: some Scene { WindowGroup { Atlas() } }
 }
 struct Atlas: UIViewRepresentable {
-    class Delegate: NSObject, WKNavigationDelegate {
+    @MainActor class Delegate: NSObject, WKNavigationDelegate, WKScriptMessageHandlerWithReply, @preconcurrency CLLocationManagerDelegate {
+        private lazy var manager: CLLocationManager = {
+            let location = CLLocationManager()
+            location.desiredAccuracy = kCLLocationAccuracyNearestTenMeters
+            location.delegate = self
+            return location
+        }()
+        private var pending: ((Any?, String?) -> Void)?
+        private var timeout: DispatchWorkItem?
+
+        func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage,
+                                   replyHandler: @escaping (Any?, String?) -> Void) {
+            guard message.frameInfo.isMainFrame, let url = message.frameInfo.request.url,
+                  url.isFileURL, url.path == startURL?.path, pending == nil else {
+                replyHandler(nil, "Unavailable")
+                return
+            }
+            pending = replyHandler
+            if manager.authorizationStatus == .notDetermined {
+                manager.requestWhenInUseAuthorization()
+            } else {
+                locationManagerDidChangeAuthorization(manager)
+            }
+        }
+
+        func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+            guard pending != nil else { return }
+            switch manager.authorizationStatus {
+            case .authorizedAlways, .authorizedWhenInUse:
+                guard timeout == nil else { return }
+                let timer = DispatchWorkItem { [weak self] in self?.finish(["error": "timeout"]) }
+                timeout = timer
+                DispatchQueue.main.asyncAfter(deadline: .now() + 12, execute: timer)
+                manager.startUpdatingLocation()
+            case .notDetermined: break
+            default: finish(["error": "denied"])
+            }
+        }
+
+        func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+            guard let fix = locations.last, fix.horizontalAccuracy >= 0,
+                  abs(fix.timestamp.timeIntervalSinceNow) < 30 else { return }
+            finish(["lat": fix.coordinate.latitude, "lng": fix.coordinate.longitude,
+                    "accuracy": fix.horizontalAccuracy])
+        }
+
+        func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+            if (error as? CLError)?.code == .locationUnknown { return }
+            finish(["error": (error as? CLError)?.code == .denied ? "denied" : "unavailable"])
+        }
+
+        private func finish(_ result: [String: Any]) {
+            manager.stopUpdatingLocation()
+            timeout?.cancel()
+            timeout = nil
+            let reply = pending
+            pending = nil
+            reply?(result, nil)
+        }
+
         var startURL: URL?
         private var retries = 0
         func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
@@ -23,7 +83,9 @@ struct Atlas: UIViewRepresentable {
     }
     func makeCoordinator() -> Delegate { Delegate() }
     func makeUIView(context: Context) -> WKWebView {
-        let web = WKWebView()
+        let config = WKWebViewConfiguration()
+        config.userContentController.addScriptMessageHandler(context.coordinator, contentWorld: .page, name: "locate")
+        let web = WKWebView(frame: .zero, configuration: config)
         web.navigationDelegate = context.coordinator
         web.scrollView.contentInsetAdjustmentBehavior = .never
         web.scrollView.bounces = false
