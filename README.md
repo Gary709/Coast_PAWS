@@ -4,7 +4,7 @@ English iPhone and browser demo. South Coast snapshot reviewed 19 December 2026.
 
 ## Explore
 
-Open `dist/index.html` or run `python3 -m http.server 8080 --directory dist`. Append `#botany`, `#botany-offline`, `#silver-road`, `#kyeemagh`, `#sydney`, `#anna`, `#anna-road`, `#anna-offline`, `#southcoast`, `#callala`, `#narrawallee`, `#narrawallee-road`, `#narrawallee-offline`, `#eurobodalla` or `#shoalhaven` for a demo. Tap a section to inspect its rule and nearby sections. Zoom in to see street and beach names. Saved items use local storage.
+Open `dist/index.html` or run `python3 -m http.server 8080 --directory dist`. Append `#central`, `#central-offline`, `#northentrance`, `#northentrance-offline`, `#botany`, `#botany-offline`, `#silver-road`, `#kyeemagh`, `#sydney`, `#anna`, `#anna-road`, `#anna-offline`, `#southcoast`, `#callala`, `#narrawallee`, `#narrawallee-road`, `#narrawallee-offline`, `#eurobodalla` or `#shoalhaven` for a demo. Tap a section to inspect its rule and nearby sections. Zoom in to see street and beach names. Saved items use local storage.
 
 Satellite and Road request individual NSW map tiles when online. Local vectors remain under the tiles. Offline switches off the tile layer and uses bundled geography, road names, rules and Sydney time calculations. No API key or application server is needed. Online maps disclose the requested map area to the tile provider. GPS needs permission and reception. Guidance links need a connection. No live closure feed.
 
@@ -18,7 +18,7 @@ In dist/zones.json, prepend a changes entry for each verified update. Supply a u
 
 ## Coverage
 
-The combined pilot has 503 records including 495 mapped sections and 20,612 road segments. Regions focus the camera and narrow the list. Pan anywhere to see all mapped regions. Search across regions, then tap a result or press Search to fit matches. Try Botany Bay or off-leash Sydney. [Northern checklist](North.md) covers 257 records across 8 regional groups, including 40 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
+The combined pilot has 523 records including 515 mapped sections and 20,612 road segments. Regions focus the camera and narrow the list. Pan anywhere to see all mapped regions. Search across regions, then tap a result or press Search to fit matches. Try Botany Bay or off-leash Sydney. [Northern checklist](North.md) covers 277 records across 8 regional groups, including 21 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
 
 ## Greater Sydney
 
@@ -64,4 +64,4 @@ Search is offline. Place names, aliases, rules and status phrases are indexed lo
 
 The default placement list in `dist/sponsors.js` is empty. Add only approved offers as objects with `name`, `description`, an HTTPS `url` and `terms` (an array of exact search phrases). Rebuild with the usual pack command. One explicitly labelled Sponsored card may appear above matching search results, separate from Council rules. No impressions, location or search history are sent to advertisers. External links require connectivity.
 
-The 28 December check resolved 10 previously unverified records. Of the remaining 48 across the atlas, six have a Council-listed dog area with unconfirmed boundaries. Their map footprints stay grey. See [North.md](North.md) for the individual sources.
+The [Central Coast audit](Central-Coast.md) splits 22 former unknowns into 42 sections. Three transition sections remain grey. Across the atlas, 29 records still need clarification. Tap a landmark on a dog beach to zoom to its approximate location. Follow the signs on site.

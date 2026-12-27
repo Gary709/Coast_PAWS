@@ -13,7 +13,7 @@ lines = [
     '',
     'This pilot covers selected sites. One beach may contain several records. Regions are navigation groups and include neighbouring park land. Lines and filled areas are approximate OSM features, clipped by hand using local landmarks. They are not surveyed boundaries. Patrol buffers and closures are not mapped live. Check posted signs before entering.',
     '',
-    'Grey entries need confirmation. Six Central Coast sites with a listed dog-friendly area still lack confirmed limits. Their grey outlines do not describe permitted areas. Their links are starting points for review and may describe only general council rules. Central Coast search hints also use a [visitor guide](https://www.travelnuity.com/dog-friendly-beaches-central-coast/) and do not establish permission. The [Mona Vale project](https://yoursay.northernbeaches.nsw.gov.au/proposed-dog-off-leash-areas/project-history) describes trial landmarks. At Redhead, Council brochure page 8 colours the area between creeks red while the text says on lead. This segment stays grey.',
+    'Grey entries need confirmation. See the [Central Coast audit](Central-Coast.md) for 22 beaches, the default exclusion rule and three unresolved transitions. The [Mona Vale project](https://yoursay.northernbeaches.nsw.gov.au/proposed-dog-off-leash-areas/project-history) describes trial landmarks. At Redhead, Council brochure page 8 colours the area between creeks red while the text says on lead. This segment stays grey.',
     '',
     'Times use Australia/Sydney. Check sunrise, holidays and special events manually. During the September school holiday changeover the app withholds ambiguous Wollongong afternoon results. Mona Vale returns to unknown after the trial. Birubi time results apply only within the signed Council zone, outside patrol buffers.',
 ]
@@ -22,8 +22,10 @@ for region in dict.fromkeys(z['region'] for z in entries):
     for z in entries:
         if z['region']!=region:continue
         ref='[Source]('+z['url']+')'
+        if z.get('siteRef'):ref+=' · [Council location]('+z['siteRef']+')'
+        if z.get('boundaryRef'):ref+=' · [Boundary context]('+z['boundaryRef']+')'
         if z.get('more'):ref+=' · [Additional source]('+z['more']+')'
-        lines.append('| '+' | '.join([z['n'],('Lead where permitted' if z.get('conditional') else ('Area listed · limits unknown' if z.get('partial') else status[z['k']])),z['d'],ref])+' |')
+        lines.append('| '+' | '.join([z['n'],('No dogs (default)' if z.get('defaultBan') else 'Lead where permitted' if z.get('conditional') else ('Area listed · limits unknown' if z.get('partial') else status[z['k']])),z['d'],ref])+' |')
 (root/'North.md').write_text('\n'.join(lines)+'\n')
 
 sydney = [z for z in entries if z.get('sydney')]

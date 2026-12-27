@@ -44331,84 +44331,194 @@
   "a": ""
  },
  {
-  "n": "Patonga Beach",
-  "p": [
-   -33.551669,
-   151.27246
-  ],
-  "g": [
-   0,
-   [
-    [
-     -33.553536,
-     151.270323
-    ],
-    [
-     -33.553455,
-     151.270362
-    ],
-    [
-     -33.55321,
-     151.270565
-    ],
-    [
-     -33.552424,
-     151.271423
-    ],
-    [
-     -33.551673,
-     151.272453
-    ],
-    [
-     -33.551243,
-     151.273183
-    ],
-    [
-     -33.550916,
-     151.273542
-    ],
-    [
-     -33.550713,
-     151.274037
-    ],
-    [
-     -33.550637,
-     151.274471
-    ],
-    [
-     -33.550524,
-     151.274907
-    ],
-    [
-     -33.550522,
-     151.275011
-    ]
-   ]
-  ],
-  "k": "U",
+  "n": "Patonga Beach · Meroo Ave to wharf",
   "s": "CC",
-  "d": "Council lists a dog-friendly area here (Bay Street). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
-  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
- },
- {
-  "n": "Pearl Beach",
+  "k": "G",
   "p": [
-   -33.541896,
-   151.308178
+   -33.551913,
+   151.2719429
   ],
   "g": [
    1,
    [
     [
-     -33.53756,
-     151.311305
+     -33.553358,
+     151.27006
     ],
+    [
+     -33.552673,
+     151.27068
+    ],
+    [
+     -33.552146,
+     151.271334
+    ],
+    [
+     -33.551492,
+     151.272214
+    ],
+    [
+     -33.551002,
+     151.27308
+    ],
+    [
+     -33.55072,
+     151.2737
+    ],
+    [
+     -33.55055,
+     151.27448
+    ],
+    [
+     -33.550755,
+     151.274555
+    ],
+    [
+     -33.550929,
+     151.273908
+    ],
+    [
+     -33.551129,
+     151.27335
+    ],
+    [
+     -33.55168,
+     151.27255
+    ],
+    [
+     -33.55247,
+     151.271493
+    ],
+    [
+     -33.5533,
+     151.27065
+    ],
+    [
+     -33.553586,
+     151.270352
+    ],
+    [
+     -33.553358,
+     151.27006
+    ]
+   ]
+  ],
+  "ccSite": "Patonga Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use the signed stretch on the Meroo Avenue side of Patonga Wharf. The wharf and creek mouth are excluded. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Patonga Beach Meroo Ave Patonga Wharf",
+  "landmarks": [
+   [
+    "Meroo Ave",
+    -33.553358,
+    151.27006
+   ],
+   [
+    "Patonga Wharf",
+    -33.55053,
+    151.274547
+   ]
+  ],
+  "boundaryRef": "https://www.travelnuity.com/dog-friendly-beaches-central-coast/",
+  "group": "cc-0",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/patonga-beach",
+  "oldKey": "Patonga Beach|-33.551669,151.27246"
+ },
+ {
+  "n": "Patonga Beach · east of wharf",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.5506168,
+   151.2751068
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.550755,
+     151.274555
+    ],
+    [
+     -33.550625,
+     151.27505
+    ],
+    [
+     -33.550535,
+     151.27567
+    ]
+   ]
+  ],
+  "ccSite": "Patonga Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Patonga Beach",
+  "defaultBan": true,
+  "group": "cc-0",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/patonga-beach"
+ },
+ {
+  "n": "Patonga Beach · creek end",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.5548005,
+   151.26954
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.553586,
+     151.270352
+    ],
+    [
+     -33.554009,
+     151.270038
+    ],
+    [
+     -33.55466,
+     151.26962
+    ],
+    [
+     -33.555415,
+     151.26919
+    ],
+    [
+     -33.556143,
+     151.26899
+    ]
+   ]
+  ],
+  "ccSite": "Patonga Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Patonga Beach",
+  "defaultBan": true,
+  "group": "cc-0",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/patonga-beach"
+ },
+ {
+  "n": "Pearl Beach · north of Agate Ave",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
+  "p": [
+   -33.53965,
+   151.3099923
+  ],
+  "g": [
+   1,
+   [
     [
      -33.537593,
      151.311895
@@ -44433,6 +44543,90 @@
      -33.540692,
      151.309575
     ],
+    [
+     -33.541625,
+     151.3088063
+    ],
+    [
+     -33.541625,
+     151.307789
+    ],
+    [
+     -33.541586,
+     151.307778
+    ],
+    [
+     -33.541474,
+     151.308044
+    ],
+    [
+     -33.540862,
+     151.30856
+    ],
+    [
+     -33.540404,
+     151.308859
+    ],
+    [
+     -33.540118,
+     151.309203
+    ],
+    [
+     -33.539531,
+     151.309685
+    ],
+    [
+     -33.538003,
+     151.311255
+    ],
+    [
+     -33.537902,
+     151.311278
+    ],
+    [
+     -33.537602,
+     151.311268
+    ],
+    [
+     -33.53756,
+     151.311305
+    ],
+    [
+     -33.537593,
+     151.311895
+    ]
+   ]
+  ],
+  "ccSite": "Pearl Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use the northern sand from the Agate Avenue access. Stay off the southern beach. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Pearl Beach Agate Ave",
+  "landmarks": [
+   [
+    "Agate Ave",
+    -33.541625,
+    151.307789
+   ]
+  ],
+  "boundaryRef": "https://coastiesmag.com.au/full-list-of-every-central-coast-dog-beach/",
+  "group": "cc-1",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/pearl-beach",
+  "oldKey": "Pearl Beach|-33.541896,151.308178"
+ },
+ {
+  "n": "Pearl Beach · south of Agate Ave",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.5440625,
+   151.3075109
+  ],
+  "g": [
+   1,
+   [
     [
      -33.542015,
      151.308485
@@ -44518,86 +44712,234 @@
      151.307832
     ],
     [
-     -33.541586,
-     151.307778
+     -33.541625,
+     151.307789
     ],
     [
-     -33.541474,
-     151.308044
+     -33.541625,
+     151.3088063
     ],
     [
-     -33.540862,
-     151.30856
-    ],
-    [
-     -33.540404,
-     151.308859
-    ],
-    [
-     -33.540118,
-     151.309203
-    ],
-    [
-     -33.539531,
-     151.309685
-    ],
-    [
-     -33.538003,
-     151.311255
-    ],
-    [
-     -33.537902,
-     151.311278
-    ],
-    [
-     -33.537602,
-     151.311268
-    ],
-    [
-     -33.53756,
-     151.311305
+     -33.542015,
+     151.308485
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Council lists a dog-friendly area here (Agate Avenue). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
-  "region": "Central Coast",
+  "ccSite": "Pearl Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Pearl Beach",
+  "defaultBan": true,
+  "group": "cc-1",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/pearl-beach"
  },
  {
-  "n": "Umina Beach",
+  "n": "Umina Beach · Berrima to skate park",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.529418,
-   151.313437
+   -33.5318187,
+   151.3115282
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.529053,
+     151.3131548
+    ],
+    [
+     -33.5287772,
+     151.3135174
+    ],
+    [
+     -33.5291577,
+     151.3138713
+    ],
+    [
+     -33.5294214,
+     151.3134306
+    ],
+    [
+     -33.5298806,
+     151.3129163
+    ],
+    [
+     -33.5303994,
+     151.3123798
+    ],
+    [
+     -33.5309896,
+     151.3119131
+    ],
+    [
+     -33.5322596,
+     151.3115483
+    ],
+    [
+     -33.533714,
+     151.3114149
+    ],
+    [
+     -33.5341376,
+     151.3114625
+    ],
+    [
+     -33.5343143,
+     151.3116342
+    ],
+    [
+     -33.5343562,
+     151.3112812
+    ],
+    [
+     -33.5344464,
+     151.3109752
+    ],
+    [
+     -33.5344691,
+     151.3108256
+    ],
+    [
+     -33.5344737,
+     151.3107748
+    ],
+    [
+     -33.534487,
+     151.3107124
+    ],
+    [
+     -33.5344643,
+     151.3105732
+    ],
+    [
+     -33.5338884,
+     151.310508
+    ],
+    [
+     -33.5331955,
+     151.310643
+    ],
+    [
+     -33.5331953,
+     151.3106778
+    ],
+    [
+     -33.5331952,
+     151.310706
+    ],
+    [
+     -33.5331304,
+     151.3107314
+    ],
+    [
+     -33.5330135,
+     151.3107449
+    ],
+    [
+     -33.5329248,
+     151.3106638
+    ],
+    [
+     -33.5329487,
+     151.3107956
+    ],
+    [
+     -33.5329487,
+     151.310924
+    ],
+    [
+     -33.5329107,
+     151.3109696
+    ],
+    [
+     -33.5326539,
+     151.3111721
+    ],
+    [
+     -33.5323092,
+     151.3113166
+    ],
+    [
+     -33.5320231,
+     151.3113544
+    ],
+    [
+     -33.5316142,
+     151.3114085
+    ],
+    [
+     -33.5307769,
+     151.3116908
+    ],
+    [
+     -33.5302734,
+     151.3119009
+    ],
+    [
+     -33.5298426,
+     151.3122855
+    ],
+    [
+     -33.5298028,
+     151.312321
+    ],
+    [
+     -33.5293814,
+     151.3126887
+    ],
+    [
+     -33.5293139,
+     151.3127845
+    ],
+    [
+     -33.529053,
+     151.3131548
+    ]
+   ]
+  ],
+  "ccSite": "Umina Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Southern sand between the Berrima Crescent car park and the skate park beach track. No permission is implied in the creek or recreation precinct. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Umina Beach Berrima Cres Skate park track",
+  "landmarks": [
+   [
+    "Berrima Cres",
+    -33.53408,
+    151.31078
+   ],
+   [
+    "Skate park track",
+    -33.528777,
+    151.313517
+   ]
+  ],
+  "boundaryRef": "https://icentralcoast.com/dog-friendly-beaches-central-coast/",
+  "group": "cc-2",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/umina-beach",
+  "oldKey": "Umina Beach|-33.529418,151.313437"
+ },
+ {
+  "n": "Umina Beach · towards the surf club",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.5282226,
+   151.3155228
   ],
   "g": [
    0,
    [
     [
-     -33.533044,
-     151.311476
-    ],
-    [
-     -33.53226,
-     151.311548
-    ],
-    [
-     -33.53099,
-     151.311913
-    ],
-    [
-     -33.530399,
-     151.31238
-    ],
-    [
-     -33.529421,
-     151.313431
+     -33.529158,
+     151.313871
     ],
     [
      -33.528905,
@@ -44617,19 +44959,24 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Berrima Crescent to the skate park access. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Umina Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Umina Beach",
+  "defaultBan": true,
+  "group": "cc-2",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/umina-beach"
  },
  {
-  "n": "Ocean Beach",
+  "n": "Ocean Beach · central sand",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.524842,
-   151.323428
+   -33.5257016,
+   151.3203404
   ],
   "g": [
    0,
@@ -44659,106 +45006,364 @@
      151.322603
     ],
     [
-     -33.524648,
-     151.324675
-    ],
-    [
-     -33.524344,
-     151.327691
-    ],
-    [
-     -33.5241,
-     151.329716
-    ],
-    [
-     -33.523989,
-     151.330131
+     -33.524788,
+     151.323751
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Ocean Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "method": "Estimated shoreline · check signs",
+  "d": "No designated dog zone identified on this central stretch. The two exercise areas are farther along the shore at south Umina and towards Ettalong. The shared path is separate.",
+  "a": "Ocean Beach",
+  "defaultBan": true,
+  "group": "cc-ettalong",
+  "oldKey": "Ocean Beach|-33.524842,151.323428"
  },
  {
-  "n": "Ettalong Beach",
+  "n": "Ettalong Beach · Augusta to Kourung",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.522612,
-   151.334171
+   -33.5228911,
+   151.3317357
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.5242554,
+     151.3239239
+    ],
+    [
+     -33.5241991,
+     151.3248709
+    ],
+    [
+     -33.5241432,
+     151.3256782
+    ],
+    [
+     -33.5241678,
+     151.3260591
+    ],
+    [
+     -33.5241465,
+     151.3263381
+    ],
+    [
+     -33.5240929,
+     151.3265768
+    ],
+    [
+     -33.5240638,
+     151.3267404
+    ],
+    [
+     -33.524009,
+     151.327077
+    ],
+    [
+     -33.524009,
+     151.3275772
+    ],
+    [
+     -33.5239685,
+     151.3282306
+    ],
+    [
+     -33.5239319,
+     151.3284744
+    ],
+    [
+     -33.5238592,
+     151.3284825
+    ],
+    [
+     -33.5238889,
+     151.3285909
+    ],
+    [
+     -33.5239129,
+     151.3286783
+    ],
+    [
+     -33.5238145,
+     151.3288768
+    ],
+    [
+     -33.5238402,
+     151.3291249
+    ],
+    [
+     -33.5237306,
+     151.3294937
+    ],
+    [
+     -33.5236423,
+     151.3297927
+    ],
+    [
+     -33.5235875,
+     151.3301857
+    ],
+    [
+     -33.5234478,
+     151.3305263
+    ],
+    [
+     -33.5232362,
+     151.3307408
+    ],
+    [
+     -33.5230654,
+     151.3309139
+    ],
+    [
+     -33.5225802,
+     151.3318098
+    ],
+    [
+     -33.522399,
+     151.3318714
+    ],
+    [
+     -33.5223814,
+     151.3318733
+    ],
+    [
+     -33.5221933,
+     151.3318929
+    ],
+    [
+     -33.5212094,
+     151.331964
+    ],
+    [
+     -33.5210432,
+     151.3319723
+    ],
+    [
+     -33.5211389,
+     151.3323641
+    ],
+    [
+     -33.5213526,
+     151.3322604
+    ],
+    [
+     -33.5218988,
+     151.3321675
+    ],
+    [
+     -33.5227605,
+     151.3322791
+    ],
+    [
+     -33.5230217,
+     151.3321921
+    ],
+    [
+     -33.5232639,
+     151.3320079
+    ],
+    [
+     -33.5234455,
+     151.3316999
+    ],
+    [
+     -33.5237867,
+     151.3308868
+    ],
+    [
+     -33.5241001,
+     151.3297165
+    ],
+    [
+     -33.5241924,
+     151.3288808
+    ],
+    [
+     -33.5243439,
+     151.3276908
+    ],
+    [
+     -33.5245137,
+     151.3259925
+    ],
+    [
+     -33.5246488,
+     151.3246623
+    ],
+    [
+     -33.5247895,
+     151.3237482
+    ],
+    [
+     -33.5242554,
+     151.3239239
+    ]
+   ]
+  ],
+  "ccSite": "Ettalong Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use the signed Ettalong section between the Augusta Street and Kourung Street approaches. Excludes The Esplanade and its shared path. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Ettalong Beach Augusta St Kourung St Ocean Beach",
+  "landmarks": [
+   [
+    "Augusta St",
+    -33.52416,
+    151.32395
+   ],
+   [
+    "Kourung St",
+    -33.52106,
+    151.33188
+   ]
+  ],
+  "boundaryRef": "https://icentralcoast.com/dog-friendly-beaches-central-coast/",
+  "group": "cc-ettalong",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/ettalong-beach",
+  "oldKey": "Ettalong Beach|-33.522612,151.334171"
+ },
+ {
+  "n": "Ettalong Beach · beyond Kourung",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "U",
+  "p": [
+   -33.5196234,
+   151.332901
   ],
   "g": [
    0,
    [
     [
-     -33.523989,
-     151.330131
+     -33.52105,
+     151.3321
     ],
     [
-     -33.523787,
-     151.330887
+     -33.52029,
+     151.33245
     ],
     [
-     -33.523446,
-     151.3317
+     -33.51964,
+     151.332895
     ],
     [
-     -33.523264,
-     151.332008
+     -33.51891,
+     151.33316
     ],
     [
-     -33.523022,
-     151.332192
-    ],
-    [
-     -33.52276,
-     151.332279
-    ],
-    [
-     -33.522474,
-     151.335936
-    ],
-    [
-     -33.522758,
-     151.336023
-    ],
-    [
-     -33.523023,
-     151.336314
-    ],
-    [
-     -33.523332,
-     151.336897
-    ],
-    [
-     -33.523719,
-     151.337506
-    ],
-    [
-     -33.524108,
-     151.338036
+     -33.518133,
+     151.33358
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Council lists a dog-friendly area here (The Esplanade). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
-  "region": "Central Coast",
+  "ccSite": "Ettalong Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated shoreline · check signs",
+  "d": "The designated sand ends at Kourung Street. The line follows the foreshore beyond it, where sand and shared path access differ. Check signs before entry. No further off-leash area is shown.",
+  "a": "Ettalong Beach",
+  "group": "cc-ettalong",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/ettalong-beach"
  },
  {
-  "n": "Putty Beach · Killcare",
+  "n": "Putty Beach / Killcare · central sand",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.531175,
-   151.36305
+   -33.5309015,
+   151.3630888
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.531581,
+     151.361166
+    ],
+    [
+     -33.531083,
+     151.361985
+    ],
+    [
+     -33.53072,
+     151.362805
+    ],
+    [
+     -33.530178,
+     151.364033
+    ],
+    [
+     -33.529996,
+     151.365224
+    ],
+    [
+     -33.530274,
+     151.36554
+    ],
+    [
+     -33.53056,
+     151.364709
+    ],
+    [
+     -33.531131,
+     151.36316
+    ],
+    [
+     -33.531683,
+     151.361649
+    ],
+    [
+     -33.531845,
+     151.361334
+    ],
+    [
+     -33.531581,
+     151.361166
+    ]
+   ]
+  ],
+  "ccSite": "Putty Beach · Killcare",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.lovecentralcoast.com/killcare-beach",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use the north-east end of Beach Drive car park. Only the central stretch is shown. Do not use the Putty Beach Road car park path through the national park buffer. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Putty Beach · Killcare Beach Dr Check east limit",
+  "landmarks": [
+   [
+    "Beach Dr",
+    -33.531581,
+    151.361166
+   ],
+   [
+    "Check east limit",
+    -33.530176,
+    151.36535
+   ]
+  ],
+  "boundaryRef": "https://hdp-au-prod-app-cencoast-yourvoice-files.s3.ap-southeast-2.amazonaws.com/6417/3749/5931/dogs_in_open_space_strategy_2023-2033_f_1.pdf#page=16",
+  "group": "cc-5",
+  "oldKey": "Putty Beach · Killcare|-33.531175,151.36305"
+ },
+ {
+  "n": "Putty Beach / Killcare · Killcare surf club",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.5332829,
+   151.3593362
   ],
   "g": [
    0,
@@ -44772,24 +45377,12 @@
      151.358762
     ],
     [
-     -33.534651,
-     151.359056
-    ],
-    [
      -33.534212,
      151.359238
     ],
     [
-     -33.533898,
-     151.359335
-    ],
-    [
      -33.533762,
      151.359307
-    ],
-    [
-     -33.533642,
-     151.359206
     ],
     [
      -33.533089,
@@ -44800,36 +45393,185 @@
      151.359989
     ],
     [
-     -33.531683,
-     151.361649
+     -33.531845,
+     151.361334
+    ]
+   ]
+  ],
+  "ccSite": "Putty Beach · Killcare",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Putty Beach · Killcare",
+  "defaultBan": true,
+  "group": "cc-5"
+ },
+ {
+  "n": "Putty Beach / Killcare · eastern transition",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "U",
+  "p": [
+   -33.5298448,
+   151.3670475
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.530274,
+     151.36554
     ],
     [
-     -33.53056,
-     151.364709
+     -33.530053,
+     151.36632
     ],
     [
      -33.529667,
      151.367669
     ],
     [
-     -33.529165,
-     151.369801
+     -33.529434,
+     151.36856
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Look east of the Beach Drive car park. Stay outside Bouddi National Park. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Putty Beach · Killcare",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bouddi-national-park/visitor-info",
+  "method": "Estimated shoreline · check signs",
+  "d": "No verified eastern sign position. Stay inside the posted area. Pets cannot enter Bouddi National Park.",
+  "a": "Putty Beach · Killcare",
+  "group": "cc-5"
  },
  {
-  "n": "Macmasters Beach · Copacabana",
+  "n": "Putty Beach / Killcare · Bouddi end",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.494594,
-   151.42782
+   -33.5289042,
+   151.3712099
+  ],
+  "g": [
+   0,
+   [
+    [
+     -33.529434,
+     151.36856
+    ],
+    [
+     -33.529165,
+     151.369801
+    ],
+    [
+     -33.528805,
+     151.371746
+    ],
+    [
+     -33.528564,
+     151.37389
+    ]
+   ]
+  ],
+  "ccSite": "Putty Beach · Killcare",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bouddi-national-park/visitor-info",
+  "method": "Estimated shoreline · check signs",
+  "d": "No pets in Bouddi National Park. Do not use park paths or the eastern beach access with a dog.",
+  "a": "Putty Beach · Killcare",
+  "defaultBan": true,
+  "group": "cc-5"
+ },
+ {
+  "n": "MacMasters / Copacabana Beach · Tungarra to 500 m limit",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
+  "p": [
+   -33.4959765,
+   151.4265739
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.497335,
+     151.425824
+    ],
+    [
+     -33.496513,
+     151.42612
+    ],
+    [
+     -33.495384,
+     151.42669
+    ],
+    [
+     -33.494108,
+     151.42762
+    ],
+    [
+     -33.49444,
+     151.428077
+    ],
+    [
+     -33.494925,
+     151.427516
+    ],
+    [
+     -33.495642,
+     151.426926
+    ],
+    [
+     -33.496311,
+     151.426588
+    ],
+    [
+     -33.49735,
+     151.426013
+    ],
+    [
+     -33.497335,
+     151.425824
+    ]
+   ]
+  ],
+  "ccSite": "Macmasters Beach · Copacabana",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "The southern reference is the Tungarra and Tudibaring Parade junction. The northern limit is 500 m south of Copacabana Surf Club, estimated along the sand. Avoid the moving lagoon outlet. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Macmasters Beach · Copacabana Tungarra side Approx. 500 m limit Macmasters Copacabana Beach Copa",
+  "landmarks": [
+   [
+    "Tungarra side",
+    -33.497335,
+    151.425824
+   ],
+   [
+    "Approx. 500 m limit",
+    -33.49444,
+    151.428077
+   ]
+  ],
+  "boundaryRef": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/macmasters-beach-0",
+  "group": "cc-6",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/copacabana-beach",
+  "oldKey": "Macmasters Beach · Copacabana|-33.494594,151.42782"
+ },
+ {
+  "n": "MacMasters / Copacabana Beach · MacMasters club end",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.4987628,
+   151.4254029
   ],
   "g": [
    0,
@@ -44851,20 +45593,36 @@
      151.425768
     ],
     [
-     -33.497213,
-     151.426059
-    ],
+     -33.49735,
+     151.426013
+    ]
+   ]
+  ],
+  "ccSite": "Macmasters Beach · Copacabana",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Macmasters Beach · Copacabana Macmasters Copacabana Beach Copa",
+  "defaultBan": true,
+  "group": "cc-6",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/copacabana-beach"
+ },
+ {
+  "n": "MacMasters / Copacabana Beach · Copa club end",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.4923989,
+   151.4303251
+  ],
+  "g": [
+   0,
+   [
     [
-     -33.496311,
-     151.426588
-    ],
-    [
-     -33.495642,
-     151.426926
-    ],
-    [
-     -33.494925,
-     151.427516
+     -33.49444,
+     151.428077
     ],
     [
      -33.494018,
@@ -44873,6 +45631,10 @@
     [
      -33.493064,
      151.4294
+    ],
+    [
+     -33.492,
+     151.43088
     ],
     [
      -33.491594,
@@ -44888,34 +45650,31 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Look for signs on both sides of the lagoon. Stay clear of patrols. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Macmasters Beach · Copacabana",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Macmasters Beach · Copacabana Macmasters Copacabana Beach Copa",
+  "defaultBan": true,
+  "group": "cc-6",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/copacabana-beach"
  },
  {
-  "n": "Avoca Beach",
+  "n": "Avoca Beach · south of shark tower",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.466701,
-   151.435181
+   -33.4683245,
+   151.4352197
   ],
   "g": [
    1,
    [
     [
-     -33.463503,
-     151.435214
-    ],
-    [
-     -33.463779,
-     151.436578
-    ],
-    [
-     -33.465175,
-     151.435998
+     -33.4657001,
+     151.4358239
     ],
     [
      -33.46624,
@@ -45006,6 +45765,55 @@
      151.434812
     ],
     [
+     -33.465554,
+     151.4349301
+    ],
+    [
+     -33.4657001,
+     151.4358239
+    ]
+   ]
+  ],
+  "ccSite": "Avoca Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Avoca Beach",
+  "defaultBan": true,
+  "group": "cc-avoca",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/avoca-beach",
+  "oldKey": "Avoca Beach|-33.466701,151.435181"
+ },
+ {
+  "n": "Avoca Beach · tower to lagoon",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
+  "p": [
+   -33.4647279,
+   151.4354919
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.463779,
+     151.436578
+    ],
+    [
+     -33.465175,
+     151.435998
+    ],
+    [
+     -33.4657001,
+     151.4358239
+    ],
+    [
+     -33.465554,
+     151.4349301
+    ],
+    [
      -33.46521,
      151.434993
     ],
@@ -45018,68 +45826,12 @@
      151.434807
     ],
     [
-     -33.464669,
-     151.434587
+     -33.4649198,
+     151.4348
     ],
     [
-     -33.464594,
-     151.434454
-    ],
-    [
-     -33.464448,
-     151.434477
-    ],
-    [
-     -33.463818,
-     151.433957
-    ],
-    [
-     -33.463618,
-     151.433606
-    ],
-    [
-     -33.463421,
-     151.433045
-    ],
-    [
-     -33.463484,
-     151.432999
-    ],
-    [
-     -33.463401,
-     151.432575
-    ],
-    [
-     -33.463231,
-     151.432633
-    ],
-    [
-     -33.463298,
-     151.432902
-    ],
-    [
-     -33.463224,
-     151.433606
-    ],
-    [
-     -33.463241,
-     151.433666
-    ],
-    [
-     -33.463388,
-     151.433822
-    ],
-    [
-     -33.463823,
-     151.434437
-    ],
-    [
-     -33.464137,
-     151.434488
-    ],
-    [
-     -33.464337,
-     151.434735
+     -33.4643671,
+     151.4348
     ],
     [
      -33.464536,
@@ -45096,46 +45848,43 @@
     [
      -33.463503,
      151.435214
+    ],
+    [
+     -33.463779,
+     151.436578
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Check north of the shark tower. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Avoca Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Avoca side of the lagoon, north of the shark tower. Use the signs at the tower and keep clear of the channel. No lagoon swimming limit is shown. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Avoca Beach Shark tower",
+  "landmarks": [
+   [
+    "Shark tower",
+    -33.465551,
+    151.435067
+   ]
+  ],
+  "boundaryRef": "https://www.travelnuity.com/dog-friendly-beaches-central-coast/",
+  "group": "cc-avoca",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/avoca-beach"
  },
  {
-  "n": "North Avoca Beach",
+  "n": "North Avoca Beach · lagoon to View St",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.460421,
-   151.438258
+   -33.4620675,
+   151.4371522
   ],
   "g": [
    1,
    [
-    [
-     -33.457891,
-     151.441364
-    ],
-    [
-     -33.457919,
-     151.441076
-    ],
-    [
-     -33.457997,
-     151.440715
-    ],
-    [
-     -33.458436,
-     151.440155
-    ],
-    [
-     -33.460345,
-     151.438647
-    ],
     [
      -33.461189,
      151.43802
@@ -45149,56 +45898,12 @@
      151.436578
     ],
     [
-     -33.463503,
-     151.435214
+     -33.4635204,
+     151.4353
     ],
     [
-     -33.463328,
-     151.435275
-    ],
-    [
-     -33.46313,
-     151.434882
-    ],
-    [
-     -33.462927,
-     151.434796
-    ],
-    [
-     -33.462834,
-     151.434669
-    ],
-    [
-     -33.462696,
-     151.434315
-    ],
-    [
-     -33.46266,
-     151.434354
-    ],
-    [
-     -33.462659,
-     151.434466
-    ],
-    [
-     -33.462722,
-     151.434525
-    ],
-    [
-     -33.462817,
-     151.434728
-    ],
-    [
-     -33.462771,
-     151.434807
-    ],
-    [
-     -33.462827,
-     151.434998
-    ],
-    [
-     -33.462923,
-     151.434997
+     -33.4631447,
+     151.4353
     ],
     [
      -33.463185,
@@ -45247,6 +45952,79 @@
     [
      -33.460869,
      151.437535
+    ],
+    [
+     -33.4605102,
+     151.4378503
+    ],
+    [
+     -33.4607477,
+     151.4383478
+    ],
+    [
+     -33.461189,
+     151.43802
+    ]
+   ]
+  ],
+  "ccSite": "North Avoca Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated sand boundary · check signs",
+  "d": "On the North Avoca side, stay between the lagoon and the View Street path. No proposed extension beyond this path is included. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "North Avoca Beach View St",
+  "landmarks": [
+   [
+    "View St",
+    -33.460561,
+    151.43796
+   ]
+  ],
+  "boundaryRef": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "group": "cc-avoca",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/north-avoca-beach",
+  "oldKey": "North Avoca Beach|-33.460421,151.438258"
+ },
+ {
+  "n": "North Avoca Beach · north of View St",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.459003,
+   151.4393558
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.457891,
+     151.441364
+    ],
+    [
+     -33.457919,
+     151.441076
+    ],
+    [
+     -33.457997,
+     151.440715
+    ],
+    [
+     -33.458436,
+     151.440155
+    ],
+    [
+     -33.460345,
+     151.438647
+    ],
+    [
+     -33.4607477,
+     151.4383478
+    ],
+    [
+     -33.4605102,
+     151.4378503
     ],
     [
      -33.459829,
@@ -45314,62 +46092,257 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Council lists a dog-friendly area here (View Street). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
-  "region": "Central Coast",
+  "ccSite": "North Avoca Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "North Avoca Beach",
+  "defaultBan": true,
+  "group": "cc-avoca",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/north-avoca-beach"
  },
  {
-  "n": "Wamberal Beach",
+  "n": "Wamberal Beach · Pacific St to Surfers Rd",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.430832,
-   151.447495
+   -33.437001,
+   151.4437444
   ],
   "g": [
    1,
    [
     [
-     -33.41911,
-     151.460097
+     -33.432149,
+     151.4467344
     ],
     [
-     -33.419358,
-     151.459595
+     -33.432933,
+     151.446103
     ],
     [
-     -33.419736,
-     151.459267
+     -33.434607,
+     151.44503
     ],
     [
-     -33.4202,
-     151.459188
+     -33.436034,
+     151.444234
     ],
     [
-     -33.420496,
-     151.459036
+     -33.437921,
+     151.443613
     ],
     [
-     -33.420584,
-     151.458858
+     -33.438846,
+     151.44335
     ],
     [
-     -33.420764,
-     151.458699
+     -33.440993,
+     151.443139
     ],
     [
-     -33.421155,
-     151.458578
+     -33.4414634,
+     151.4431325
     ],
     [
-     -33.421138,
-     151.457954
+     -33.4414342,
+     151.4427721
     ],
+    [
+     -33.441063,
+     151.442808
+    ],
+    [
+     -33.440429,
+     151.442758
+    ],
+    [
+     -33.439382,
+     151.442964
+    ],
+    [
+     -33.438051,
+     151.443162
+    ],
+    [
+     -33.437764,
+     151.443339
+    ],
+    [
+     -33.436238,
+     151.443807
+    ],
+    [
+     -33.435806,
+     151.444039
+    ],
+    [
+     -33.43445,
+     151.444645
+    ],
+    [
+     -33.43257,
+     151.44584
+    ],
+    [
+     -33.4320285,
+     151.4462361
+    ],
+    [
+     -33.432149,
+     151.4467344
+    ]
+   ]
+  ],
+  "ccSite": "Wamberal Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Council names the area north of Terrigal Lagoon and south of Surfers Lane. The visitor guide calls the access Surfers Road. Follow the signs at the path and stay out of the lagoon.",
+  "a": "Wamberal Beach Pacific St Surfers Rd",
+  "landmarks": [
+   [
+    "Pacific St",
+    -33.4414,
+    151.44272
+   ],
+   [
+    "Surfers Rd",
+    -33.432004,
+    151.446248
+   ]
+  ],
+  "group": "cc-9",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/wamberal-beach",
+  "oldKey": "Wamberal Beach|-33.430832,151.447495"
+ },
+ {
+  "n": "Wamberal Beach · lagoon transition",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "U",
+  "p": [
+   -33.442216,
+   151.4427103
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.4414634,
+     151.4431325
+    ],
+    [
+     -33.441999,
+     151.443125
+    ],
+    [
+     -33.443094,
+     151.443345
+    ],
+    [
+     -33.442659,
+     151.442536
+    ],
+    [
+     -33.442433,
+     151.442356
+    ],
+    [
+     -33.441895,
+     151.442098
+    ],
+    [
+     -33.441512,
+     151.441511
+    ],
+    [
+     -33.441435,
+     151.441483
+    ],
+    [
+     -33.441348,
+     151.441209
+    ],
+    [
+     -33.441334,
+     151.441086
+    ],
+    [
+     -33.441372,
+     151.440978
+    ],
+    [
+     -33.441142,
+     151.44104
+    ],
+    [
+     -33.441187,
+     151.441301
+    ],
+    [
+     -33.441272,
+     151.4415
+    ],
+    [
+     -33.441385,
+     151.441607
+    ],
+    [
+     -33.441523,
+     151.441933
+    ],
+    [
+     -33.441893,
+     151.442182
+    ],
+    [
+     -33.44197,
+     151.44237
+    ],
+    [
+     -33.441959,
+     151.442485
+    ],
+    [
+     -33.441828,
+     151.442734
+    ],
+    [
+     -33.4414342,
+     151.4427721
+    ],
+    [
+     -33.4414634,
+     151.4431325
+    ]
+   ]
+  ],
+  "ccSite": "Wamberal Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://www.lovecentralcoast.com/news/central-coasts-best-dog-friendly-walks-your-pooch-will-love",
+  "method": "Estimated sand boundary · check signs",
+  "d": "The lagoon mouth moves and signs may require a lead or exclude dogs. Verify the southern limit before entering.",
+  "a": "Wamberal Beach",
+  "group": "cc-9",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/wamberal-beach"
+ },
+ {
+  "n": "Wamberal Beach · north of Surfers Rd",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.4265105,
+   151.4522968
+  ],
+  "g": [
+   1,
+   [
     [
      -33.421269,
      151.457516
@@ -45463,140 +46436,12 @@
      151.447042
     ],
     [
-     -33.432933,
-     151.446103
+     -33.432149,
+     151.4467344
     ],
     [
-     -33.434607,
-     151.44503
-    ],
-    [
-     -33.436034,
-     151.444234
-    ],
-    [
-     -33.437921,
-     151.443613
-    ],
-    [
-     -33.438846,
-     151.44335
-    ],
-    [
-     -33.440993,
-     151.443139
-    ],
-    [
-     -33.441999,
-     151.443125
-    ],
-    [
-     -33.443094,
-     151.443345
-    ],
-    [
-     -33.442659,
-     151.442536
-    ],
-    [
-     -33.442433,
-     151.442356
-    ],
-    [
-     -33.441895,
-     151.442098
-    ],
-    [
-     -33.441512,
-     151.441511
-    ],
-    [
-     -33.441435,
-     151.441483
-    ],
-    [
-     -33.441348,
-     151.441209
-    ],
-    [
-     -33.441334,
-     151.441086
-    ],
-    [
-     -33.441372,
-     151.440978
-    ],
-    [
-     -33.441142,
-     151.44104
-    ],
-    [
-     -33.441187,
-     151.441301
-    ],
-    [
-     -33.441272,
-     151.4415
-    ],
-    [
-     -33.441385,
-     151.441607
-    ],
-    [
-     -33.441523,
-     151.441933
-    ],
-    [
-     -33.441893,
-     151.442182
-    ],
-    [
-     -33.44197,
-     151.44237
-    ],
-    [
-     -33.441959,
-     151.442485
-    ],
-    [
-     -33.441828,
-     151.442734
-    ],
-    [
-     -33.441063,
-     151.442808
-    ],
-    [
-     -33.440429,
-     151.442758
-    ],
-    [
-     -33.439382,
-     151.442964
-    ],
-    [
-     -33.438051,
-     151.443162
-    ],
-    [
-     -33.437764,
-     151.443339
-    ],
-    [
-     -33.436238,
-     151.443807
-    ],
-    [
-     -33.435806,
-     151.444039
-    ],
-    [
-     -33.43445,
-     151.444645
-    ],
-    [
-     -33.43257,
-     151.44584
+     -33.4320285,
+     151.4462361
     ],
     [
      -33.430995,
@@ -45751,80 +46596,115 @@
      151.45747
     ],
     [
-     -33.420472,
-     151.457849
+     -33.421138,
+     151.457954
     ],
     [
-     -33.419236,
-     151.459047
-    ],
-    [
-     -33.419077,
-     151.458978
-    ],
-    [
-     -33.418945,
-     151.459026
-    ],
-    [
-     -33.418589,
-     151.459917
-    ],
-    [
-     -33.418616,
-     151.460184
-    ],
-    [
-     -33.418572,
-     151.460333
-    ],
-    [
-     -33.418622,
-     151.460412
-    ],
-    [
-     -33.418705,
-     151.460436
-    ],
-    [
-     -33.418697,
-     151.460406
-    ],
-    [
-     -33.418729,
-     151.460408
-    ],
-    [
-     -33.418782,
-     151.460452
-    ],
-    [
-     -33.418806,
-     151.46044
-    ],
-    [
-     -33.41878,
-     151.460198
-    ],
-    [
-     -33.41911,
-     151.460097
+     -33.421269,
+     151.457516
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Check between Terrigal Lagoon and Surfers Road. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Wamberal Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/wamberal-lagoon-nature-reserve",
+  "method": "Estimated sand boundary · check signs",
+  "d": "No dogs outside the signed southern section. Keep off the surf club approach and nature reserve.",
+  "a": "Wamberal Beach",
+  "defaultBan": true,
+  "group": "cc-9",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/wamberal-beach"
  },
  {
-  "n": "Forresters Beach",
+  "n": "Forresters Beach · central steps",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.412241,
-   151.465778
+   -33.412731,
+   151.4653774
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.4134716,
+     151.464277
+    ],
+    [
+     -33.412811,
+     151.464997
+    ],
+    [
+     -33.412651,
+     151.465041
+    ],
+    [
+     -33.411758,
+     151.465791
+    ],
+    [
+     -33.4114545,
+     151.4660673
+    ],
+    [
+     -33.4118694,
+     151.4666022
+    ],
+    [
+     -33.412022,
+     151.466403
+    ],
+    [
+     -33.41246,
+     151.465936
+    ],
+    [
+     -33.413489,
+     151.465176
+    ],
+    [
+     -33.4138793,
+     151.4647964
+    ],
+    [
+     -33.4134716,
+     151.464277
+    ]
+   ]
+  ],
+  "ccSite": "Forresters Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use only the signed middle sand between the Crystal Street / Kalakau access and the northern steps towards Henrys Road. Both ends are outside the exercise area. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Forresters Beach Crystal St North steps",
+  "landmarks": [
+   [
+    "Crystal St",
+    -33.413482,
+    151.464278
+   ],
+   [
+    "North steps",
+    -33.411327,
+    151.466183
+   ]
+  ],
+  "boundaryRef": "https://www.travelnuity.com/dog-friendly-beaches-central-coast/",
+  "group": "cc-10",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/forresters-beach",
+  "oldKey": "Forresters Beach|-33.412241,151.465778"
+ },
+ {
+  "n": "Forresters Beach · south of Crystal St",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.415194,
+   151.4628114
   ],
   "g": [
    1,
@@ -45854,16 +46734,68 @@
      151.463238
     ],
     [
-     -33.412811,
-     151.464997
+     -33.4134716,
+     151.464277
     ],
     [
-     -33.412651,
-     151.465041
+     -33.4138793,
+     151.4647964
     ],
     [
-     -33.411758,
-     151.465791
+     -33.414141,
+     151.464542
+    ],
+    [
+     -33.414476,
+     151.463798
+    ],
+    [
+     -33.415002,
+     151.463329
+    ],
+    [
+     -33.415248,
+     151.463012
+    ],
+    [
+     -33.416005,
+     151.462664
+    ],
+    [
+     -33.416567,
+     151.462639
+    ],
+    [
+     -33.416944,
+     151.462135
+    ]
+   ]
+  ],
+  "ccSite": "Forresters Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Forresters Beach",
+  "defaultBan": true,
+  "group": "cc-10",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/forresters-beach"
+ },
+ {
+  "n": "Forresters Beach · north of steps",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.4096945,
+   151.4693072
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.4114545,
+     151.4660673
     ],
     [
      -33.41121,
@@ -45946,102 +46878,40 @@
      151.467318
     ],
     [
-     -33.412022,
-     151.466403
+     -33.4118694,
+     151.4666022
     ],
     [
-     -33.41246,
-     151.465936
-    ],
-    [
-     -33.413489,
-     151.465176
-    ],
-    [
-     -33.414141,
-     151.464542
-    ],
-    [
-     -33.414476,
-     151.463798
-    ],
-    [
-     -33.415002,
-     151.463329
-    ],
-    [
-     -33.415248,
-     151.463012
-    ],
-    [
-     -33.416005,
-     151.462664
-    ],
-    [
-     -33.416567,
-     151.462639
-    ],
-    [
-     -33.416944,
-     151.462135
+     -33.4114545,
+     151.4660673
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Council lists a dog-friendly area here (Kalakau Avenue). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
-  "region": "Central Coast",
+  "ccSite": "Forresters Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Forresters Beach",
+  "defaultBan": true,
+  "group": "cc-10",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/forresters-beach"
  },
  {
-  "n": "Shelly Beach",
+  "n": "Shelly Beach · North Shelly",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.372688,
-   151.488275
+   -33.369375,
+   151.4914303
   ],
   "g": [
    1,
    [
     [
-     -33.364011,
-     151.499314
-    ],
-    [
-     -33.364515,
-     151.49903
-    ],
-    [
-     -33.365305,
-     151.498214
-    ],
-    [
-     -33.365834,
-     151.49757
-    ],
-    [
-     -33.366129,
-     151.49703
-    ],
-    [
-     -33.366268,
-     151.49611
-    ],
-    [
-     -33.366623,
-     151.495017
-    ],
-    [
-     -33.366913,
-     151.494517
-    ],
-    [
-     -33.367288,
-     151.494194
+     -33.3673084,
+     151.4941833
     ],
     [
      -33.367564,
@@ -46062,6 +46932,107 @@
     [
      -33.369782,
      151.491244
+    ],
+    [
+     -33.3721568,
+     151.4890271
+    ],
+    [
+     -33.3718816,
+     151.4885619
+    ],
+    [
+     -33.371858,
+     151.488555
+    ],
+    [
+     -33.371654,
+     151.488709
+    ],
+    [
+     -33.37062,
+     151.490068
+    ],
+    [
+     -33.369823,
+     151.490856
+    ],
+    [
+     -33.369532,
+     151.491075
+    ],
+    [
+     -33.369218,
+     151.491208
+    ],
+    [
+     -33.369192,
+     151.491527
+    ],
+    [
+     -33.368218,
+     151.492395
+    ],
+    [
+     -33.367573,
+     151.49311
+    ],
+    [
+     -33.366905,
+     151.493456
+    ],
+    [
+     -33.366689,
+     151.493171
+    ],
+    [
+     -33.3665986,
+     151.4932937
+    ],
+    [
+     -33.3673084,
+     151.4941833
+    ]
+   ]
+  ],
+  "ccSite": "Shelly Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "From the northern golf course walkway off Shelly Beach Road to the stairs opposite Swadling Reserve. Use the sand only. This does not include Toowoon Bay. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "Shelly Beach Golf course path Swadling stairs",
+  "landmarks": [
+   [
+    "Golf course path",
+    -33.372056,
+    151.488563
+   ],
+   [
+    "Swadling stairs",
+    -33.366849,
+    151.493606
+   ]
+  ],
+  "group": "cc-11",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/shelly-beach-0",
+  "oldKey": "Shelly Beach|-33.372688,151.488275"
+ },
+ {
+  "n": "Shelly Beach · surf club end",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.376752,
+   151.4863538
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.3721568,
+     151.4890271
     ],
     [
      -33.37273,
@@ -46204,48 +47175,80 @@
      151.488591
     ],
     [
-     -33.371858,
-     151.488555
+     -33.3718816,
+     151.4885619
     ],
     [
-     -33.371654,
-     151.488709
+     -33.3721568,
+     151.4890271
+    ]
+   ]
+  ],
+  "ccSite": "Shelly Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Shelly Beach",
+  "defaultBan": true,
+  "group": "cc-11",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/shelly-beach-0"
+ },
+ {
+  "n": "Shelly Beach · beyond Swadling stairs",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.3655415,
+   151.4976265
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.364011,
+     151.499314
     ],
     [
-     -33.37062,
-     151.490068
+     -33.364515,
+     151.49903
     ],
     [
-     -33.369823,
-     151.490856
+     -33.365305,
+     151.498214
     ],
     [
-     -33.369532,
-     151.491075
+     -33.365834,
+     151.49757
     ],
     [
-     -33.369218,
-     151.491208
+     -33.366129,
+     151.49703
     ],
     [
-     -33.369192,
-     151.491527
+     -33.366268,
+     151.49611
     ],
     [
-     -33.368218,
-     151.492395
+     -33.366623,
+     151.495017
     ],
     [
-     -33.367573,
-     151.49311
+     -33.366913,
+     151.494517
     ],
     [
-     -33.366905,
-     151.493456
+     -33.367288,
+     151.494194
     ],
     [
-     -33.366689,
-     151.493171
+     -33.3673084,
+     151.4941833
+    ],
+    [
+     -33.3665986,
+     151.4932937
     ],
     [
      -33.366428,
@@ -46301,19 +47304,24 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Check the signed exercise area. Check the north end near Toowoon Bay. Access outside its limits is not confirmed.",
-  "region": "Central Coast",
+  "ccSite": "Shelly Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "method": "Estimated sand boundary · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "Shelly Beach",
+  "defaultBan": true,
+  "group": "cc-11",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/shelly-beach-0"
  },
  {
   "n": "Terrigal Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.444988,
-   151.443939
+   -33.4449875,
+   151.4439389
   ],
   "g": [
    1,
@@ -46500,19 +47508,25 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Terrigal Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "method": "Estimated sand boundary · check signs",
+  "d": "Terrigal bathing beach is separate from Terrigal Haven reserve and the signed Wamberal sand across the lagoon. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Terrigal Beach",
+  "defaultBan": true,
+  "group": "cc-12",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/terrigal-beach",
+  "oldKey": "Terrigal Beach|-33.444988,151.443939"
  },
  {
   "n": "Spoon Bay Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.419997,
-   151.458766
+   -33.419968,
+   151.4587825
   ],
   "g": [
    1,
@@ -46619,19 +47633,26 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Spoon Bay Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/wamberal-lagoon-nature-reserve",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Spoon Bay is separate from the Wamberal dog section. Pets are also excluded from Wamberal Lagoon Nature Reserve. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Spoon Bay Beach",
+  "defaultBan": true,
+  "group": "cc-13",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/wamberal-lagoon-nr-spoon-bay-track",
+  "oldKey": "Spoon Bay Beach|-33.419997,151.458766"
  },
  {
   "n": "Bateau Bay Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
    -33.384006,
-   151.483102
+   151.4831022
   ],
   "g": [
    1,
@@ -46738,19 +47759,26 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Bateau Bay Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/wyrrabalong-national-park/visitor-info",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Bateau Bay Reserve at Fishermans Bend is inland. Its designation does not cover Bateau Bay Beach. Pets are excluded from the national park. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Bateau Bay Beach",
+  "defaultBan": true,
+  "group": "cc-14",
+  "siteRef": "https://www.centralcoast.nsw.gov.au/recreation/recreational-area/bateau-bay-reserve",
+  "oldKey": "Bateau Bay Beach|-33.384006,151.483102"
  },
  {
   "n": "Jenny Dixon Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
    -33.270919,
-   151.563481
+   151.5634805
   ],
   "g": [
    1,
@@ -46817,316 +47845,423 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Jenny Dixon Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Jenny Dixon sand is separate from the foreshore reserve. The rule here covers the beach only. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Jenny Dixon Beach",
+  "defaultBan": true,
+  "group": "cc-15",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/jenny-dixon-reserve",
+  "oldKey": "Jenny Dixon Beach|-33.270919,151.563481"
  },
  {
   "n": "Hargraves Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.267642,
-   151.562976
+   -33.262185,
+   151.5618747
   ],
   "g": [
    1,
    [
     [
-     -33.267238,
-     151.562655
+     -33.25689,
+     151.5626
     ],
     [
-     -33.267186,
-     151.562865
+     -33.25745,
+     151.5627
     ],
     [
-     -33.267477,
-     151.563041
+     -33.25838,
+     151.56243
     ],
     [
-     -33.267876,
-     151.563437
+     -33.25895,
+     151.5621
     ],
     [
-     -33.268002,
-     151.563439
+     -33.25944,
+     151.5618
     ],
     [
-     -33.268024,
-     151.563342
+     -33.2602,
+     151.56163
     ],
     [
-     -33.267989,
-     151.563193
+     -33.2613,
+     151.56156
     ],
     [
-     -33.267545,
-     151.562637
+     -33.2628,
+     151.56162
     ],
     [
-     -33.267429,
-     151.56268
+     -33.26446,
+     151.56172
     ],
     [
-     -33.267238,
-     151.562655
+     -33.26573,
+     151.56186
+    ],
+    [
+     -33.26662,
+     151.56219
+    ],
+    [
+     -33.26745,
+     151.56297
+    ],
+    [
+     -33.26794,
+     151.56337
+    ],
+    [
+     -33.26785,
+     151.56344
+    ],
+    [
+     -33.26702,
+     151.56288
+    ],
+    [
+     -33.26631,
+     151.56252
+    ],
+    [
+     -33.26548,
+     151.56229
+    ],
+    [
+     -33.26429,
+     151.56224
+    ],
+    [
+     -33.26288,
+     151.56217
+    ],
+    [
+     -33.26157,
+     151.56214
+    ],
+    [
+     -33.26043,
+     151.56224
+    ],
+    [
+     -33.25956,
+     151.56274
+    ],
+    [
+     -33.2587,
+     151.56318
+    ],
+    [
+     -33.25755,
+     151.56353
+    ],
+    [
+     -33.25686,
+     151.56343
+    ],
+    [
+     -33.25689,
+     151.5626
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Hargraves Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Hargraves sand is south of the approved Lakes Beach strip. No permission extends from that strip. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Hargraves Beach",
+  "defaultBan": true,
+  "group": "cc-16",
+  "oldKey": "Hargraves Beach|-33.267642,151.562976"
  },
  {
   "n": "Toowoon Bay",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.362692,
-   151.503857
+   -33.360467,
+   151.5001837
   ],
   "g": [
-   0,
+   1,
    [
     [
-     -33.364765,
-     151.498772
+     -33.3630937,
+     151.4998627
     ],
     [
-     -33.364515,
-     151.49903
+     -33.3619821,
+     151.5001202
     ],
     [
-     -33.364011,
-     151.499314
+     -33.3599918,
+     151.4998842
     ],
     [
-     -33.363735,
-     151.499331
+     -33.359185,
+     151.4999486
     ],
     [
-     -33.363602,
-     151.499461
+     -33.357912,
+     151.5006138
     ],
     [
-     -33.363626,
-     151.499722
+     -33.3569975,
+     151.5017081
     ],
     [
-     -33.363695,
-     151.499893
+     -33.357123,
+     151.5022445
     ],
     [
-     -33.363473,
-     151.499976
+     -33.3578761,
+     151.5010858
     ],
     [
-     -33.363177,
-     151.499852
+     -33.3592746,
+     151.5003348
     ],
     [
-     -33.362698,
-     151.500112
+     -33.3609421,
+     151.5004636
     ],
     [
-     -33.362432,
-     151.500797
+     -33.3618745,
+     151.5010429
     ],
     [
-     -33.362446,
-     151.501424
+     -33.3623586,
+     151.5018583
     ],
     [
-     -33.362733,
-     151.502464
+     -33.3624482,
+     151.5007854
     ],
     [
-     -33.363078,
-     151.502387
+     -33.3628068,
+     151.5001417
     ],
     [
-     -33.36333,
-     151.502169
-    ],
-    [
-     -33.363518,
-     151.502263
-    ],
-    [
-     -33.363449,
-     151.502518
-    ],
-    [
-     -33.362624,
-     151.503978
-    ],
-    [
-     -33.362683,
-     151.504244
-    ],
-    [
-     -33.362486,
-     151.504445
-    ],
-    [
-     -33.361898,
-     151.504314
-    ],
-    [
-     -33.361355,
-     151.503877
-    ],
-    [
-     -33.361113,
-     151.503422
-    ],
-    [
-     -33.361089,
-     151.503085
-    ],
-    [
-     -33.361232,
-     151.502919
-    ],
-    [
-     -33.361632,
-     151.502961
-    ],
-    [
-     -33.362081,
-     151.502919
-    ],
-    [
-     -33.362358,
-     151.50263
-    ],
-    [
-     -33.362285,
-     151.501887
-    ],
-    [
-     -33.361885,
-     151.501026
-    ],
-    [
-     -33.361461,
-     151.500684
-    ],
-    [
-     -33.36094,
-     151.500441
-    ],
-    [
-     -33.359991,
-     151.500318
+     -33.3630937,
+     151.4998627
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Toowoon Bay",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "The beach in Toowoon Bay is beyond North Shelly. Do not continue with a dog across the rock platform. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Toowoon Bay",
+  "defaultBan": true,
+  "group": "cc-17",
+  "siteRef": "https://cdn.centralcoast.nsw.gov.au/recreation/recreational-area/toowoon-bay",
+  "oldKey": "Toowoon Bay|-33.362692,151.503857"
  },
  {
   "n": "The Entrance",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.345543,
-   151.503828
+   -33.347304,
+   151.5033089
   ],
   "g": [
-   0,
+   1,
    [
     [
+     -33.3451972,
+     151.5018113
+    ],
+    [
+     -33.3455917,
+     151.5023263
+    ],
+    [
+     -33.3461834,
+     151.5029057
+    ],
+    [
+     -33.3468289,
+     151.5030988
+    ],
+    [
+     -33.3476895,
+     151.5029271
+    ],
+    [
+     -33.3484426,
+     151.5026052
+    ],
+    [
+     -33.3492673,
+     151.5027984
+    ],
+    [
      -33.349608,
-     151.503631
+     151.5030988
     ],
     [
-     -33.348809,
-     151.50311
+     -33.349357,
+     151.503485
     ],
     [
-     -33.348461,
-     151.503077
+     -33.3487832,
+     151.5030559
     ],
     [
-     -33.346896,
-     151.503592
+     -33.347564,
+     151.5034421
     ],
     [
-     -33.346695,
-     151.503847
+     -33.347044,
+     151.5037854
     ],
     [
-     -33.346513,
-     151.504245
+     -33.3467751,
+     151.5033348
     ],
     [
-     -33.346043,
-     151.504435
+     -33.3459503,
+     151.5030559
     ],
     [
-     -33.345613,
-     151.504259
+     -33.3453945,
+     151.5022405
     ],
     [
-     -33.345522,
-     151.50391
-    ],
-    [
-     -33.345769,
-     151.503076
-    ],
-    [
-     -33.345631,
-     151.502383
-    ],
-    [
-     -33.345483,
-     151.502345
-    ],
-    [
-     -33.344906,
-     151.502457
-    ],
-    [
-     -33.34474,
-     151.503111
-    ],
-    [
-     -33.344094,
-     151.503917
-    ],
-    [
-     -33.34327,
-     151.504201
-    ],
-    [
-     -33.342953,
-     151.504188
+     -33.3451972,
+     151.5018113
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "The Entrance",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "The Entrance town beach is south of the channel. The signed dog exercise area is across the channel at The Entrance North. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "The Entrance",
+  "defaultBan": true,
+  "group": "cc-18",
+  "oldKey": "The Entrance|-33.345543,151.503828"
  },
  {
-  "n": "North Entrance Beach",
+  "n": "North Entrance Beach · Stewart St to Wyuna Ave",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "G",
   "p": [
-   -33.328448,
-   151.511488
+   -33.329565,
+   151.5108244
+  ],
+  "g": [
+   1,
+   [
+    [
+     -33.332183,
+     151.508063
+    ],
+    [
+     -33.33129,
+     151.50874
+    ],
+    [
+     -33.330737,
+     151.509128
+    ],
+    [
+     -33.329883,
+     151.509881
+    ],
+    [
+     -33.329247,
+     151.510637
+    ],
+    [
+     -33.328528,
+     151.511145
+    ],
+    [
+     -33.327039,
+     151.512482
+    ],
+    [
+     -33.327482,
+     151.513246
+    ],
+    [
+     -33.32837,
+     151.51246
+    ],
+    [
+     -33.329161,
+     151.51177
+    ],
+    [
+     -33.330214,
+     151.510779
+    ],
+    [
+     -33.331366,
+     151.509908
+    ],
+    [
+     -33.332619,
+     151.50894
+    ],
+    [
+     -33.332183,
+     151.508063
+    ]
+   ]
+  ],
+  "ccSite": "North Entrance Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Use the sand between the Stewart Street and Wyuna Avenue beach tracks, north of the surf club. No extension to Magenta. Stay between the signs on the sand. Keep dogs on lead on permitted approaches.",
+  "a": "North Entrance Beach Stewart St Wyuna Ave The Entrance North",
+  "landmarks": [
+   [
+    "Stewart St",
+    -33.332183,
+    151.508063
+   ],
+   [
+    "Wyuna Ave",
+    -33.327039,
+    151.512482
+   ]
+  ],
+  "group": "cc-19",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/entrance-north-beach",
+  "oldKey": "North Entrance Beach|-33.328448,151.511488"
+ },
+ {
+  "n": "North Entrance Beach · towards the surf club",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.332876,
+   151.5079565
   ],
   "g": [
    0,
@@ -47136,12 +48271,36 @@
      151.507484
     ],
     [
-     -33.329946,
-     151.510142
-    ],
+     -33.33238,
+     151.508429
+    ]
+   ]
+  ],
+  "ccSite": "North Entrance Beach",
+  "checked": "28 Dec 2026",
+  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "North Entrance Beach The Entrance North",
+  "defaultBan": true,
+  "group": "cc-19",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/entrance-north-beach"
+ },
+ {
+  "n": "North Entrance Beach · north of Wyuna Ave",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
+  "p": [
+   -33.3254234,
+   151.5142137
+  ],
+  "g": [
+   0,
+   [
     [
-     -33.328522,
-     151.511423
+     -33.327275,
+     151.51288
     ],
     [
      -33.324733,
@@ -47153,22 +48312,24 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Council lists a dog-friendly area here (Hutton Road). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
-  "region": "Central Coast",
+  "ccSite": "North Entrance Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Beach location only · limits unverified",
-  "a": "",
-  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
-  "partial": true,
-  "checked": "28 Dec 2026"
+  "method": "Estimated shoreline · check signs",
+  "d": "Outside the signed dog beach. The Council beach prohibition applies here, even on lead. Follow the posted limits.",
+  "a": "North Entrance Beach The Entrance North",
+  "defaultBan": true,
+  "group": "cc-19",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/entrance-north-beach"
  },
  {
   "n": "Magenta Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.312331,
-   151.528551
+   -33.3123311,
+   151.5285514
   ],
   "g": [
    0,
@@ -47199,144 +48360,110 @@
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Magenta Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated shoreline · check signs",
+  "d": "Magenta Shores is north of the Wyuna Avenue limit. The North Entrance exercise zone ends before this beach. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Magenta Beach",
+  "defaultBan": true,
+  "group": "cc-20",
+  "oldKey": "Magenta Beach|-33.312331,151.528551"
  },
  {
   "n": "Soldiers Beach",
+  "s": "CC",
+  "region": "Central Coast",
+  "k": "R",
   "p": [
-   -33.289554,
-   151.568618
+   -33.2929047,
+   151.5628047
   ],
   "g": [
-   0,
+   1,
    [
     [
-     -33.29044,
-     151.56573
+     -33.2957555,
+     151.5622149
     ],
     [
-     -33.289901,
-     151.566849
+     -33.2948411,
+     151.5620433
     ],
     [
-     -33.289492,
-     151.568091
+     -33.2936756,
+     151.5621076
     ],
     [
-     -33.289567,
-     151.568729
+     -33.2924385,
+     151.5627299
     ],
     [
-     -33.28968,
-     151.568669
+     -33.291291,
+     151.5638886
     ],
     [
-     -33.289745,
-     151.56869
+     -33.2901434,
+     151.5653263
     ],
     [
-     -33.289834,
-     151.568675
+     -33.2894083,
+     151.5672146
     ],
     [
-     -33.289883,
-     151.568746
+     -33.2891752,
+     151.5684162
     ],
     [
-     -33.289855,
-     151.568825
+     -33.2895518,
+     151.5687381
     ],
     [
-     -33.289896,
-     151.568899
+     -33.2897311,
+     151.5681802
     ],
     [
-     -33.289839,
-     151.568997
+     -33.2905917,
+     151.5664636
     ],
     [
-     -33.289879,
-     151.569033
+     -33.291273,
+     151.5650688
     ],
     [
-     -33.289815,
-     151.569173
+     -33.292295,
+     151.5635882
     ],
     [
-     -33.289998,
-     151.568959
+     -33.2933708,
+     151.5627514
     ],
     [
-     -33.290026,
-     151.568994
+     -33.2945184,
+     151.5623651
     ],
     [
-     -33.289969,
-     151.569091
+     -33.2955942,
+     151.5625583
     ],
     [
-     -33.289975,
-     151.569158
-    ],
-    [
-     -33.289822,
-     151.569327
-    ],
-    [
-     -33.289837,
-     151.569407
-    ],
-    [
-     -33.289622,
-     151.569581
-    ],
-    [
-     -33.289668,
-     151.569774
-    ],
-    [
-     -33.289587,
-     151.569927
-    ],
-    [
-     -33.289605,
-     151.57003
-    ],
-    [
-     -33.289573,
-     151.570065
-    ],
-    [
-     -33.289491,
-     151.57005
-    ],
-    [
-     -33.289416,
-     151.570281
-    ],
-    [
-     -33.289483,
-     151.570258
-    ],
-    [
-     -33.289565,
-     151.570272
+     -33.2957555,
+     151.5622149
     ]
    ]
   ],
-  "k": "U",
-  "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
-  "region": "Central Coast",
+  "ccSite": "Soldiers Beach",
+  "checked": "28 Dec 2026",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "more": "https://cdn.centralcoast.nsw.gov.au/sites/default/files/14_Part-C_2-Section-16_17_18-Wyong-CZMP.pdf#page=66",
+  "method": "Estimated sand boundary · check signs",
+  "d": "Soldiers Beach is separate from the signed Budgewoi / Lakes Beach exercise stretch farther north. No beach exercise designation identified. Council excludes dogs from undesignated sand, including on lead.",
+  "a": "Soldiers Beach",
+  "defaultBan": true,
+  "group": "cc-21",
+  "siteRef": "https://legacy.centralcoast.nsw.gov.au/recreation/recreational-area/soldiers-beach",
+  "oldKey": "Soldiers Beach|-33.289554,151.568618"
  },
  {
   "n": "Budgewoi Beach · Lakes Beach",

@@ -102,6 +102,9 @@ body:has(#positionStatus:not([hidden])) .hint{visibility:hidden}
 .sponsor strong{display:block;margin:3px 0}
 .sponsor small:first-child{letter-spacing:.06em;text-transform:uppercase;font-weight:700;font-size:12px}
 @media(max-height:740px) and (max-width:559px){#home{display:none}}
+.landmarks{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.landmarks button{color:var(--accent);background:var(--bg);border-radius:12px;padding:0 11px;font-size:14px}
+.landmarks button:before{content:'◎ ';font-weight:700}
 </style>
 <div id=map><div id=bases role=group aria-label="Map style"><button>Satellite</button><button>Road</button><button>Offline</button></div><div id=notice></div><div id=credit></div></div><div class=hint id=hint></div><div id=positionStatus role=status hidden></div>
 <div class=tools><button id=mapSearch aria-label="Search all regions" title="Search all regions"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6" stroke-linecap="round"/></svg></button><button id=loc aria-label="My position">◎</button><button id=home aria-label="Show all regions">⌂</button><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button></div>

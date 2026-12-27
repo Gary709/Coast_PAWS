@@ -64,12 +64,27 @@ for(const [n,t,k] of [
  ['Werri Beach','2026-12-19T17:00:00+11:00','U']
 ])assert.equal(now(n,t),k,n+' '+t)
 console.log('North extension:',north.length,'records and 12 additional schedule cases')
-assert.equal(north.length,257)
-assert.equal(north.filter(z=>z.k==='U').length,40)
-assert.equal(zones.filter(z=>z.k==='U').length,48)
-const checked=north.filter(z=>z.checked==='28 Dec 2026')
+assert.equal(north.length,277)
+assert.equal(north.filter(z=>z.k==='U').length,21)
+assert.equal(zones.filter(z=>z.k==='U').length,29)
+const checked=north.filter(z=>z.checked==='28 Dec 2026'&&!z.ccSite)
 assert.equal(checked.filter(z=>z.k==='R').length,10)
-assert.equal(checked.filter(z=>z.partial&&z.k==='U'&&z.more).length,6)
+const reviewed=north.filter(z=>z.ccSite)
+assert.equal(reviewed.length,42)
+assert.equal(new Set(reviewed.map(z=>z.ccSite)).size,22)
+assert.equal(new Set(reviewed.map(z=>z.oldKey).filter(Boolean)).size,22)
+assert.equal(reviewed.filter(z=>z.k==='R'&&z.defaultBan).length,27)
+assert.equal(reviewed.filter(z=>z.k==='G').length,12)
+assert.deepEqual(reviewed.filter(z=>z.k==='U').map(z=>z.ccSite).sort(),
+ ['Ettalong Beach','Putty Beach · Killcare','Wamberal Beach'].sort())
+for(const z of reviewed){
+ assert(z.url.includes('centralcoast.nsw.gov.au')&&z.method.includes('Estimated'))
+ const [ring,points]=z.g
+ assert(points.length>1)
+ for(const [lat,lng] of [z.p,...points])assert(lat>-33.57&&lat<-33.25&&lng>151.26&&lng<151.58,z.n)
+ if(ring)assert.deepEqual(points[0],points[points.length-1],z.n)
+ if(z.k==='G')assert(ring&&z.landmarks.length&&(z.siteRef||z.more),z.n)
+}
 assert.equal(checked.filter(z=>z.region==='Kiama'&&z.k==='R').length,7)
 assert.equal(new Set(north.map(z=>z.region)).size,8)
 assert.equal(north.filter(z=>z.group==='north-birubi').map(z=>z.k).join(''),'RUBUY')
@@ -104,7 +119,7 @@ for(const [n,t,k] of [
 ])assert.equal(now(n,t),k,n+' '+t)
 const app=fs.readFileSync('dist/app.js','utf8')
 const inRegion=vm.runInNewContext(app.slice(app.indexOf('function inRegion'),app.indexOf('function overview'))+';(r,z)=>{region=r;return inRegion(z)}')
-for(const [r,total] of [[0,503],[1,246],[4,146]])assert.equal(zones.filter(z=>inRegion(r,z)).length,total)
+for(const [r,total] of [[0,523],[1,246],[4,146]])assert.equal(zones.filter(z=>inRegion(r,z)).length,total)
 console.log('Sydney and Botany Bay: region filters, access classes and 11 additional time cases passed')
 
 const reviewed25=sydney.filter(z=>z.review25)
