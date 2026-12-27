@@ -18,7 +18,7 @@ In dist/zones.json, prepend a changes entry for each verified update. Supply a u
 
 ## Coverage
 
-The combined pilot has 503 records including 495 mapped sections and 20,612 road segments. Choose Greater Sydney in the region selector. Search for Botany Bay to narrow the map to the bay. [Northern checklist](North.md) covers 257 records across 8 regional groups, including 50 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
+The combined pilot has 503 records including 495 mapped sections and 20,612 road segments. Regions focus the camera and narrow the list. Pan anywhere to see all mapped regions. Search across regions, then tap a result or press Search to fit matches. Try Botany Bay or off-leash Sydney. [Northern checklist](North.md) covers 257 records across 8 regional groups, including 40 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
 
 ## Greater Sydney
 
@@ -57,3 +57,11 @@ The last four commands work without PyMuPDF. Keep the existing land array in dat
 - Roads, northern coastline in water.js and beach footprints adapted from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [Geofabrik NSW](https://download.geofabrik.de/australia-oceania/australia/new-south-wales/). OSM-derived geography in streets.js, water.js (northernLand and harbourWater) and zones.json is available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Separate council guidance and third-party material retain their own terms. Four Greater Sydney beach shapes are clipped to the NSW NPWS estate. See the review for the limits of those intersections.
 - Land adapted from [ABS ASGS 2025](https://geo.abs.gov.au/arcgis/rest/services/ASGS2025/LGA/FeatureServer/0), water and shoreline from [NSW DCS Spatial Services](https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Water_Theme/FeatureServer), selected place names from [GeoNames](https://www.geonames.org/), regional subsets under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Online [NSW Imagery Basemap](https://portal.spatial.nsw.gov.au/client/services?id=c04ce33be7a04a7884f786f5beb20b19) includes © Airbus DS 2025 via DCCEEW. [NSW Base Map](https://maps.six.nsw.gov.au/arcgis/rest/services/public/NSW_Base_Map/MapServer) © Department of Customer Service. No imagery tiles are bundled. See dist/Leaflet-LICENSE.txt for Leaflet 1.9.4.
+
+## Search and local sponsorship
+
+Search is offline. Place names, aliases, rules and status phrases are indexed locally. Exact place names rank first. The map retains surrounding safety information when searching. The list renders 32 entries at a time.
+
+The default placement list in `dist/sponsors.js` is empty. Add only approved offers as objects with `name`, `description`, an HTTPS `url` and `terms` (an array of exact search phrases). Rebuild with the usual pack command. One explicitly labelled Sponsored card may appear above matching search results, separate from Council rules. No impressions, location or search history are sent to advertisers. External links require connectivity.
+
+The 28 December check resolved 10 previously unverified records. Of the remaining 48 across the atlas, six have a Council-listed dog area with unconfirmed boundaries. Their map footprints stay grey. See [North.md](North.md) for the individual sources.

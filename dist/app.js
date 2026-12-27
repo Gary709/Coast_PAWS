@@ -8,7 +8,7 @@ for(const [id,slug] of Object.entries({EC:'cullendulla-creek-nature-reserve',AA:
 sources.D='https://www.defence.gov.au/sites/default/files/2022-12/beecroft-brochure.pdf#page=4'
 for(const [code,park] of Object.entries({T:'murramarang',ET:'murramarang',EA:'eurobodalla',F:'meroo'}))sources[code]='https://www.nationalparks.nsw.gov.au/visit-a-park/parks/'+park+'-national-park/visitor-info'
 const effective=z=>z.s==='M'?statusAt(z):z.k
-const label=z=>z.conditional?(z.sydney?'Lead where permitted':'On-leash if public'):labels[effective(z)]
+const label=z=>z.partial?'Dog area listed · check limits':z.conditional?(z.sydney?'Lead where permitted':'On-leash if public'):labels[effective(z)]
 const [hash,style]=location.hash.slice(1).split('-')
 const m=L.map('map',{zoomControl:false,attributionControl:false,preferCanvas:true,minZoom:7,maxZoom:19,zoomSnap:.25}).setView([-35.832,150.19],14)
 m.createPane('baseLocal').style.zIndex=250
@@ -30,21 +30,51 @@ towns.push(['Botany Bay',-33.979,151.189],['Kurnell',-34.014,151.21],['La Perous
 let changedOnly=false,region=0,filter='',saved=false,selected=null,gps,favs=[],visible=[]
 try{favs=JSON.parse(localStorage.coastFavs||'[]')}catch{}
 const dot=k=>'<i style="--c:'+colors[k]+'"></i>',area=z=>z.region||regions[z.s.startsWith('E')?2:3]
-const key=z=>z.n+'|'+z.p,group=z=>zones.filter(v=>z.group?v.group===z.group:String(v.p)===String(z.p))
+const key=z=>z.n+'|'+z.p
+const byGroup=new Map(),byPoint=new Map()
+for(const z of zones){
+ for(const [index,k] of [[byPoint,String(z.p)],[byGroup,z.group]]){
+  if(!k)continue
+  if(!index.has(k))index.set(k,[])
+  index.get(k).push(z)
+ }
+}
+const group=z=>z.group?byGroup.get(z.group):byPoint.get(String(z.p))
+const mixedZones=new Set(zones.filter(z=>new Set(group(z).map(v=>v.k)).size>1))
+const normalize=t=>t.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim()
+const searchIndex=new Map(zones.map(z=>{
+ const name=normalize(z.n)
+ return [z,{name,terms:[name,name.replaceAll(' ',''),normalize([z.a,area(z),label(z)].join(' ')),normalize(z.d)].join(' ')}]
+}))
+// Only explicit filters affect map coverage. Neither the list nor a detail
+// selection owns the set of map layers.
+const mapOrder=[...zones].sort((a,b)=>'UDBGYR'.indexOf(a.k)-'UDBGYR'.indexOf(b.k))
+let mapped=mapOrder,mapKey='',paintedBounds,paintedZoom
+function updateMapScope(){
+ const detail=$('sheet').classList.contains('detail')
+ const next=detail?'all':[filter,changedOnly,saved?JSON.stringify(favs):'*'].join('|')
+ if(next===mapKey)return
+ mapKey=next
+ mapped=detail?mapOrder:mapOrder.filter(z=>(!filter||filter===effective(z))&&(!saved||favs.includes(key(z)))&&(!changedOnly||z.changes?.length))
+ paintedBounds=null
+ draw()
+}
+
 favs=favs.map(k=>{const z=zones.find(v=>v.oldKey===k);return z?key(z):k})
 const esc=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 function drawNames(){
+ const bounds=m.getBounds()
  names.clearLayers()
  const taken=[],usedNames=new Set()
  function stamp(n,p,town){
-  if(usedNames.has(n)||!m.getBounds().contains(p))return
+  if(usedNames.has(n)||!bounds.contains(p))return
   const pt=m.latLngToContainerPoint(p)
   if((pt.x>m.getSize().x-140&&pt.y<185&&n.length>8)||pt.x>m.getSize().x-73||pt.y<55||pt.y>m.getSize().y-34)return
   if(taken.some(t=>Math.abs(pt.y-t.y)<25&&Math.abs(pt.x-t.x)<145))return
   taken.push(pt);usedNames.add(n)
   L.marker(p,{interactive:false,keyboard:false,icon:L.divIcon({className:'label '+(town?'town':''),html:esc(n),iconAnchor:n.startsWith('Gate ')?[10,23]:town?[35,22]:[Math.max(-10,Math.ceil(n.length*7.8)+8+pt.x-m.getSize().x),9]})}).addTo(names)
  }
- const beach=visible.find(z=>z.group==='syd-km'&&z.k==='G')
+ const beach=mapped.find(z=>z.group==='syd-km'&&z.k==='G')
  if(beach&&m.getZoom()>=13&&m.getZoom()<17)stamp('Off-leash · 60–61',beach.p,false)
  if(m.getZoom()>=16){
   for(const [n,y,x] of [['Gate 60',-33.949403,151.166047],['Gate 61',-33.948726,151.166779],['Boat ramp',-34.00698,151.19222],['Groyne 4',-34.007,151.19425],['Wharf',-33.5904,151.3012]])stamp(n,[y,x],false)
@@ -58,7 +88,7 @@ function drawNames(){
  if(m.getZoom()>=14&&m.getCenter().distanceTo([-35.313,150.472])<2800){
   for(const [label,y,x] of [['BA8',-35.31028,150.4726],['BA3',-35.31453,150.472],['BA2',-35.31547,150.4721],['BA1',-35.31694,150.4725]])stamp(label,[y,x],false)
  }
- if(m.getZoom()>10)for(const z of visible)if(!(z.group==='syd-km'&&m.getZoom()>=13)&&!(z.botany&&m.getZoom()>=16&&z.group)&&!/boundary|National Park|Breakwall|nesting|park transition/.test(z.n))stamp(z.n.split(' ·')[0],z.p,false)
+ if(m.getZoom()>10)for(const z of mapped)if(!(z.group==='syd-km'&&m.getZoom()>=13)&&!(z.botany&&m.getZoom()>=16&&z.group)&&!/boundary|National Park|Breakwall|nesting|park transition/.test(z.n))stamp(z.n.split(' ·')[0],z.p,false)
 }
 
 function inRegion(z){
@@ -80,12 +110,19 @@ function draw(){
  if(!frame)frame=requestAnimationFrame(()=>{frame=0;paint()})
 }
 function paint(){
- const viewport=m.getBounds().pad(.4)
+ const bounds=m.getBounds(),zoom=m.getZoom()
+ if(paintedBounds&&paintedZoom===zoom&&paintedBounds.contains(bounds)){
+  drawNames()
+  return
+ }
+ const viewport=bounds.pad(.35)
+ paintedBounds=viewport
+ paintedZoom=zoom
  layer.clearLayers()
  let seen=new Set()
- for(const z of [...visible].sort((a,b)=>"UDBGYR".indexOf(a.k)-"UDBGYR".indexOf(b.k))){
+ for(const z of mapped){
   let color=colors[effective(z)],shape
-  if(z.g){
+  if(z.g&&zoom>=11){
    const polygon=z.g[0],detail=m.getZoom()>=12
    if(!boundsCache.has(z))boundsCache.set(z,L.latLngBounds(z.g[1]))
    if(!boundsCache.get(z).intersects(viewport))continue
@@ -101,14 +138,14 @@ function paint(){
   if((!z.g||m.getZoom()<12)&&viewport.contains(z.p)){
    if(seen.has(String(z.p)))continue
    seen.add(String(z.p))
-   const mixed=!filter&&new Set(group(z).map(v=>v.k)).size>1
+   const mixed=(!filter||!!selected)&&mixedZones.has(z)
    shape=L.circleMarker(z.p,{radius:m.getZoom()<10?4:8,weight:2,color:'#fff',fillColor:z.referenceOnly?'#757e89':mixed?'#263949':color,fillOpacity:1}).addTo(layer)
    shape.on('click',()=>show(z))
   }
  }
  // Short signed exercise stretches disappear under adjacent restrictions at overview scale.
- if(m.getZoom()<15)for(const z of visible){
-  if((z.group==='syd-km'&&m.getZoom()>=14)||!z.sydney||z.k!=='G'||!m.getBounds().contains(z.p))continue
+ if(zoom<15)for(const z of mapped){
+  if((z.group==='syd-km'&&m.getZoom()>=14)||!z.sydney||z.k!=='G'||!viewport.contains(z.p))continue
   L.circleMarker(z.p,{radius:m.getZoom()<10?5:8,weight:2,color:'#fff',fillColor:colors.G,fillOpacity:1})
    .addTo(layer).bindTooltip(esc(z.n)).on('click',()=>show(z))
  }
@@ -116,32 +153,65 @@ function paint(){
 }
 m.on('moveend',draw)
 let listDirty=false
-m.on('dragend',()=>{
+let panned=false
+m.on('dragstart',()=>{panned=true})
+m.on('moveend',()=>{
+ if(!panned)return
+ panned=false
  if(selected||$('sheet').classList.contains('detail'))return
  if($('sheet').hidden)listDirty=true
- else browse()
+ else browse(true)
 })
-function browse(){
+function browse(keepMatches=false){
+ if(keepMatches!==true)matchRings.clearLayers()
  listDirty=false
  selected=null
  $('sheet').classList.remove('detail')
- const normalize=t=>t.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim()
  const q=normalize($('q').value)
- visible=zones.filter(z=>inRegion(z)&&(!filter||filter===effective(z))&&(!saved||favs.includes(key(z)))&&normalize([z.n,z.a,z.d,area(z),z.n.replace(/[^a-z ]/gi,'')].join(' ')).includes(q))
+ const intent=q.match(/\b(off ?lea(?:sh|d)|on ?lea(?:sh|d)|no dogs|unverified|unknown)\b/)
+ const kind=!intent?'':intent[0].startsWith('off')?'G':intent[0].startsWith('on')?'B':intent[0]==='no dogs'?'R':'U'
+ const words=(intent?q.replace(intent[0],''):q).split(' ').filter(Boolean)
+ visible=zones.filter(z=>(!kind||effective(z)===kind)&&(q||inRegion(z))&&(!filter||filter===effective(z))&&(!saved||favs.includes(key(z)))&&(!q||words.every(word=>searchIndex.get(z).terms.includes(word))))
  const notices=visible.filter(z=>z.changes?.length)
  const unreadCount=notices.reduce((n,z)=>n+unread(z),0)
  if(changedOnly)visible=notices
  const centre=m.getCenter(),distance=new Map(visible.map(z=>[z,centre.distanceTo(z.p)]))
- visible.sort((a,b)=>(changedOnly?unread(b)-unread(a):0)||((region===4||q==='botany bay'||q==='sydney')&&!filter?Number(b.k==='G')-Number(a.k==='G'):0)||distance.get(a)-distance.get(b))
+ const rank=z=>{const name=searchIndex.get(z).name;return !q?0:name===q?0:name.startsWith(q+' ')?1:name.includes(q)?2:3}
+ visible.sort((a,b)=>rank(a)-rank(b)||(changedOnly?unread(b)-unread(a):0)||(((!q&&region===4)||q==='botany bay'||q==='sydney')&&!filter?Number(b.k==='G')-Number(a.k==='G'):0)||distance.get(a)-distance.get(b))
  $('saved').textContent=saved?'♥ Saved':'♡ Saved'
- $('regions').innerHTML='<select aria-label="Choose a region" onchange="switchTo(+this.value)">'+regions.map((r,i)=>'<option value="'+i+'" '+(region===i?'selected':'')+'>'+r+'</option>').join('')+'</select>'
- $('filters').innerHTML=['',...Object.keys(labels)].map((k,i)=>'<button aria-pressed="'+(filter===k)+'" onclick="choose('+i+')">'+(k?dot(k)+labels[k]:'All')+'</button>').join('')
- $('hint').innerHTML='<b>'+regions[region]+'</b><small>Dashed = conditional or unknown</small>'
+ if(!$('regions').firstChild){
+  $('regions').innerHTML='<select aria-label="Choose list region" onchange="switchTo(+this.value)">'+regions.map((r,i)=>'<option value="'+i+'">'+(i?r:'All regions')+'</option>').join('')+'</select>'
+  $('filters').innerHTML=['',...Object.keys(labels)].map((k,i)=>'<button onclick="choose('+i+')">'+(k?dot(k)+labels[k]:'All')+'</button>').join('')
+ }
+ $('regions').firstChild.value=region
+ $('regions').hidden=!!q
+ const keys=['',...Object.keys(labels)]
+ Array.from($('filters').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(filter===keys[i])))
+ $('hint').innerHTML='<b>'+(filter?labels[filter]:saved?'Saved':changedOnly?'Rule changes':'NSW Coast')+'</b><small>'+(q?'Search across all regions':region?'List · '+esc(regions[region]):'All regions')+'</small>'
  const changeButton=notices.length||changedOnly?'<button id=changes aria-pressed="'+changedOnly+'" onclick="toggleChanges()">'+(changedOnly?'‹ All results':'Rule changes')+'<span>'+(unreadCount?unreadCount+' unread · ':'')+notices.length+' sites</span></button>':''
- $('list').innerHTML=changeButton+'<small id=count>'+visible.length+' records · '+(visible.length?'Select a section for rules':'Try another name or filter')+'</small>'+visible.map((z,i)=>'<button class=row onclick="show(visible['+i+'])">'+dot(effective(z))+'<span>'+esc(z.n)+(z.changes?'<span class=badge>'+(unread(z)?'● Unread change':'Rule history')+'</span><small>'+esc(z.changes[0].date)+'</small>':'')+'<small>'+label(z)+' · '+area(z)+'</small></span></button>').join('')
+ const mapAction=q&&visible.length?'<button id=fitMatches onclick="fitResults()">Show on map</button>':''
+ $('list').innerHTML='<div class=bar><small id=count aria-live=polite>'+visible.length+(q?' results · All regions':' sections')+(visible.length?'':' · Try another name or clear filters')+'</small>'+mapAction+'</div>'+sponsorCard(q)+(q?'':changeButton)
  $('list').scrollTop=0
- draw()
+ rendered=0
+ appendRows()
+ updateMapScope()
 }
+function sponsorCard(q){
+ if(q.length<2||saved||changedOnly)return ''
+ const ad=sponsors.find(a=>a.terms.some(term=>normalize(term)===q)&&/^https:\/\//.test(a.url))
+ return ad?'<a class=sponsor rel="sponsored noreferrer" href="'+esc(ad.url).replaceAll('"','&quot;')+'"><small>Sponsored</small><strong>'+esc(ad.name)+' ↗</strong><small>'+esc(ad.description)+'</small></a>':''
+}
+let rendered=0
+function appendRows(){
+ const start=rendered,end=Math.min(start+32,visible.length)
+ if(end<=start||$('sheet').classList.contains('detail'))return
+ rendered=end
+ $('list').insertAdjacentHTML('beforeend',visible.slice(start,end).map((z,j)=>'<button class=row onclick="show(visible['+(j+start)+'])">'+dot(effective(z))+'<span>'+esc(z.n)+(z.changes?'<span class=badge>'+(unread(z)?'● Unread change':'Rule history')+'</span><small>'+esc(z.changes[0].date)+'</small>':'')+'<small>'+label(z)+' · '+area(z)+'</small></span></button>').join(''))
+}
+$('list').addEventListener('scroll',()=>{
+ const el=$('list')
+ if(el.scrollTop+el.clientHeight>el.scrollHeight-480)appendRows()
+},{passive:true})
 function toggleChanges(){
  changedOnly=!changedOnly
  browse()
@@ -153,13 +223,19 @@ function openAnna(){
  show(zones.find(z=>z.rule==='birubi'))
 }
 function choose(i){filter=['',...Object.keys(labels)][i];browse();$('filters').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
-function switchTo(i){changedOnly=false;region=i;filter='';saved=false;$('q').value='';$('sheet').classList.remove('large');overview();browse()}
+function switchTo(i){
+ changedOnly=false;region=i;filter='';saved=false;$('q').value=''
+ if(settling||panel.classList.contains('large'))commitSheet('mid')
+ overview();browse()
+}
 function show(z){
+ matchRings.clearLayers()
+ $('q').blur()
  listDirty=false
  revealPanel()
  selected=z
  $('sheet').classList.add('detail')
- $('hint').innerHTML='<b>'+esc(z.n)+'</b><small>'+(z.s==='E'?'Council geometry':z.group==='syd-km'&&z.k==='G'?'24/7 · Estimated area · check signs':z.g?'Indicative section · check signs':'No verified extent')+'</small>'
+ $('hint').innerHTML='<b>'+esc(z.n)+'</b><small>'+(z.s==='E'?'Council geometry':z.group==='syd-km'&&z.k==='G'?'24/7 · Estimated area · check signs':z.partial?'Check signed limits':z.g?'Indicative section · check signs':'No verified extent')+'</small>'
  if(z.group==='syd-km'&&z.k!=='R'){
   const paths=zones.filter(v=>v.group===z.group&&v.k!=='R').map(v=>v.g[1])
   m.fitBounds(paths,{paddingTopLeft:[25,96],paddingBottomRight:[72,95],maxZoom:18.5,animate:false})
@@ -167,7 +243,7 @@ function show(z){
  else if(z.rule==='birubi')m.setView([-32.7842,152.075],15)
  else if(z.g)m.fitBounds(z.g[1],{paddingTopLeft:[40,80],paddingBottomRight:[55,95],maxZoom:17})
  else m.setView(z.p,z.n==='Kingston Beach'?15:14)
- visible=zones.filter(v=>z.botany?v.botany:area(z)===area(v));draw()
+ updateMapScope()
  let html='<div class=bar><h2>'+esc(z.n)+'</h2><button id=heart aria-label="Save section">'+(favs.includes(key(z))?'♥':'♡')+'</button></div><small>'+area(z)+' · '+(z.s==='E'?'Council layer':z.g?esc(z.method):'Location only')+'</small>'
  html+=changeHistory(z)
  markRead(z)
@@ -178,7 +254,7 @@ function show(z){
   let time=v.rule?'Local schedule':v.k==='Y'?(v.s==='E'?'Nov–Apr · No dogs 9 am–5 pm. Off-leash outside those hours. May–Oct · Off-leash all day.':v.n.includes('Narrawallee')?'Daylight saving · Off-leash 4 pm–8 am. Standard time · Off-leash all day. Otherwise on-leash.':'Oct–Apr · Off-leash 4 pm–8 am. May–Sep · 3 pm–10 am. Otherwise on-leash.'):''
   html+='<article>'+(v===z?'':'<button class=jump onclick="show(zones['+zones.indexOf(v)+'])">'+esc(v.n)+' ↗</button><br>')+dot(effective(v))+'<b>'+label(v)+'</b>'+(time?' · <span data-clock="'+zones.indexOf(v)+'"></span>':'')+'<p>'+esc(v.d)+'</p>'+(time&&!v.rule&&v.s!=='E'?'<p>'+time+'</p>':'')+'</article>'
  }
- $('list').innerHTML=html+'<article><small>'+(z.group==='syd-km'?'24':z.region?'23':'19')+' Dec 2026 snapshot · Check signs and nesting closures. No live updates. Keep your dog under effective control.</small><a href="'+(z.url||sources[z.s])+'">Source ↗</a>'+(z.more?'<a href="'+z.more+'">'+(z.group==='syd-km'?'Access diagram · old hours ↗':'Additional reference ↗')+'</a>':'')+(z.place?'<a href="'+z.place+'">'+(z.n.startsWith('Narrawallee')?'Council access map · Figure 2':'Shoalhaven visitor directory')+' ↗</a>':'')+'</article>'
+ $('list').innerHTML=html+'<article><small>'+(z.checked||((z.group==='syd-km'?'24':z.region?'23':'19')+' Dec 2026'))+' snapshot · Check signs and nesting closures. No live updates. Keep your dog under effective control.</small><a href="'+(z.url||sources[z.s])+'">Source ↗</a>'+(z.more?'<a href="'+z.more+'">'+(z.group==='syd-km'?'Access diagram · old hours ↗':'Additional reference ↗')+'</a>':'')+(z.place?'<a href="'+z.place+'">'+(z.n.startsWith('Narrawallee')?'Council access map · Figure 2':'Shoalhaven visitor directory')+' ↗</a>':'')+'</article>'
  $('list').scrollTop=0
  $('heart').onclick=()=>{const k=key(z);favs=favs.includes(k)?favs.filter(v=>v!==k):[...favs,k];try{localStorage.coastFavs=JSON.stringify(favs)}catch{}$('heart').textContent=favs.includes(k)?'♥':'♡'}
  clock()
@@ -190,7 +266,31 @@ $('zoomMap').onclick=()=>$('photo').style.width=$('photo').style.width?'':'1150p
 $('closeMap').onclick=()=>$('viewer').close()
 $('back').onclick=browse
 $('saved').onclick=()=>{saved=!saved;browse()}
-$('q').oninput=()=>{changedOnly=false;browse();if(!$('q').value)overview();else if(visible.length)m.fitBounds(visible.map(v=>v.g?v.g[1]:v.p),{padding:[45,55],maxZoom:14,animate:false})}
+$('q').oninput=()=>{changedOnly=false;browse()}
+const matchRings=L.layerGroup().addTo(m)
+function fitResults(){
+ $('q').blur()
+ matchRings.clearLayers()
+ if(!visible.length)return
+ if(visible.length===1){show(visible[0]);return}
+ // Outline matches without replacing adjacent access restrictions.
+ if(visible.length<=80)for(const z of visible){
+  L.circleMarker(z.p,{radius:13,weight:2,color:'#122a32',fill:false,interactive:false}).addTo(matchRings)
+  L.circleMarker(z.p,{radius:11,weight:2,color:'#fff',fill:false,interactive:false}).addTo(matchRings)
+ }
+ m.fitBounds(visible.map(v=>v.g?v.g[1]:v.p),{padding:[44,62],maxZoom:15,animate:false})
+ settle('mid')
+}
+$('q').onkeydown=e=>{
+ if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('q').blur();fitResults()}
+}
+$('mapSearch').onclick=()=>{
+ if(panel.hidden)commitSheet('mid')
+ filter='';saved=false;changedOnly=false
+ browse()
+ $('q').focus({preventScroll:true})
+ $('q').select()
+}
 $('q').onfocus=()=>settle('full')
 const panel=$('sheet'),handle=$('expand'),restore=$('restore')
 const compact=matchMedia('(max-width:559px) and (min-height:461px)')
@@ -263,7 +363,7 @@ function revealPanel(){
 }
 restore.onclick=()=>{
  revealPanel()
- if(listDirty)browse()
+ if(listDirty)browse(true)
  $('hideSheet').focus({preventScroll:true})
 }
 $('hideSheet').onclick=hidePanel
@@ -366,7 +466,7 @@ window.addEventListener('resize',()=>{
 })
 $('plus').onclick=()=>m.zoomIn()
 $('minus').onclick=()=>m.zoomOut()
-$('home').onclick=()=>switchTo(region)
+$('home').onclick=()=>switchTo(0)
 let locating=false,locationTimer,interaction=0,accuracyRing
 // A delayed fix must never pull someone away from a search or a map gesture.
 for(const type of ['pointerdown','keydown','wheel','input'])document.addEventListener(type,()=>interaction++,{capture:true,passive:true})
@@ -405,8 +505,8 @@ async function positionMap(request){
 }
 $('loc').onclick=()=>{if(!locating)positionMap(locateOnce())}
 $('info').onclick=()=>{
- panel.classList.add('detail');settle('full')
- $('list').innerHTML='<h2>About this map</h2><article>South Coast combines two council areas and nearby Jervis Bay park sites. Offline snapshot • December 2026. Selected coastal sections up to Anna Bay. Gaps do not indicate permission. Check signs before entering. Purple identifies a privately operated dog-friendly park with entry conditions. Grey marks unresolved access or a location without a mapped extent. Dark pins group different rules. A pin never defines a legal boundary.</article><article>Eurobodalla lines and polygons come from Council. Other shapes follow approximate beach and street features. Dashed blue shows the public on-leash default only where council rules apply. Grey shows unknown access. Check council diagrams and signs. Satellite and Road request NSW tiles online. Offline uses local roads and water. Rule changes are saved with this edition. Unread counts are stored on this device and clear when you open the beach. No live alerts, closures or routing.</article><article>Beach outlines, roads, northern shoreline and Sydney waterways adapted from © OpenStreetMap contributors (ODbL). NSW imagery © Airbus DS 2025 via DCCEEW and NSW DCS. Hydrography and shoreline adapted from NSW DCS Spatial Services, NSW Water Theme (CC BY 4.0). Land adapted from ABS ASGS 2025 LGA boundaries (CC BY 4.0). Some place names from GeoNames (CC BY 4.0). Leaflet 1.9.4. Links require internet.<a href="https://www.openstreetmap.org/copyright">OpenStreetMap licensing</a><a href="'+sources.E+'">Eurobodalla Council</a><a href="'+council+'">Shoalhaven City Council</a><a href="'+sources.P+'">Parks Australia</a><a href="'+sources.N+'">NSW National Parks</a></article>'
+ panel.classList.add('detail');settle('full');updateMapScope()
+ $('list').innerHTML='<h2>About this map</h2><article>Choose a region to centre the map and narrow the list. Pan beyond it to see other beaches. Search covers all regions. Only status, saved and change filters limit the map. South Coast combines two council areas and nearby Jervis Bay park sites. Offline snapshot • December 2026. Selected coastal sections up to Anna Bay. Gaps do not indicate permission. Check signs before entering. Purple identifies a privately operated dog-friendly park with entry conditions. Grey marks unresolved access or a location without a mapped extent. Dark pins group different rules. A pin never defines a legal boundary.</article><article>Eurobodalla lines and polygons come from Council. Other shapes follow approximate beach and street features. Dashed blue shows the public on-leash default only where council rules apply. Grey shows unknown access. Check council diagrams and signs. Satellite and Road request NSW tiles online. Offline uses local roads and water. Rule changes are saved with this edition. Unread counts are stored on this device and clear when you open the beach. No live alerts, closures or routing.</article><article>Beach outlines, roads, northern shoreline and Sydney waterways adapted from © OpenStreetMap contributors (ODbL). NSW imagery © Airbus DS 2025 via DCCEEW and NSW DCS. Hydrography and shoreline adapted from NSW DCS Spatial Services, NSW Water Theme (CC BY 4.0). Land adapted from ABS ASGS 2025 LGA boundaries (CC BY 4.0). Some place names from GeoNames (CC BY 4.0). Leaflet 1.9.4. Links require internet.<a href="https://www.openstreetmap.org/copyright">OpenStreetMap licensing</a><a href="'+sources.E+'">Eurobodalla Council</a><a href="'+council+'">Shoalhaven City Council</a><a href="'+sources.P+'">Parks Australia</a><a href="'+sources.N+'">NSW National Parks</a></article>'
  $('list').scrollTop=0
 }
 if(!['kutti','changes','callala','narrawallee','sydney','greater','botany','kyeemagh','silver'].includes(hash))switchTo(hash==='eurobodalla'?2:hash==='shoalhaven'?3:hash==='southcoast'?1:0)
@@ -423,6 +523,7 @@ if(['botany','kyeemagh','silver'].includes(hash)){
  switchTo(4)
  $('q').value='Botany Bay'
  $('q').oninput()
+ if(hash==='botany')fitResults()
  if(hash!=='botany')show(zones.find(z=>z.botany&&z.k==='G'&&z.n.toLowerCase().startsWith(hash)))
 }
 setupLayers(m,style)

@@ -9,11 +9,11 @@ counts = Counter(v['k'] for v in entries)
 lines = [
     '# Coastal extension to Anna Bay',
     '',
-    '23 December 2026 • '+str(len(entries))+' records • '+', '.join(f'{counts[k]} {name.lower()}' for k,name in status.items()),
+    '28 December 2026 • '+str(len(entries))+' records • '+', '.join(f'{counts[k]} {name.lower()}' for k,name in status.items()),
     '',
     'This pilot covers selected sites. One beach may contain several records. Regions are navigation groups and include neighbouring park land. Lines and filled areas are approximate OSM features, clipped by hand using local landmarks. They are not surveyed boundaries. Patrol buffers and closures are not mapped live. Check posted signs before entering.',
     '',
-    'Grey entries need confirmation. Their links are starting points for review and may describe only general council rules. Central Coast search hints also use a [visitor guide](https://www.travelnuity.com/dog-friendly-beaches-central-coast/) and do not establish permission. The [Mona Vale project](https://yoursay.northernbeaches.nsw.gov.au/proposed-dog-off-leash-areas/project-history) describes trial landmarks. At Redhead, Council brochure page 8 colours the area between creeks red while the text says on lead. This segment stays grey.',
+    'Grey entries need confirmation. Six Central Coast sites with a listed dog-friendly area still lack confirmed limits. Their grey outlines do not describe permitted areas. Their links are starting points for review and may describe only general council rules. Central Coast search hints also use a [visitor guide](https://www.travelnuity.com/dog-friendly-beaches-central-coast/) and do not establish permission. The [Mona Vale project](https://yoursay.northernbeaches.nsw.gov.au/proposed-dog-off-leash-areas/project-history) describes trial landmarks. At Redhead, Council brochure page 8 colours the area between creeks red while the text says on lead. This segment stays grey.',
     '',
     'Times use Australia/Sydney. Check sunrise, holidays and special events manually. During the September school holiday changeover the app withholds ambiguous Wollongong afternoon results. Mona Vale returns to unknown after the trial. Birubi time results apply only within the signed Council zone, outside patrol buffers.',
 ]
@@ -23,7 +23,7 @@ for region in dict.fromkeys(z['region'] for z in entries):
         if z['region']!=region:continue
         ref='[Source]('+z['url']+')'
         if z.get('more'):ref+=' · [Additional source]('+z['more']+')'
-        lines.append('| '+' | '.join([z['n'],('Lead where permitted' if z.get('conditional') else status[z['k']]),z['d'],ref])+' |')
+        lines.append('| '+' | '.join([z['n'],('Lead where permitted' if z.get('conditional') else ('Area listed · limits unknown' if z.get('partial') else status[z['k']])),z['d'],ref])+' |')
 (root/'North.md').write_text('\n'.join(lines)+'\n')
 
 sydney = [z for z in entries if z.get('sydney')]
@@ -42,6 +42,7 @@ for heading, items in [('Botany Bay', [z for z in sydney if z.get('botany')]), (
         ref='[Source]('+z['url']+')'
         if z.get('more'):ref+=' · [Reference]('+z['more']+')'
         report.append('| '+' | '.join([z['region'],z['n'],('Lead where permitted' if z.get('conditional') else status[z['k']]),z['d'],ref])+' |')
+report.extend(['', '### Kyeemagh boundary check'+' · 24 December 2026\n\n[Current rules](https://www.bayside.nsw.gov.au/services/pets-animals/leash-areas) govern hours. The [Council map](https://www.google.com/maps/d/viewer?mid=1z-Y5nVQp0lCvaBcKiBBRzGmbpRVSWyQ) supplies a point (-33.9495982, 151.1672116), not a surveyed polygon. The [access diagram, page 2](https://www.bayside.nsw.gov.au/sites/default/files/2021-10/Off%20Leash%20Dog%20Area%20-%20Lady%20Robinsons%20Beach.pdf#page=2) shows the two paths, sand and prohibited flanks. Its hours are outdated.\n\nThe estimate uses the beach ends of OpenStreetMap footways from entries 060/061, the back of the sand and the visible waterline in NSW DCS Web Imagery (z18, x241147–241149, y157381). The lateral edges are interpolated. Tides move the shoreline. No offshore entitlement, park extension or survey precision is implied.'])
 (root/'Sydney.md').write_text('\n'.join(report)+'\n')
 
 prior = [z for z in sydney if z.get('review25')]

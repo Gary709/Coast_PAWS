@@ -28719,13 +28719,14 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "No dogs on the sand or in the water under Kiama’s beach rule. No designated exercise area identified here.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
-  "a": ""
+  "a": "",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Werri Beach · signed area",
@@ -28907,14 +28908,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-61"
+  "group": "north-61",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Werri-Beach-dog-off-leash-area",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Werri Beach · north",
@@ -29003,14 +29006,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-61"
+  "group": "north-61",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Werri-Beach-dog-off-leash-area",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Bombo Beach · signed area",
@@ -29156,14 +29161,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-92"
+  "group": "north-92",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Bombo-Beach-off-leash-area",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Bombo Beach · north",
@@ -29308,14 +29315,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-92"
+  "group": "north-92",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Bombo-Beach-off-leash-area",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Jones Beach · signed area",
@@ -29477,14 +29486,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-95"
+  "group": "north-95",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Jones-Beach-dog-off-leash-area-southern-end",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Jones Beach · north",
@@ -29741,14 +29752,16 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Kiama",
-  "d": "Only the signed exercise area permits dogs. Outside it dogs are prohibited. Check limits on site.",
+  "d": "No dogs on this side of the signed exercise zone. Follow the beach signs, not the estimated map edge. Use only designated access routes on lead.",
   "region": "Kiama",
   "url": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas",
   "method": "Approximate beach footprint",
   "a": "",
-  "group": "north-95"
+  "group": "north-95",
+  "more": "https://www.kiama.nsw.gov.au/Services/Animals/Dog-off-leash-areas/Jones-Beach-dog-off-leash-area-southern-end",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Mystics",
@@ -44374,11 +44387,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Look between Meroo Avenue and the jetty. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (Bay Street). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Pearl Beach",
@@ -44545,11 +44561,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Check north of Agate Avenue. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (Agate Avenue). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Umina Beach",
@@ -44726,11 +44745,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Lead rules vary along the foreshore. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (The Esplanade). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Putty Beach · Killcare",
@@ -45294,11 +45316,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Check between View Street and the lagoon. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (View Street). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Wamberal Beach",
@@ -45964,11 +45989,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Check between Crystal Street and Henrys Road. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (Kalakau Avenue). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate beach footprint",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Shelly Beach",
@@ -47127,11 +47155,14 @@
   ],
   "k": "U",
   "s": "CC",
-  "d": "Check the signed exercise area. Look north of the surf club by Leonard Street. Access outside its limits is not confirmed.",
+  "d": "Council lists a dog-friendly area here (Hutton Road). The outline shows the beach, not the permitted section. Check the entry signs. Dogs are prohibited outside designated exercise areas.",
   "region": "Central Coast",
   "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
-  "method": "Approximate shoreline",
-  "a": ""
+  "method": "Beach location only · limits unverified",
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "partial": true,
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Magenta Beach",
@@ -47433,13 +47464,15 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "No pet dogs. Council lists this beach as dog free. Munmorah State Conservation Area also excludes pets.",
   "region": "Central Coast",
-  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/munmorah-state-conservation-area/visitor-info",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Frazer Beach",
@@ -47544,13 +47577,15 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "CC",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "No pet dogs. Council lists this beach as dog free. Munmorah State Conservation Area also excludes pets.",
   "region": "Central Coast",
-  "url": "https://www.centralcoast.nsw.gov.au/recreation/parks-playspaces-and-reserves/dog-parks-beaches-and-leash-locations",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/munmorah-state-conservation-area/visitor-info",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "",
+  "more": "https://www.centralcoast.nsw.gov.au/recreation/leisure/beaches",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Ghosties Beach",
@@ -48151,13 +48186,15 @@
     ]
    ]
   ],
-  "k": "U",
+  "k": "R",
   "s": "Redhead",
-  "d": "Access and boundaries need confirmation. Check signs before taking a dog onto the sand.",
+  "d": "No pet dogs at Dudley Beach in Glenrock State Conservation Area. The park prohibition includes leashed pets.",
   "region": "Lake Macquarie",
-  "url": "https://www.lakemac.com.au/files/assets/public/v/4/for-residents/animals/exercising-your-dog-brochure-updated-july-2024.pdf#page=8",
+  "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/glenrock-state-conservation-area/visitor-info",
   "method": "Approximate shoreline",
-  "a": ""
+  "a": "",
+  "more": "https://www.nationalparks.nsw.gov.au/things-to-do/beach/dudley-beach",
+  "checked": "28 Dec 2026"
  },
  {
   "n": "Burwood Beach",
