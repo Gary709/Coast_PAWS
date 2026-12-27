@@ -57,7 +57,11 @@ nav select{height:44px}
  :root{--panel:min(72%,max(46%,336px))}
  #map{inset:0 0 var(--panel)}
  aside{inset:auto 0 0;width:100%;height:var(--panel);border-radius:22px 22px 0 0}
- aside.large{height:94%}
+ aside.large,aside.moving{height:94%}
+ aside.moving{will-change:transform;contain:layout paint}
+ body.underlay #map{inset:0}
+ #expand{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+ #list{overscroll-behavior-y:contain}
  #sheet header{padding:0 10px 3px}
  #sheet header .bar,#list h2{touch-action:none;-webkit-user-select:none;user-select:none}
  #expand{display:block;position:absolute;top:0;left:calc(50% - 44px);width:88px;height:44px;padding:0;touch-action:none;cursor:ns-resize}

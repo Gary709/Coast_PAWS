@@ -146,7 +146,7 @@ function toggleChanges(){
  changedOnly=!changedOnly
  browse()
  if(visible.length)m.fitBounds(visible.map(z=>z.g?z.g[1]:z.p),{padding:[44,54],maxZoom:15,animate:false})
- $('sheet').classList.toggle('large',changedOnly&&visible.length>1)
+ settle(changedOnly&&visible.length>1?'full':'mid')
 }
 function openAnna(){
  switchTo(regions.indexOf('Port Stephens'))
@@ -191,54 +191,178 @@ $('closeMap').onclick=()=>$('viewer').close()
 $('back').onclick=browse
 $('saved').onclick=()=>{saved=!saved;browse()}
 $('q').oninput=()=>{changedOnly=false;browse();if(!$('q').value)overview();else if(visible.length)m.fitBounds(visible.map(v=>v.g?v.g[1]:v.p),{padding:[45,55],maxZoom:14,animate:false})}
-$('q').onfocus=()=>$('sheet').classList.add('large')
+$('q').onfocus=()=>settle('full')
 const panel=$('sheet'),handle=$('expand'),restore=$('restore')
+const compact=matchMedia('(max-width:559px) and (min-height:461px)')
+const reduced=matchMedia('(prefers-reduced-motion:reduce)')
+let drag=null,settling=null,skipTap=false,sheetFrame=0
 function syncMap(){
  if($('map').clientHeight)m.invalidateSize({animate:false})
 }
 new ResizeObserver(syncMap).observe($('map'))
-function hidePanel(){
- restore.lastElementChild.textContent=panel.classList.contains('detail')?'Details':'Beaches'
- panel.hidden=true
- document.body.classList.add('mapOnly')
- restore.hidden=false
- syncMap()
- restore.focus({preventScroll:true})
+function geometry(){
+ const h=window.innerHeight
+ return {full:h*.06,mid:h-Math.min(.72*h,Math.max(.46*h,336)),hidden:h}
 }
-function revealPanel(){
- restore.hidden=true
- document.body.classList.remove('mapOnly')
+function place(y,stops){
+ panel.style.transform='translate3d(0,'+(y-stops.full)+'px,0)'
+}
+function clearMotion(){
+ cancelAnimationFrame(sheetFrame);sheetFrame=0
+ if(settling){settling.cancel();settling=null}
+ panel.style.transform=''
+ panel.classList.remove('moving')
+ drag=null
+}
+function commitSheet(state){
+ clearMotion()
+ const closed=state==='hidden'
+ panel.classList.toggle('large',state==='full')
+ panel.hidden=closed
+ restore.hidden=!closed
+ document.body.classList.toggle('mapOnly',closed)
+ const wasExtended=document.body.classList.contains("underlay")
+ document.body.classList.remove("underlay")
+ handle.setAttribute('aria-label',state==='full'?'Reduce panel height':'Expand panel')
+ handle.setAttribute('aria-expanded',String(state==='full'))
+ if(closed){
+  restore.lastElementChild.textContent=panel.classList.contains('detail')?'Details':'Beaches'
+  restore.focus({preventScroll:true})
+ }
+ if(wasExtended&&!closed)m.invalidateSize({pan:false,animate:false})
+ else syncMap()
+}
+// Extend the map once, without shifting its existing pixels under the finger.
+function uncover(){
+ if(document.body.classList.contains('underlay'))return
+ document.body.classList.add('underlay')
+ m.invalidateSize({pan:false,animate:false})
+}
+function settle(state,from=panel.getBoundingClientRect().top){
+ const stops=geometry()
+ clearMotion()
+ if(!compact.matches||reduced.matches||Math.abs(from-stops[state])<1){
+  commitSheet(state)
+  return
+ }
+ if(state==='hidden')uncover()
  panel.hidden=false
- panel.classList.remove('large')
- syncMap()
+ restore.hidden=true
+ panel.classList.add('moving')
+ const transform=y=>'translate3d(0,'+(y-stops.full)+'px,0)'
+ const animation=panel.animate([{transform:transform(from)},{transform:transform(stops[state])}],{
+  duration:Math.min(340,185+Math.abs(from-stops[state])*.38),
+  easing:'cubic-bezier(.2,.8,.25,1)',fill:'both'
+ })
+ settling=animation
+ animation.onfinish=()=>{if(settling===animation)commitSheet(state)}
 }
-restore.onclick=()=>{revealPanel();if(listDirty)browse();$('hideSheet').focus({preventScroll:true})}
+function hidePanel(){settle('hidden')}
+function revealPanel(){
+ if(panel.hidden||settling||panel.classList.contains('large'))settle('mid',panel.hidden?innerHeight:panel.getBoundingClientRect().top)
+}
+restore.onclick=()=>{
+ revealPanel()
+ if(listDirty)browse()
+ $('hideSheet').focus({preventScroll:true})
+}
 $('hideSheet').onclick=hidePanel
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&!panel.hidden&&!$('viewer').open&&e.target!==$('q'))hidePanel()
 })
-new MutationObserver(()=>handle.setAttribute('aria-label',panel.classList.contains('large')?'Reduce panel height':'Expand panel')).observe(panel,{attributes:true,attributeFilter:['class']})
-let drag=null,skipTap=false
 handle.onclick=e=>{
- if(!skipTap||e.detail===0)panel.classList.toggle('large')
+ if(!skipTap||e.detail===0)settle(panel.classList.contains('large')?'mid':'full')
  skipTap=false
 }
+function startGesture(y,id){
+ const top=panel.getBoundingClientRect().top
+ const origin=panel.classList.contains('large')?'full':'mid'
+ const stops=geometry()
+ if(settling){
+  clearMotion()
+  panel.classList.add('moving')
+  place(top,stops)
+ }
+ drag={y,id,top,origin,stops,last:y,time:performance.now(),v:0,current:top,moved:false}
+}
+function moveGesture(y){
+ const d=drag
+ if(!d)return
+ const delta=y-d.y
+ if(!d.moved&&Math.abs(delta)<4)return
+ if(!d.moved){
+  d.moved=true
+  panel.classList.add('moving')
+ }
+ const now=performance.now(),dt=now-d.time
+ if(dt>=5){
+  d.v=(y-d.last)/dt
+  d.time=now;d.last=y
+ }
+ const raw=d.top+delta
+ d.current=Math.min(d.stops.hidden,Math.max(d.stops.full,raw))
+ if(!sheetFrame)sheetFrame=requestAnimationFrame(()=>{
+  sheetFrame=0
+  if(drag!==d)return
+  if(d.current>d.stops.mid+1)uncover()
+  place(d.current,d.stops)
+ })
+}
+function endGesture(cancelled=false){
+ const d=drag
+ if(!d)return
+ drag=null
+ if(!d.moved&&!panel.classList.contains('moving'))return
+ skipTap=d.moved
+ const {full,mid,hidden:bottom}=d.stops
+ const speed=performance.now()-d.time<90?d.v:0
+ const projected=d.current+Math.max(-140,Math.min(140,speed*145))
+ let next=projected<(full+mid)/2?'full':projected>(mid+bottom)/2?'hidden':'mid'
+ if(Math.abs(speed)>.55&&Math.abs(d.current-d.top)>22){
+  if(speed<0)next=d.current>mid+60?'mid':'full'
+  else next=d.origin==='full'&&d.current<mid+55?'mid':'hidden'
+ }
+ settle(cancelled?d.origin:next,d.current)
+}
 panel.addEventListener('pointerdown',e=>{
- if(!e.isPrimary||e.button!==0)return
+ if(!e.isPrimary||e.button!==0||!compact.matches)return
  skipTap=false
  if(e.target!==handle&&!e.target.matches('header .bar,header h1,#list h2'))return
- drag={y:e.clientY,id:e.pointerId}
+ startGesture(e.clientY,e.pointerId)
  e.target.setPointerCapture(e.pointerId)
 })
-panel.addEventListener('pointercancel',()=>drag=null)
-panel.addEventListener('pointerup',e=>{
- if(!drag||drag.id!==e.pointerId)return
- const distance=e.clientY-drag.y
- drag=null
- if(Math.abs(distance)<24)return
- skipTap=true
- if(distance>0)hidePanel()
- else panel.classList.add('large')
+panel.addEventListener('pointermove',e=>{if(drag?.id===e.pointerId)moveGesture(e.clientY)})
+panel.addEventListener('pointerup',e=>{if(drag?.id===e.pointerId)endGesture()})
+panel.addEventListener('pointercancel',e=>{if(drag?.id===e.pointerId)endGesture(true)})
+// Decide who owns a touch at the top edge only. Once scrolling, let WebKit
+// handle the whole gesture, including momentum and rubber-banding.
+const list=$('list')
+let edge
+list.addEventListener('touchstart',e=>{
+ edge=null
+ if(drag||!compact.matches||list.scrollTop>0||e.touches.length!==1||e.target.closest('h2'))return
+ const t=e.touches[0]
+ edge={x:t.clientX,y:t.clientY}
+},{passive:true})
+list.addEventListener('touchmove',e=>{
+ if(!edge||!e.cancelable||e.touches.length!==1)return
+ const t=e.touches[0],dy=t.clientY-edge.y
+ if(!drag){
+  if(Math.abs(dy)<4)return
+  if(Math.abs(t.clientX-edge.x)>Math.abs(dy)||(dy<0&&panel.classList.contains('large'))){
+   edge=null;return
+  }
+  startGesture(edge.y,'list')
+ }
+ e.preventDefault()
+ moveGesture(t.clientY)
+},{passive:false})
+for(const type of ['touchend','touchcancel'])list.addEventListener(type,()=>{
+ edge=null
+ if(drag?.id==='list')endGesture(type==='touchcancel')
+},{passive:true})
+window.addEventListener('resize',()=>{
+ if(drag||settling)commitSheet(panel.classList.contains('large')?'full':'mid')
 })
 $('plus').onclick=()=>m.zoomIn()
 $('minus').onclick=()=>m.zoomOut()
@@ -281,7 +405,7 @@ async function positionMap(request){
 }
 $('loc').onclick=()=>{if(!locating)positionMap(locateOnce())}
 $('info').onclick=()=>{
- $('sheet').classList.add('detail','large')
+ panel.classList.add('detail');settle('full')
  $('list').innerHTML='<h2>About this map</h2><article>South Coast combines two council areas and nearby Jervis Bay park sites. Offline snapshot • December 2026. Selected coastal sections up to Anna Bay. Gaps do not indicate permission. Check signs before entering. Purple identifies a privately operated dog-friendly park with entry conditions. Grey marks unresolved access or a location without a mapped extent. Dark pins group different rules. A pin never defines a legal boundary.</article><article>Eurobodalla lines and polygons come from Council. Other shapes follow approximate beach and street features. Dashed blue shows the public on-leash default only where council rules apply. Grey shows unknown access. Check council diagrams and signs. Satellite and Road request NSW tiles online. Offline uses local roads and water. Rule changes are saved with this edition. Unread counts are stored on this device and clear when you open the beach. No live alerts, closures or routing.</article><article>Beach outlines, roads, northern shoreline and Sydney waterways adapted from © OpenStreetMap contributors (ODbL). NSW imagery © Airbus DS 2025 via DCCEEW and NSW DCS. Hydrography and shoreline adapted from NSW DCS Spatial Services, NSW Water Theme (CC BY 4.0). Land adapted from ABS ASGS 2025 LGA boundaries (CC BY 4.0). Some place names from GeoNames (CC BY 4.0). Leaflet 1.9.4. Links require internet.<a href="https://www.openstreetmap.org/copyright">OpenStreetMap licensing</a><a href="'+sources.E+'">Eurobodalla Council</a><a href="'+council+'">Shoalhaven City Council</a><a href="'+sources.P+'">Parks Australia</a><a href="'+sources.N+'">NSW National Parks</a></article>'
  $('list').scrollTop=0
 }

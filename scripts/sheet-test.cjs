@@ -1,0 +1,48 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+const url=require('node:url').pathToFileURL(require('node:path').resolve('dist/index.html')).href
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome'})
+ try{
+  const page=await browser.newPage({hasTouch:true,viewport:{width:420,height:820},offline:true})
+  const errors=[]
+  page.on('pageerror',e=>{console.log(e);errors.push(e.message)})
+  await page.goto(url+'#kutti-offline')
+  const client=await page.context().newCDPSession(page)
+  const touch=(type,y)=>client.send('Input.dispatchTouchEvent',{type,touchPoints:y?[{x:200,y}]:[]})
+  const wait=()=>page.waitForFunction(()=>!settling&&!drag&&!panel.classList.contains("moving"),null,{timeout:3000})
+  const top=()=>page.evaluate(()=>panel.getBoundingClientRect().top)
+  async function swipe(y,delta){
+   const before=await top()
+   await touch('touchStart',y)
+   for(let i=1;i<=8;i++)await touch('touchMove',y+delta*i/8)
+   await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))
+   const actual=await top()-before
+   console.log('Travel before release',delta,actual)
+   assert(Math.abs(actual-delta)<4)
+   await touch('touchEnd')
+   await wait()
+  }
+  await swipe(463,-265)
+  assert((await top())<55)
+  await swipe(69,270)
+  assert(Math.abs(await top()-443)<2)
+  await swipe(465,245)
+  assert(await page.isVisible('#restore'))
+  await page.tap('#restore');await wait()
+  assert.match(await page.innerText('#list'),/Kutti/)
+  await page.tap('#back')
+  await swipe(735,-240)
+  assert((await top())<55)
+  await page.evaluate(()=>list.scrollTop=420)
+  await touch('touchStart',480);await touch('touchMove',575);await touch('touchEnd')
+  assert((await top())<55)
+  await page.emulateMedia({reducedMotion:'reduce'})
+  await page.tap('#expand');await wait()
+  assert(Math.abs(await top()-443)<2)
+  await page.setViewportSize({width:810,height:380})
+  await page.tap('#hideSheet');await page.tap('#restore')
+  assert(await page.isVisible('#sheet'))
+  assert.deepEqual(errors,[])
+  console.log('Touch tracking, snap points, list scrolling, reduced motion and sidebar passed')
+ }finally{await browser.close()}
+})()
