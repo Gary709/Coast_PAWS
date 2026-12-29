@@ -18,7 +18,7 @@ In dist/zones.json, prepend a changes entry for each verified update. Supply a u
 
 ## Coverage
 
-The combined pilot has 523 records including 515 mapped sections and 20,612 road segments. Regions focus the camera and narrow the list. Pan anywhere to see all mapped regions. Search across regions, then tap a result or press Search to fit matches. Try Botany Bay or off-leash Sydney. [Northern checklist](North.md) covers 277 records across 8 regional groups, including 21 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
+The combined pilot has 605 records including 597 mapped sections and 23,015 road segments. Regions focus the camera and narrow the list. Pan anywhere to see all mapped regions. Search across regions, then tap a result or press Search to fit matches. Try Botany Bay or off-leash Sydney. [Northern checklist](North.md) covers 277 records across 8 regional groups, including 21 awaiting clarification. Every northern shape is indicative. The map does not cover every beach or show every restriction. Offline land north of Gerroa uses a simplified mainland coastline with selected waterways in Sydney and limited island coverage. Roads are a coastal subset.
 
 ## Greater Sydney
 
@@ -27,6 +27,8 @@ Greater Sydney groups 146 records, including three outstanding site checks. Bota
 Rebuild the checklists with `python3 scripts/north.py`. The app uses statewide [NSW public holidays](https://www.nsw.gov.au/about-nsw/public-holidays) through 2027 excluding the bank-only holiday. Recheck annual dates, schedule exceptions, trial decisions and closures before publication. Unresolved times return an unknown status.
 
 ## South Coast
+
+The [Sapphire Coast register](Sapphire-Coast.md) adds 82 sections from Wallaga Lake to the NSW border. Search Merimbula, Eden or the wider South Coast.
 
 [Individual review of all 55 prior unknowns](Review-55.md) includes links to council schedules, site descriptions and park guidance. 23 have restrictions on the relevant section or managed approach, 25 use the conditional public-area lead rule, and 7 remain unresolved. Of the 55, 54 have a drawn area or line. Kingston Place is shown near the mapped Tomaga River Beach zone without asserting a separate Kingston Beach boundary.
 
@@ -60,8 +62,8 @@ The last four commands work without PyMuPDF. Keep the existing land array in dat
 
 ## Search and local sponsorship
 
-Search is offline. Place names, aliases, rules and status phrases are indexed locally. Exact place names rank first. The map retains surrounding safety information when searching. The list renders 32 entries at a time.
+Search is offline. Type two or more characters for place and beach suggestions. Longer queries allow a one-character error. Select a locality for nearby sections or a beach for its matching sections. Nearby search expands from 5 km to at most 31 km around a locality centre. Distances are straight lines to section markers, so results can lie across water. Twin names may share a result. Rebuild the local index with `python3 scripts/places.py AU.zip` using the [GeoNames Australia extract](https://download.geonames.org/export/dump/AU.zip) and then run the pack script. Place names, aliases, rules and status phrases are indexed locally. Exact place names rank first. The map retains surrounding safety information when searching. The list renders 32 entries at a time.
 
 The default placement list in `dist/sponsors.js` is empty. Add only approved offers as objects with `name`, `description`, an HTTPS `url` and `terms` (an array of exact search phrases). Rebuild with the usual pack command. One explicitly labelled Sponsored card may appear above matching search results, separate from Council rules. No impressions, location or search history are sent to advertisers. External links require connectivity.
 
-The [Central Coast audit](Central-Coast.md) splits 22 former unknowns into 42 sections. Three transition sections remain grey. Across the atlas, 29 records still need clarification. Tap a landmark on a dog beach to zoom to its approximate location. Follow the signs on site.
+The [Central Coast audit](Central-Coast.md) splits 22 former unknowns into 42 sections. Three transition sections remain grey. Across the atlas, 31 records still need clarification. Tap a landmark on a dog beach to zoom to its approximate location. Follow the signs on site.

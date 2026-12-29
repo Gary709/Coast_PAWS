@@ -17,7 +17,7 @@ for(const [n,t,k] of [
 assert.equal(zones.filter(z=>z.s==='E'&&z.g).length,100)
 assert.deepEqual(JSON.parse(vm.runInNewContext(fs.readFileSync('dist/data.js','utf8')+'JSON.stringify(zones)')),zones)
 for(const z of zones){
- assert(z.p[0]<-32.7&&z.p[0]>-37&&z.p[1]>149&&z.p[1]<152.2)
+ assert(z.p[0]<-32.7&&z.p[0]>-37.51&&z.p[1]>149&&z.p[1]<152.2)
  assert(z.d&&z.n&&'GRYBUD'.includes(z.k))
 }
 console.log('Passed',zones.length,'records and 9 schedule cases')
@@ -32,7 +32,7 @@ assert.equal(review.filter(z=>z.g).length,54)
 function path(points){
  if(typeof points[0][0]==='number'){
   assert(points.length>=2)
-  for(const [y,x] of points)assert(y<-32.7&&y>-37&&x>149&&x<152.2)
+  for(const [y,x] of points)assert(y<-32.7&&y>-37.51&&x>149&&x<152.2)
  }else points.forEach(path)
 }
 zones.filter(z=>z.g).forEach(z=>path(z.g[1]))
@@ -47,7 +47,7 @@ console.log('Reviewed',review.length,'locations.',zones.filter(z=>z.g).length,'g
 
 const north=zones.filter(z=>z.region)
 assert(north.every(z=>z.g&&z.url.startsWith('https://')))
-assert.equal(zones.length-north.length,246)
+assert.equal(zones.length-north.length,328)
 assert(roads.some(r=>r[0]==='James Paterson Street'))
 for(const [n,t,k] of [
  ['Birubi Beach','2026-12-23T09:00:00+11:00','B'],
@@ -66,7 +66,7 @@ for(const [n,t,k] of [
 console.log('North extension:',north.length,'records and 12 additional schedule cases')
 assert.equal(north.length,277)
 assert.equal(north.filter(z=>z.k==='U').length,21)
-assert.equal(zones.filter(z=>z.k==='U').length,29)
+assert.equal(zones.filter(z=>z.k==='U').length,31)
 const checked=north.filter(z=>z.checked==='28 Dec 2026'&&!z.ccSite)
 assert.equal(checked.filter(z=>z.k==='R').length,10)
 const reviewed=north.filter(z=>z.ccSite)
@@ -119,7 +119,7 @@ for(const [n,t,k] of [
 ])assert.equal(now(n,t),k,n+' '+t)
 const app=fs.readFileSync('dist/app.js','utf8')
 const inRegion=vm.runInNewContext(app.slice(app.indexOf('function inRegion'),app.indexOf('function overview'))+';(r,z)=>{region=r;return inRegion(z)}')
-for(const [r,total] of [[0,523],[1,246],[4,146]])assert.equal(zones.filter(z=>inRegion(r,z)).length,total)
+for(const [r,total] of [[0,605],[1,328],[4,146]])assert.equal(zones.filter(z=>inRegion(r,z)).length,total)
 console.log('Sydney and Botany Bay: region filters, access classes and 11 additional time cases passed')
 
 const reviewed25=sydney.filter(z=>z.review25)
@@ -186,3 +186,13 @@ for(const z of km.filter(z=>z.k!=='G')){
 }
 assert(km.find(z=>z.n.includes('south of Gate 60')).g[1].every((p,i,a)=>!i||p[1]<a[i-1][1]))
 console.log('Kyeemagh locator, both gate paths and adjoining restrictions passed')
+
+const south=zones.filter(z=>z.s==='BV')
+assert.equal(south.length,82)
+assert(south.every(z=>z.g&&z.url.startsWith('https://')&&z.p[0]<-36.36))
+assert(south.some(z=>z.p[0]<-37.48))
+assert(roads.some(r=>r[0]==='Aslings Beach Road'))
+for(const t of ['2026-12-01T10:00','2027-04-30T15:59','2027-04-30T16:00','2027-05-01T12:00']){
+ const z=south.find(z=>z.rule==='barBeach')
+ assert.equal(ctx.statusAt(z,new Date(t+(t.includes('12-01')?'+11:00':'+10:00'))),t.endsWith('10:00')||t.endsWith('15:59')?'R':'G')
+}

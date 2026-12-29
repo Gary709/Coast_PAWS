@@ -10,6 +10,7 @@ function statusAt(z,date=new Date()){
    20270101,20270126,20270326,20270329,20270426,20270614,20271004,20271227,20271228].includes(day)
   const known=+parts.year===2026||+parts.year===2027
   switch(z.rule){
+   case 'barBeach':return (m===12||m<=4)&&h>=10&&h<16?'R':'G'
    case 'rose':return h<10.5||h>=15.5?'G':'B'
    case 'mosman':
     if(h<9||h>16)return 'G'
