@@ -1,5 +1,27 @@
 const $=id=>document.getElementById(id), regions=['NSW Coast','South Coast','Eurobodalla','Shoalhaven','Greater Sydney',...new Set(zones.filter(z=>z.region&&!z.sydney).map(z=>z.region))]
+const glyphs={
+ search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6',
+ loc:'M3 11 21 3l-8 18-2-8z',
+ home:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15',
+ plus:'M5 12h14M12 5v14',minus:'M5 12h14',
+ pin:'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+ waves:'M2 8q2 3 5 0t5 0 5 0 5 0M2 15q2 3 5 0t5 0 5 0 5 0',
+ heart:'M12 21 4 13C-3 6 7-1 12 7c5-8 15-1 8 6Z',
+ right:'m9 5 7 7-7 7',back:'m15 5-7 7 7 7',down:'m6 9 6 6 6-6',
+ info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 11v6M12 7v.4',
+ hideSheet:'M6 6l12 12M18 6 6 18',
+ restore:'M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13',
+ arrow:'M6 18 18 6M6 6h12v12',
+ updates:'M3 5v5h5M3 10a9 9 0 1 1 2 8M12 7v5l3 2'
+}
+const icon=(id,fill=false)=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="'+(fill?'currentColor':'none')+'" d="'+glyphs[id]+'"/></svg>'
 const labels={G:'Off-leash',Y:'Timed',B:'On-leash',R:'No dogs',D:'Private park',U:'Unverified'}, colors={G:'#009c63',Y:'#ffb000',B:'#1676dc',R:'#e43645',D:'#8058bc',U:'#757e89'}
+for(const id of ['loc','home','minus','plus','info','hideSheet','mapSearch']){
+ $(id).innerHTML=icon(id==='mapSearch'?'search':id)
+}
+$('restore').firstElementChild.outerHTML=icon('restore')
+$('back').innerHTML=icon('back')+'Beaches'
+$('q').insertAdjacentHTML('beforebegin',icon('search'))
 const council='https://www.shoalhaven.nsw.gov.au/Community-and-culture/Sports-and-leisure/Dog-off-leash-and-prohibited-areas'
 const sources={E:'https://www.esc.nsw.gov.au/residents/pets/dog-friendly-beaches-and-areas',S:'https://doc.shoalhaven.nsw.gov.au/LinkGeneratorAPI/record/8901006/preview_latest_final_version_pdf',P:'https://parksaustralia.gov.au/news/booderee-national-park-vertebrate-pest-1080-and-canid-pest-ejector-cpe-program/',N:'https://www.nationalparks.nsw.gov.au/visit-a-park/parks/jervis-bay-national-park/visitor-info',M:'https://www.shoalhaven.nsw.gov.au/News-and-feedback/News-and-media/News/Hooded-Dotterel-protection-prompts-dog-restrictions-at-Monument-Beach',C:council,U:council}
 sources.EU=sources.E
@@ -68,9 +90,9 @@ function findPlace(words){
  return place
 }
 function distanceLabel(z){
- if(!activePlace)return area(z)
- const d=placeDistances.get(z)
- return (d<1000?Math.round(d/10)*10+' m':(d/1000).toFixed(1)+' km')+' from '+esc(activePlace.name)
+ const d=activePlace?placeDistances.get(z):gps?.getLatLng().distanceTo(z.p)
+ if(d==null)return ''
+ return (d<1000?Math.round(d/10)*10+' m':(d/1000).toFixed(1)+' km')
 }
 // Rank word prefixes before substrings. Permit one typo in longer input.
 function matchScore(query,key,words){
@@ -85,13 +107,17 @@ function matchScore(query,key,words){
  return key.startsWith(tail,i)||key.startsWith(tail,i+1)||key.startsWith(query.slice(i),i+1)||
   (query[i]===key[i+1]&&query[i+1]===key[i]&&key.startsWith(query.slice(i+2),i+2))?4:9
 }
-let options=[],beachChoice=null
+let options=[],beachChoice=null,recent=[]
 function hideOptions(){
  $('options').hidden=true
  $('q').setAttribute('aria-expanded','false')
 }
 function suggest(){
  const input=$('q'),term=compactName(input.value)
+ if(!term&&recent.length&&document.activeElement===input){
+  options=recent
+  return renderOptions(true)
+ }
  if(term.length<2||document.activeElement!==input)return hideOptions()
  const hits=[]
  for(const item of directory){
@@ -103,25 +129,29 @@ function suggest(){
  const top=[...places.slice(0,3),...beaches.slice(0,2)]
  options=[...new Set([...top,...hits])].slice(0,5).sort((a,b)=>a.score-b.score||a.item.priority-b.item.priority).map(v=>v.item)
  if(!options.length||broadPlaces.has(term))return hideOptions()
- $('options').innerHTML=options.map((v,i)=>'<button type="button" onclick="pickOption('+i+')"><span>'+esc(v.name)+'</span><small>'+esc(v.zone?area(v.zone):'Place')+'</small></button>').join('')
+ renderOptions(false)
+}
+function renderOptions(history){
+ $('options').innerHTML=(history?'<div class="bar"><small>Recent searches</small><button id="clearRecent" onclick="recent=[];hideOptions()">Clear</button></div>':'')+options.map((v,i)=>'<button type="button" onclick="pickOption('+i+')">'+icon(v.zone?'waves':'pin')+'<span>'+esc(v.name)+'</span><small>'+esc(v.zone?area(v.zone):'Place')+'</small></button>').join('')
  $('options').hidden=false
  $('options').scrollTop=0
- input.setAttribute('aria-expanded','true')
+ $('q').setAttribute('aria-expanded','true')
 }
 function pickOption(i){
  const item=options[i]
  beachChoice=item?.zone||null
  if(!item)return
+ recent=[item,...recent.filter(v=>v!==item)].slice(0,3)
  hideOptions()
  $('q').blur()
  $('q').value=item.name
  changedOnly=false
  browse()
- if(item.zone)show(item.zone)
+ if(item.zone&&visible.includes(item.zone))show(item.zone)
  else fitResults()
 }
 $('options').addEventListener('pointerdown',e=>e.preventDefault())
-document.addEventListener('pointerdown',e=>{if(!e.target.closest('#options,#q'))hideOptions()})
+document.addEventListener('click',e=>{if(!e.target.closest('#options,#q,#mapSearch'))hideOptions()})
 
 const searchIndex=new Map(zones.map(z=>{
  const name=normalize(z.n)
@@ -155,13 +185,14 @@ function updateMapScope(){
 favs=favs.map(k=>{const z=zones.find(v=>v.oldKey===k);return z?key(z):k})
 const esc=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 function drawNames(){
- const bounds=m.getBounds()
+ const bounds=m.getBounds(),baseWidth=$('bases').offsetWidth
  names.clearLayers()
  const taken=[],usedNames=new Set()
  function stamp(n,p,town){
   if(usedNames.has(n)||!bounds.contains(p))return
   const pt=m.latLngToContainerPoint(p)
   if((pt.x>m.getSize().x-140&&pt.y<185&&n.length>8)||pt.x>m.getSize().x-73||pt.y<55||pt.y>m.getSize().y-34)return
+  if(pt.y>m.getSize().y-95&&pt.x<baseWidth+22)return
   if(taken.some(t=>Math.abs(pt.y-t.y)<25&&Math.abs(pt.x-t.x)<145))return
   taken.push(pt);usedNames.add(n)
   L.marker(p,{interactive:false,keyboard:false,icon:L.divIcon({className:'label '+(town?'town':''),html:esc(n),iconAnchor:n.startsWith('Gate ')?[10,23]:town?[35,22]:[Math.max(-10,Math.ceil(n.length*7.8)+8+pt.x-m.getSize().x),9]})}).addTo(names)
@@ -288,7 +319,7 @@ function browse(keepMatches=false){
    default:return words.every(word=>searchIndex.get(z).terms.includes(word))
   }
  }
- visible=zones.filter(z=>(!kind||effective(z)===kind)&&(q||inRegion(z))&&(!filter||filter===effective(z))&&(!saved||favs.includes(key(z)))&&matches(z))
+ visible=zones.filter(z=>(!kind||effective(z)===kind)&&(saved||q||inRegion(z))&&(!filter||filter===effective(z))&&(!saved||favs.includes(key(z)))&&matches(z))
  if(activePlace){
   const origin=L.latLng(activePlace.point)
   placeDistances=new Map(visible.map(z=>[z,origin.distanceTo(z.p)]))
@@ -300,21 +331,27 @@ function browse(keepMatches=false){
  const unreadCount=notices.reduce((n,z)=>n+unread(z),0)
  if(changedOnly)visible=notices
  const centre=m.getCenter(),distance=activePlace?placeDistances:new Map(visible.map(z=>[z,centre.distanceTo(z.p)]))
- const rank=z=>{const name=searchIndex.get(z).name;return activePlace?(name===term||name.startsWith(term+' ')?0:1):!q?0:name===q?0:name.startsWith(q+' ')?1:name.includes(q)?2:3}
+ const rank=z=>{const name=searchIndex.get(z).name;return activePlace?0:!q?0:name===q?0:name.startsWith(q+' ')?1:name.includes(q)?2:3}
  visible.sort((a,b)=>rank(a)-rank(b)||(changedOnly?unread(b)-unread(a):0)||(((!q&&region===4)||q==='botany bay'||q==='sydney')&&!filter?Number(b.k==='G')-Number(a.k==='G'):0)||distance.get(a)-distance.get(b))
- $('saved').textContent=saved?'♥ Saved':'♡ Saved'
+ $('saved').innerHTML=icon('heart',saved)+'Saved'+(favs.length?' <b>'+favs.length+'</b>':'')
+ $('saved').setAttribute('aria-pressed',saved)
  if(!$('regions').firstChild){
-  $('regions').innerHTML='<select aria-label="Choose list region" onchange="switchTo(+this.value)">'+regions.map((r,i)=>'<option value="'+i+'">'+(i?r:'All regions')+'</option>').join('')+'</select>'
+  $('regions').innerHTML='<select aria-label="Choose list region" onchange="switchTo(+this.value)">'+regions.map((r,i)=>'<option value="'+i+'">'+(i?r:'All regions')+'</option>').join('')+'</select>'+icon('down')
   $('filters').innerHTML=['',...Object.keys(labels)].map((k,i)=>'<button onclick="choose('+i+')">'+(k?dot(k)+labels[k]:'All')+'</button>').join('')
  }
  $('regions').firstChild.value=region
- $('regions').hidden=!!q
+ $('regions').hidden=saved||!!q
  const keys=['',...Object.keys(labels)]
  Array.from($('filters').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(filter===keys[i])))
- $('hint').innerHTML='<b>'+(filter?labels[filter]:saved?'Saved':changedOnly?'Rule changes':'NSW Coast')+'</b><small>'+(activePlace?'Near '+esc(activePlace.name):q?'Search across all regions':region?'List · '+esc(regions[region]):'All regions')+'</small>'
- const changeButton=notices.length||changedOnly?'<button id=changes aria-pressed="'+changedOnly+'" onclick="toggleChanges()">'+(changedOnly?'‹ All results':'Rule changes')+'<span>'+(unreadCount?unreadCount+' unread · ':'')+notices.length+' sites</span></button>':''
- const mapAction=q&&visible.length?'<button id=fitMatches onclick="fitResults()">Show on map</button>':''
- $('list').innerHTML='<div class=bar><small id=count aria-live=polite>'+visible.length+(activePlace?' nearby · straight line':q?' results · All regions':' sections')+(visible.length?'':' · Try another name or clear filters')+'</small>'+mapAction+'</div>'+sponsorCard(q)+(q?'':changeButton)
+ $('hint').textContent=''
+ if(filter||changedOnly||saved)$('hint').innerHTML='<b>'+(changedOnly?'Rule changes':saved?'Saved':labels[filter])+'</b><small>'+visible.length+(visible.length===1?' matching section':' matching sections')+'</small>'
+
+ const changeButton=notices.length||changedOnly?'<button id=changes aria-pressed="'+changedOnly+'" onclick="toggleChanges()">'+icon(changedOnly?'back':'updates')+(changedOnly?'All results':'Rule changes')+'<span>'+(unreadCount?unreadCount+' unread · ':'')+notices.length+(notices.length===1?' site':' sites')+'</span>'+icon('right')+'</button>':''
+ const mapAction=(q||saved)&&visible.length?'<button id=fitMatches onclick="fitResults()">'+icon('home')+'Show on map</button>':''
+ const count=visible.length
+ $('count').textContent=count+(activePlace?' nearby · straight line':count===1?' section':' sections')
+ $('mapAction').innerHTML=mapAction
+ $('list').innerHTML=sponsorCard(q)+(q?'':changeButton)+(count?'':'<p class="empty">'+(saved&&!favs.length?'Tap the heart on a beach to save it here.':'Try a different place or clear your filters.')+'</p>')
  $('list').scrollTop=0
  rendered=0
  appendRows()
@@ -323,14 +360,23 @@ function browse(keepMatches=false){
 function sponsorCard(q){
  if(q.length<2||saved||changedOnly)return ''
  const ad=sponsors.find(a=>a.terms.some(term=>normalize(term)===q)&&/^https:\/\//.test(a.url))
- return ad?'<a class=sponsor rel="sponsored noreferrer" href="'+esc(ad.url).replaceAll('"','&quot;')+'"><small>Sponsored</small><strong>'+esc(ad.name)+' ↗</strong><small>'+esc(ad.description)+'</small></a>':''
+ return ad?'<a class=sponsor rel="sponsored noreferrer" href="'+esc(ad.url).replaceAll('"','&quot;')+'"><small>Sponsored</small><strong>'+esc(ad.name)+' '+icon('arrow')+'</strong><small>'+esc(ad.description)+'</small></a>':''
 }
 let rendered=0
 function appendRows(){
  const start=rendered,end=Math.min(start+32,visible.length)
  if(end<=start||$('sheet').classList.contains('detail'))return
  rendered=end
- $('list').insertAdjacentHTML('beforeend',visible.slice(start,end).map((z,j)=>'<button class=row onclick="show(visible['+(j+start)+'])">'+dot(effective(z))+'<span>'+esc(z.n)+(z.changes?'<span class=badge>'+(unread(z)?'● Unread change':'Rule history')+'</span><small>'+esc(z.changes[0].date)+'</small>':'')+'<small>'+label(z)+' · '+distanceLabel(z)+'</small></span></button>').join(''))
+ $('list').insertAdjacentHTML('beforeend',visible.slice(start,end).map((z,j)=>{
+  const distance=distanceLabel(z)
+  const history=z.changes?'<small class="changeNote">'+icon('updates')+(unread(z)?'Unread change':'Rule history')+' · '+esc(z.changes[0].date)+'</small>':''
+  const meta=activePlace||(!saved&&!q&&region>1)?'':' · '+esc(area(z))
+  return '<button class=row onclick="show(visible['+(j+start)+'])"><span>'+esc(z.n)+
+   '<small>'+dot(effective(z))+label(z)+meta+'</small>'+history+'</span>'+
+   (favs.includes(key(z))?'<span class="marked" aria-label="Saved">'+icon('heart',true)+'</span>':'')+
+   (distance?'<span class="distance" aria-label="'+distance+' straight line from '+(activePlace?esc(activePlace.name):'your position')+'">'+distance+'</span>':'')+
+   icon('right')+'</button>'
+ }).join(''))
 }
 $('list').addEventListener('scroll',()=>{
  const el=$('list')
@@ -348,6 +394,7 @@ function openAnna(){
 }
 function choose(i){filter=['',...Object.keys(labels)][i];browse();$('filters').children[i].scrollIntoView({block:'nearest',inline:'nearest'})}
 function switchTo(i){
+ hideOptions()
  changedOnly=false;region=i;filter='';saved=false;$('q').value=''
  if(settling||panel.classList.contains('large'))commitSheet('mid')
  overview();browse()
@@ -369,9 +416,9 @@ function show(z){
  else if(z.g)m.fitBounds(z.g[1],{paddingTopLeft:[40,80],paddingBottomRight:[55,95],maxZoom:17})
  else m.setView(z.p,z.n==='Kingston Beach'?15:14)
  updateMapScope()
- let html='<div class=bar><h2>'+esc(z.n)+'</h2><button id=heart aria-label="Save section">'+(favs.includes(key(z))?'♥':'♡')+'</button></div><small>'+area(z)+' · '+(z.s==='E'?'Council layer':z.g?esc(z.method):'Location only')+'</small>'
+ let html='<div class=bar><h2>'+esc(z.n)+'</h2><button id=heart aria-label="Save section">'+icon('heart',favs.includes(key(z)))+'</button></div><small>'+area(z)+' · '+(z.s==='E'?'Council layer':z.g?esc(z.method):'Location only')+'</small>'
  if(z.landmarks){
-  html+='<div class="landmarks" aria-label="Map landmarks">'+z.landmarks.map(([name,y,x])=>'<button onclick="m.setView(['+y+','+x+'],17);settle(\'mid\')">'+esc(name)+'</button>').join('')+'</div>'
+  html+='<div class="landmarks" aria-label="Map landmarks">'+z.landmarks.map(([name,y,x])=>'<button onclick="m.setView(['+y+','+x+'],17);settle(\'mid\')">'+icon('pin')+esc(name)+'</button>').join('')+'</div>'
  }
  html+=changeHistory(z)
  markRead(z)
@@ -382,9 +429,19 @@ function show(z){
   let time=v.rule?'Local schedule':v.k==='Y'?(v.s==='E'?'Nov–Apr · No dogs 9 am–5 pm. Off-leash outside those hours. May–Oct · Off-leash all day.':v.n.includes('Narrawallee')?'Daylight saving · Off-leash 4 pm–8 am. Standard time · Off-leash all day. Otherwise on-leash.':'Oct–Apr · Off-leash 4 pm–8 am. May–Sep · 3 pm–10 am. Otherwise on-leash.'):''
   html+='<article>'+(v===z?'':'<button class=jump onclick="show(zones['+zones.indexOf(v)+'])">'+esc(v.n)+' ↗</button><br>')+dot(effective(v))+'<b>'+label(v)+'</b>'+(time?' · <span data-clock="'+zones.indexOf(v)+'"></span>':'')+'<p>'+esc(v.d)+'</p>'+(time&&!v.rule&&v.s!=='E'?'<p>'+time+'</p>':'')+'</article>'
  }
- $('list').innerHTML=html+'<article><small>'+(z.checked||((z.group==='syd-km'?'24':z.region?'23':'19')+' Dec 2026'))+' snapshot · Check signs and nesting closures. No live updates. Keep your dog under effective control.</small><a href="'+(z.url||sources[z.s])+'">Source ↗</a>'+(z.siteRef?'<a href="'+z.siteRef+'">Council location ↗</a>':'')+(z.more?'<a href="'+z.more+'">'+(z.group==='syd-km'?'Access diagram · old hours ↗':'Additional reference ↗')+'</a>':'')+(z.boundaryRef?'<a href="'+z.boundaryRef+'">'+(z.boundaryRef.includes('amazonaws')?'Draft · access context only':z.boundaryRef.includes('nsw.gov.au')?'NSW boundary description':'Local landmark guide')+' ↗</a>':'')+(z.place?'<a href="'+z.place+'">'+(z.n.startsWith('Narrawallee')?'Council access map · Figure 2':'Shoalhaven visitor directory')+' ↗</a>':'')+'</article>'
+ $('list').innerHTML=html+'<article><small>'+(z.checked||((z.group==='syd-km'?'24':z.region?'23':'19')+' Dec 2026'))+' snapshot · Check signs and nesting closures on site. No live updates.</small><a href="'+(z.url||sources[z.s])+'">Source ↗</a>'+(z.siteRef?'<a href="'+z.siteRef+'">Council location ↗</a>':'')+(z.more?'<a href="'+z.more+'">'+(z.group==='syd-km'?'Access diagram · old hours ↗':'Additional reference ↗')+'</a>':'')+(z.boundaryRef?'<a href="'+z.boundaryRef+'">'+(z.boundaryRef.includes('amazonaws')?'Draft · access context only':z.boundaryRef.includes('nsw.gov.au')?'NSW boundary description':'Local landmark guide')+' ↗</a>':'')+(z.place?'<a href="'+z.place+'">'+(z.n.startsWith('Narrawallee')?'Council access map · Figure 2':'Shoalhaven visitor directory')+' ↗</a>':'')+'</article>'
+ for(const el of $('list').querySelectorAll('a,button.jump,article+button,button[onclick^="guide"]')){
+  if(el.textContent.endsWith('↗'))el.innerHTML=el.innerHTML.replace(/↗$/,icon('arrow'))
+ }
  $('list').scrollTop=0
- $('heart').onclick=()=>{const k=key(z);favs=favs.includes(k)?favs.filter(v=>v!==k):[...favs,k];try{localStorage.coastFavs=JSON.stringify(favs)}catch{}$('heart').textContent=favs.includes(k)?'♥':'♡'}
+ function renderHeart(){
+  const on=favs.includes(key(z))
+  $('heart').innerHTML=icon('heart',on)
+  $('heart').setAttribute('aria-pressed',on)
+  $('heart').setAttribute('aria-label',on?'Remove saved section':'Save section')
+ }
+ renderHeart()
+ $('heart').onclick=()=>{const k=key(z);favs=favs.includes(k)?favs.filter(v=>v!==k):[...favs,k];try{localStorage.coastFavs=JSON.stringify(favs)}catch{}renderHeart()}
  clock()
 }
 function clock(){document.querySelectorAll('[data-clock]').forEach(el=>{const k=statusAt(zones[+el.dataset.clock]);el.textContent=k==='U'?'Check signs & dates':labels[k]+' now (Sydney)'})}
@@ -393,7 +450,16 @@ function guide(i){$('photo').onerror=()=>{$('viewer').close();$('hint').innerHTM
 $('zoomMap').onclick=()=>$('photo').style.width=$('photo').style.width?'':'1150px'
 $('closeMap').onclick=()=>$('viewer').close()
 $('back').onclick=browse
-$('saved').onclick=()=>{saved=!saved;browse()}
+$('saved').onclick=()=>{
+ saved=!saved
+ if(saved){
+  filter='';changedOnly=false;beachChoice=null
+  $('q').value=''
+  $('q').blur()
+  hideOptions()
+ }
+ browse()
+}
 $('q').oninput=()=>{beachChoice=null;changedOnly=false;browse();suggest()}
 const matchRings=L.layerGroup().addTo(m)
 function fitResults(){
@@ -462,6 +528,7 @@ function commitSheet(state){
  handle.setAttribute('aria-label',state==='full'?'Reduce panel height':'Expand panel')
  handle.setAttribute('aria-expanded',String(state==='full'))
  if(closed){
+  hideOptions()
   restore.lastElementChild.textContent=panel.classList.contains('detail')?'Details':'Beaches'
   restore.focus({preventScroll:true})
  }
@@ -622,7 +689,7 @@ async function positionMap(request){
  locating=false
  $('loc').removeAttribute('aria-busy')
  if(fix.error){
-  positionStatus(fix.error==='denied'?'Location off. Search or allow access in Settings.':'Location unavailable. Search or tap ◎ to retry.')
+  positionStatus(fix.error==='denied'?'Location off. Search or allow access in Settings.':'Location unavailable. Tap My position to retry.')
   return
  }
  positionStatus('')
